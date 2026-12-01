@@ -4,9 +4,12 @@
  * The clone is indexed only when explicitly allowed: publishing a copy of
  * Kaplun's brand and copy must be a deliberate decision, never a default.
  */
-const fallbackUrl = process.env.VERCEL_URL
-  ? `https://${process.env.VERCEL_URL}`
-  : "http://localhost:3000";
+const fallbackUrl =
+  process.env.VERCEL_ENV === "production"
+    ? "https://partners.kaplun.tech"
+    : process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "http://localhost:3000";
 
 export const site = {
   name: "Kaplun",
