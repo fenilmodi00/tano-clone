@@ -29,6 +29,16 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   allowedDevOrigins,
+  async redirects() {
+    return [
+      {
+        source: "/",
+        has: [{ type: "host", value: "partners.kaplun.tech" }],
+        destination: "/partners",
+        permanent: false,
+      },
+    ];
+  },
   async headers() {
     return [
       {
