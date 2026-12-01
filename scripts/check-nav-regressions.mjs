@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Navigation regression checks for the Tano replica.
+ * Navigation regression checks for the Kaplun replica.
  *
  * Six independent checks run in Chromium at one viewport against a single
  * base URL (the local dev server or a tunnel):
@@ -41,7 +41,7 @@ const NAV_TIMEOUT = 15_000;
 const POLL_INTERVAL = 100;
 const CHECK_ROUTES = ["/", "/for-creators", "/compare", "/guides"];
 const HYDRATION_PATTERN = /hydration|minified react error|text content does not match/i;
-const MARKER = "tano-nav-regression-marker";
+const MARKER = "kaplun-nav-regression-marker";
 
 function usage() {
   return `Usage: node scripts/check-nav-regressions.mjs [base] [--help]
@@ -565,14 +565,14 @@ async function checkGroundSwapIntro(browser, base) {
     }
 
     const forced = await page.evaluate(() => {
-      const api = window.__tanoGround;
+      const api = window.__groundTone;
       if (!api) return { ok: false };
       const from = api.tone;
       api.setGroundTone(from === "dark" ? "light" : "dark");
       return { ok: true, from };
     });
     if (!forced.ok) {
-      return { ok: false, detail: "window.__tanoGround is unavailable at the travel stage" };
+      return { ok: false, detail: "window.__groundTone is unavailable at the travel stage" };
     }
 
     const widths = [];
@@ -596,7 +596,7 @@ async function checkGroundSwapIntro(browser, base) {
       if (sample.stage === "settled" && sawSwap) break;
       await sleep(25);
     }
-    await page.evaluate(() => window.__tanoGround?.clearGroundTone());
+    await page.evaluate(() => window.__groundTone?.clearGroundTone());
 
     if (!sawSwap) {
       return { ok: false, detail: "forced ground-tone change never set data-ground-swap" };

@@ -2,8 +2,8 @@
   "route": "/playbooks/content-analysis-framework",
   "family": "playbook",
   "meta": {
-    "title": "Free AI Content Analysis Framework | Tano",
-    "description": "Use Claude Skills and Gemini to analyse your best-performing content in under an hour. Free AI Content Analysis Framework from Tano."
+    "title": "Free AI Content Analysis Framework | Kaplun",
+    "description": "Use Claude Skills and Gemini to analyse your best-performing content in under an hour. Free AI Content Analysis Framework from Kaplun."
   },
   "hero": {
     "eyebrow": "FREE · AI Content Analysis Framework",
@@ -39,8 +39,8 @@
     }
   ],
   "closing": {
-    "title": "We run this analysis on every Tano campaign.",
-    "body": "30-minute intro, no slides — we'll tell you whether Tano fits.",
+    "title": "We run this analysis on every Kaplun campaign.",
+    "body": "30-minute intro, no slides — we'll tell you whether Kaplun fits.",
     "cta": {
       "label": "Book a call",
       "href": "/talk-to-us"

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { StatusPage } from "@/components/status-page";
 
 export const metadata: Metadata = {
-  title: "Page not found | Tano",
+  title: "Page not found | Kaplun",
   robots: { index: false, follow: false },
 };
 

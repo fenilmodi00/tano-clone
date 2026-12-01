@@ -8,6 +8,7 @@ import { StatDefs, StatGroup, StatItem } from "@/components/sections/stat";
 import { UseCaseHero } from "@/components/sections/use-case-hero";
 import { PageShell } from "@/components/page-shell";
 import { ButtonLink } from "@/components/ui/button";
+import { wordmarkPath, wordmarkViewBox } from "@/components/layout/logo-svg";
 
 type Ground = "light" | "dark";
 
@@ -65,7 +66,6 @@ type PageBlock =
   | { kind: "brands" };
 
 type BrandStrip = {
-  slug: string;
   ground: Ground;
   accent: string;
   stat: { prefix: string; suffix: string; caption: string };
@@ -88,52 +88,27 @@ type BrandStrip = {
 };
 
 type CompareLayout = {
-  slug: string;
   faqTabs?: boolean;
   faqIds: ReadonlyArray<string>;
   brands: BrandStrip;
   blocks: ReadonlyArray<PageBlock>;
 };
 
-const TANO_WORDMARK = (
+const BRAND_WORDMARK = (
   <svg
     aria-hidden="true"
     className="hp-table-wordmark"
     fill="none"
     overflow="visible"
-    viewBox="0 0 606.001 208"
+    viewBox={wordmarkViewBox}
     xmlns="http://www.w3.org/2000/svg"
   >
-    <path
-      clipRule="evenodd"
-      d="M280.001 40C282.21 40.0003 284.001 41.791 284.001 44V199.861C284.001 202.07 282.209 203.861 280 203.861H252C249.791 203.861 248.001 202.07 248.001 199.861V196C248.001 195.176 247.056 194.704 246.386 195.183C234.859 203.417 222.565 207.77 206.001 208C182.028 207.623 159.051 205.328 145.666 190.082C133.745 176.505 130.353 149.638 130.001 122C130.353 94.3625 133.828 67.5345 146.666 54.8213C161.051 40.5757 182.028 40.3767 206.001 40C222.502 40.2294 235.67 41.8333 246.385 48.8818C247.068 49.331 248.001 48.8534 248.001 48.0361V44C248.001 41.7909 249.792 40 252.001 40H280.001ZM207.001 76C176.001 76 166.001 80 166.001 124C166.001 168 176.001 172 207.001 172C238.001 172 248.001 168 248.001 124C248.001 80.0002 238.001 76 207.001 76Z"
-      fill="currentColor"
-      fillRule="evenodd"
-    />
-    <path
-      clipRule="evenodd"
-      d="M530.001 40C553.974 40.3767 577.95 41.5767 590.335 54.8223C602.675 68.0194 605.649 96.3628 606.001 122C605.649 147.637 602.675 177.885 590.335 191.082C577.95 204.327 553.974 207.623 530.001 208C506.028 207.623 482.052 204.327 469.667 191.082C457.327 177.885 454.353 147.638 454.001 122C454.353 96.3626 457.327 68.0193 469.667 54.8223C482.052 41.5769 506.028 40.3767 530.001 40ZM530.001 76C499.001 76 489.001 80 489.001 124C489.001 168 499.001 172 530.001 172C561.001 172 571.001 168 571.001 124C571.001 80.0002 561.001 76 530.001 76Z"
-      fill="currentColor"
-      fillRule="evenodd"
-    />
-    <path
-      clipRule="evenodd"
-      d="M72.001 0C74.2099 0.000263219 76.001 1.79102 76.001 4V42C76.001 43.1046 76.8964 44 78.001 44H116.001C118.21 44.0003 120.001 45.791 120.001 48V76C120.001 78.2091 118.209 80 116 80H78.001C76.8964 80 76.001 80.8954 76.001 82V152C76.001 164.25 79.0002 168 92.001 168H120.001C122.21 168 124.001 169.791 124.001 172V200C124.001 202.209 122.21 204 120.001 204H74.001C44.999 204 32.001 191.305 32.001 164V82C32.001 80.8956 31.1053 80.0003 30.001 80H4.00098C1.79184 80 1.61047e-08 78.2091 0 76V48C0 45.7909 1.79184 44 4.00098 44H30.001C31.1053 43.9997 32.001 43.1044 32.001 42V4C32.001 1.79086 33.7918 0 36.001 0H72.001Z"
-      fill="currentColor"
-      fillRule="evenodd"
-    />
-    <path
-      clipRule="evenodd"
-      d="M371.001 40C396.591 40.3767 415.95 42.0001 428.335 56C439.992 69.1771 444.001 95.0002 444.001 122V199.992C444.001 202.201 442.209 204 440 204H412.001C409.792 204 408.001 202.21 408.001 200.001V126C408.001 83.0002 402.59 76.0001 371.001 76C342.591 76 334.001 83 334.001 126C334.001 150.157 334 182.038 334 200.011C334 202.22 332.21 204 330.001 204H302.001C299.792 204 298.001 202.211 298.001 200.002V122C298.001 95 300.804 69 313.667 56C326.611 42.0002 346.591 40.3767 371.001 40Z"
-      fill="currentColor"
-      fillRule="evenodd"
-    />
+    <path clipRule="evenodd" d={wordmarkPath} fill="currentColor" fillRule="evenodd" />
   </svg>
 );
 
 const LAYOUTS: Record<string, CompareLayout> = {
-  "/compare/agentio-vs-tano": {
-    slug: "compareagentiovstanoreplica",
+  "/compare/agentio-vs-kaplun": {
     faqTabs: true,
     faqIds: [
       "faq.compare-agentio-01",
@@ -145,24 +120,23 @@ const LAYOUTS: Record<string, CompareLayout> = {
       "faq.compare-agentio-13",
     ],
     brands: {
-      slug: "compare-agentio",
       ground: "light",
       accent: "#661932",
       stat: { prefix: "+", suffix: "%", caption: "Higher CTR" },
       media: {
         live: {
-          src: "/sites/tano/extras/c1cd2ee5d91ca6b52ed6360a47d27429ac6a3cdf-1240x1240.jpg",
+          src: "/sites/kaplun/extras/c1cd2ee5d91ca6b52ed6360a47d27429ac6a3cdf-1240x1240.jpg",
           alt: "Bloom & Wild letterbox flowers arranged at home",
         },
         still: {
-          src: "/sites/tano/extras/9599a6222987cf7e9a8ab1a02cf7c1b5a7b97314-1240x1240.jpg",
+          src: "/sites/kaplun/extras/9599a6222987cf7e9a8ab1a02cf7c1b5a7b97314-1240x1240.jpg",
         },
-        liveMark: "/sites/tano/images/tano-2.png",
-        stillMark: "/sites/tano/images/tano-9.png",
+        liveMark: "/sites/kaplun/images/kaplun-2.png",
+        stillMark: "/sites/kaplun/images/kaplun-9.png",
       },
       ghosts: [
         "We were trying to use a traditional affiliate platform to onboard influencers, and I think we got two in a month. […] I think we got like 130 something like that in a month, which is amazing.",
-        "Partnering with Tano on a hybrid model completely transformed our micro-influencer strategy.",
+        "Partnering with Kaplun on a hybrid model completely transformed our micro-influencer strategy.",
       ],
       quote: {
         text: "We were trying to use a traditional affiliate platform to onboard influencers, and I think we got two in a month. […] I think we got like 130 something like that in a month, which is amazing.",
@@ -170,13 +144,13 @@ const LAYOUTS: Record<string, CompareLayout> = {
         role: "Marketing Manager · Bloom & Wild",
         caseStudy: "/case-studies/bloom-and-wild",
         portrait: {
-          src: "/sites/tano/images/tano-30.jpg",
+          src: "/sites/kaplun/images/kaplun-30.jpg",
           alt: "Yasmin MacDonnell, Marketing Manager at Bloom & Wild",
         },
       },
       tabs: [
-        { label: "Bloom & Wild", mark: "/sites/tano/images/tano-2.png" },
-        { label: "HelloFresh", mark: "/sites/tano/images/tano-9.png" },
+        { label: "Bloom & Wild", mark: "/sites/kaplun/images/kaplun-2.png" },
+        { label: "HelloFresh", mark: "/sites/kaplun/images/kaplun-9.png" },
       ],
     },
     blocks: [
@@ -203,8 +177,7 @@ const LAYOUTS: Record<string, CompareLayout> = {
       { kind: "brands" },
     ],
   },
-  "/compare/grin-vs-tano": {
-    slug: "comparegrinvstanoreplica",
+  "/compare/grin-vs-kaplun": {
     faqIds: [
       "faq.compare-grin-01",
       "faq.compare-grin-06",
@@ -218,20 +191,19 @@ const LAYOUTS: Record<string, CompareLayout> = {
       "faq.compare-grin-14",
     ],
     brands: {
-      slug: "compare-grin",
       ground: "dark",
       accent: "#f2c200",
       stat: { prefix: "", suffix: " / 5", caption: "Top performers in a single month" },
       media: {
         live: {
-          src: "/sites/tano/extras/2450c8c48710183ec7dedfe886db57bb75b8c583-1240x1240.jpg",
+          src: "/sites/kaplun/extras/2450c8c48710183ec7dedfe886db57bb75b8c583-1240x1240.jpg",
           alt: "A Skin + Me prescription doser, personalised for its subscriber",
         },
         still: {
-          src: "/sites/tano/extras/4775a71fa05fd8ff0180b0d9e256e7723ef0d8d7-1240x1240.jpg",
+          src: "/sites/kaplun/extras/4775a71fa05fd8ff0180b0d9e256e7723ef0d8d7-1240x1240.jpg",
         },
-        liveMark: "/sites/tano/images/tano-3.png",
-        stillMark: "/sites/tano/images/tano-8.png",
+        liveMark: "/sites/kaplun/images/kaplun-3.png",
+        stillMark: "/sites/kaplun/images/kaplun-8.png",
       },
       ghosts: [
         "AI doesn’t replace the human; it unlocks the human.",
@@ -243,13 +215,13 @@ const LAYOUTS: Record<string, CompareLayout> = {
         role: "Influencer Executive · Skin+Me",
         caseStudy: "/case-studies/skin-and-me",
         portrait: {
-          src: "/sites/tano/images/tano-110.jpg",
+          src: "/sites/kaplun/images/kaplun-110.jpg",
           alt: "Katie McKane, Influencer Executive at Skin + Me",
         },
       },
       tabs: [
-        { label: "Skin+Me", mark: "/sites/tano/images/tano-3.png" },
-        { label: "Papier", mark: "/sites/tano/images/tano-8.png" },
+        { label: "Skin+Me", mark: "/sites/kaplun/images/kaplun-3.png" },
+        { label: "Papier", mark: "/sites/kaplun/images/kaplun-8.png" },
       ],
     },
     blocks: [
@@ -263,7 +235,7 @@ const LAYOUTS: Record<string, CompareLayout> = {
       {
         kind: "prose",
         id: "prose-gr-p2",
-        title: "How are GRIN and Tano different?",
+        title: "How are GRIN and Kaplun different?",
         ground: "dark",
         rows: [
           { kind: "text", section: 3, head: true },
@@ -284,8 +256,7 @@ const LAYOUTS: Record<string, CompareLayout> = {
       { kind: "brands" },
     ],
   },
-  "/compare/ltk-vs-tano": {
-    slug: "compareltkvstanoreplica",
+  "/compare/ltk-vs-kaplun": {
     faqIds: [
       "faq.compare-ltk-01",
       "faq.compare-ltk-07",
@@ -298,20 +269,19 @@ const LAYOUTS: Record<string, CompareLayout> = {
       "faq.compare-ltk-14",
     ],
     brands: {
-      slug: "compare-ltk",
       ground: "light",
       accent: "#8a1c2b",
       stat: { prefix: "", suffix: "%", caption: "Lower CPA on seeded Partnership Ads" },
       media: {
         live: {
-          src: "/sites/tano/extras/4775a71fa05fd8ff0180b0d9e256e7723ef0d8d7-1240x1240.jpg",
+          src: "/sites/kaplun/extras/4775a71fa05fd8ff0180b0d9e256e7723ef0d8d7-1240x1240.jpg",
           alt: "A hand holding a Papier notebook with a sun on its cover",
         },
         still: {
-          src: "/sites/tano/extras/c1cd2ee5d91ca6b52ed6360a47d27429ac6a3cdf-1240x1240.jpg",
+          src: "/sites/kaplun/extras/c1cd2ee5d91ca6b52ed6360a47d27429ac6a3cdf-1240x1240.jpg",
         },
-        liveMark: "/sites/tano/images/tano-8.png",
-        stillMark: "/sites/tano/images/tano-2.png",
+        liveMark: "/sites/kaplun/images/kaplun-8.png",
+        stillMark: "/sites/kaplun/images/kaplun-2.png",
       },
       ghosts: [
         "Our seeded partnership ads are delivering a 22% cheaper CPA and 34% increased ROAS versus our previous partnership ads and also versus in-house ads, they're much more efficient.",
@@ -325,8 +295,8 @@ const LAYOUTS: Record<string, CompareLayout> = {
         initials: "AH",
       },
       tabs: [
-        { label: "Papier", mark: "/sites/tano/images/tano-8.png" },
-        { label: "Bloom & Wild", mark: "/sites/tano/images/tano-2.png" },
+        { label: "Papier", mark: "/sites/kaplun/images/kaplun-8.png" },
+        { label: "Bloom & Wild", mark: "/sites/kaplun/images/kaplun-2.png" },
       ],
     },
     blocks: [
@@ -374,8 +344,7 @@ const LAYOUTS: Record<string, CompareLayout> = {
       { kind: "brands" },
     ],
   },
-  "/compare/shopmy-vs-tano": {
-    slug: "compareshopmyvstanoreplica",
+  "/compare/shopmy-vs-kaplun": {
     faqIds: [
       "faq.compare-shopmy-01",
       "faq.compare-shopmy-06",
@@ -392,24 +361,23 @@ const LAYOUTS: Record<string, CompareLayout> = {
       "faq.compare-shopmy-17",
     ],
     brands: {
-      slug: "compare-shopmy",
       ground: "dark",
       accent: "#f2c200",
       stat: { prefix: "", suffix: " / 5", caption: "Top performers in a single month" },
       media: {
         live: {
-          src: "/sites/tano/extras/2450c8c48710183ec7dedfe886db57bb75b8c583-1240x1240.jpg",
+          src: "/sites/kaplun/extras/2450c8c48710183ec7dedfe886db57bb75b8c583-1240x1240.jpg",
           alt: "A Skin + Me prescription doser, personalised for its subscriber",
         },
         still: {
-          src: "/sites/tano/extras/9599a6222987cf7e9a8ab1a02cf7c1b5a7b97314-1240x1240.jpg",
+          src: "/sites/kaplun/extras/9599a6222987cf7e9a8ab1a02cf7c1b5a7b97314-1240x1240.jpg",
         },
-        liveMark: "/sites/tano/images/tano-3.png",
-        stillMark: "/sites/tano/images/tano-9.png",
+        liveMark: "/sites/kaplun/images/kaplun-3.png",
+        stillMark: "/sites/kaplun/images/kaplun-9.png",
       },
       ghosts: [
         "AI doesn’t replace the human; it unlocks the human.",
-        "Partnering with Tano on a hybrid model completely transformed our micro-influencer strategy.",
+        "Partnering with Kaplun on a hybrid model completely transformed our micro-influencer strategy.",
       ],
       quote: {
         text: "AI doesn’t replace the human; it unlocks the human.",
@@ -417,13 +385,13 @@ const LAYOUTS: Record<string, CompareLayout> = {
         role: "Influencer Executive · Skin+Me",
         caseStudy: "/case-studies/skin-and-me",
         portrait: {
-          src: "/sites/tano/images/tano-110.jpg",
+          src: "/sites/kaplun/images/kaplun-110.jpg",
           alt: "Katie McKane, Influencer Executive at Skin + Me",
         },
       },
       tabs: [
-        { label: "Skin+Me", mark: "/sites/tano/images/tano-3.png" },
-        { label: "HelloFresh", mark: "/sites/tano/images/tano-9.png" },
+        { label: "Skin+Me", mark: "/sites/kaplun/images/kaplun-3.png" },
+        { label: "HelloFresh", mark: "/sites/kaplun/images/kaplun-9.png" },
       ],
     },
     blocks: [
@@ -609,7 +577,7 @@ function ProseBlocks({
       {blocks.map((block, index) => {
         if (block.type === "prose") {
           return (
-            <p className="tano-body-para-md wire-ink-soft" key={`${keyPrefix}-${index}`}>
+            <p className="body-para-md wire-ink-soft" key={`${keyPrefix}-${index}`}>
               {renderInline(block.html ?? "", `${keyPrefix}-${index}`)}
             </p>
           );
@@ -626,14 +594,14 @@ function ProseBlocks({
 
           return block.ordered ? (
             <ol
-              className="wire-legal-list wire-article-numbered tano-body-para-md wire-ink-soft"
+              className="wire-legal-list wire-article-numbered body-para-md wire-ink-soft"
               key={`${keyPrefix}-${index}`}
             >
               {itemNodes}
             </ol>
           ) : (
             <ul
-              className="wire-legal-list tano-body-para-md wire-ink-soft"
+              className="wire-legal-list body-para-md wire-ink-soft"
               key={`${keyPrefix}-${index}`}
             >
               {itemNodes}
@@ -828,17 +796,15 @@ function ProseRowView({
         {section.eyebrow || section.heading ? (
           <div className="hp-prose-row-head">
             {section.eyebrow ? (
-              <p className="tano-body-mono-sm wire-ink-soft">{section.eyebrow}</p>
+              <p className="body-mono-sm wire-ink-soft">{section.eyebrow}</p>
             ) : null}
-            {section.heading ? <h3 className="tano-heading-md">{section.heading}</h3> : null}
+            {section.heading ? <h3 className="heading-md">{section.heading}</h3> : null}
           </div>
         ) : null}
         <div className="hp-prose-columns" data-split>
           {columns.map((column, index) => (
             <div className="hp-prose-column" data-card key={`${sectionIndex}-${index}`}>
-              {column.label ? (
-                <p className="tano-body-mono-xs wire-ink-soft">{column.label}</p>
-              ) : null}
+              {column.label ? <p className="body-mono-xs wire-ink-soft">{column.label}</p> : null}
               <ProseBlocks blocks={column.blocks} keyPrefix={`${sectionIndex}-${index}`} />
             </div>
           ))}
@@ -856,9 +822,9 @@ function ProseRowView({
             return (
               <div className="hp-prose-column" data-card key={`${sectionIndexValue}-${index}`}>
                 {row.eyebrow && section.eyebrow ? (
-                  <p className="tano-body-mono-xs wire-ink-soft">{section.eyebrow}</p>
+                  <p className="body-mono-xs wire-ink-soft">{section.eyebrow}</p>
                 ) : null}
-                {section.heading ? <h3 className="tano-heading-sm">{section.heading}</h3> : null}
+                {section.heading ? <h3 className="heading-sm">{section.heading}</h3> : null}
                 <ProseBlocks blocks={section.blocks} keyPrefix={`${sectionIndexValue}`} />
               </div>
             );
@@ -873,10 +839,8 @@ function ProseRowView({
     <div className="hp-prose-row">
       {row.kind === "text" && row.head && (section.eyebrow || section.heading) ? (
         <div className="hp-prose-row-head">
-          {section.eyebrow ? (
-            <p className="tano-body-mono-sm wire-ink-soft">{section.eyebrow}</p>
-          ) : null}
-          {section.heading ? <h3 className="tano-heading-md">{section.heading}</h3> : null}
+          {section.eyebrow ? <p className="body-mono-sm wire-ink-soft">{section.eyebrow}</p> : null}
+          {section.heading ? <h3 className="heading-md">{section.heading}</h3> : null}
         </div>
       ) : null}
       <div className="hp-prose-columns">
@@ -941,7 +905,7 @@ function ComparisonSection({
     return null;
   }
   const headingId = ordinal === 0 ? "comparison-title" : `comparison-title-${ordinal + 1}`;
-  const caption = `${head[1] ?? "Tano"}, Tano compared`;
+  const caption = `${head[1] ?? "Kaplun"}, Kaplun compared`;
 
   return (
     <section
@@ -975,12 +939,12 @@ function ComparisonSection({
                   <th scope="col">
                     <span className="wire-visually-hidden">Attribute</span>
                   </th>
-                  <th className="hp-table-head tano-body-md" data-highlight="false" scope="col">
+                  <th className="hp-table-head body-md" data-highlight="false" scope="col">
                     {head[1]}
                   </th>
-                  <th className="hp-table-head tano-body-md" data-highlight="true" scope="col">
-                    <span className="wire-visually-hidden">Tano</span>
-                    {TANO_WORDMARK}
+                  <th className="hp-table-head body-md" data-highlight="true" scope="col">
+                    <span className="wire-visually-hidden">Kaplun</span>
+                    {BRAND_WORDMARK}
                   </th>
                 </tr>
               </thead>
@@ -989,12 +953,12 @@ function ComparisonSection({
                   const [label, ...cells] = row;
                   return (
                     <tr key={`${headingId}-${rowIndex}`}>
-                      <th className="hp-table-label tano-body-md" scope="row">
+                      <th className="hp-table-label body-md" scope="row">
                         {label}
                       </th>
                       {cells.map((cell, cellIndex) => (
                         <td
-                          className="tano-body-md"
+                          className="body-md"
                           data-highlight={cellIndex === 0 ? "false" : "true"}
                           key={`${headingId}-${rowIndex}-${cellIndex}`}
                         >

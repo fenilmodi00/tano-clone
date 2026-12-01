@@ -9,6 +9,7 @@ import {
 import { CASE_STUDIES } from "@/components/media/case-studies";
 import type { CaseBannerItem } from "@/components/media/case-studies";
 import { BandHeading } from "@/components/sections/band-heading";
+import { wordmarkPath, wordmarkViewBox } from "@/components/layout/logo-svg";
 import { CaseBannerDeck } from "@/components/sections/case-banners";
 import { ClosingBand } from "@/components/sections/closing-band";
 import { FaqSection } from "@/components/sections/faq-section";
@@ -23,7 +24,7 @@ const HOME_CASE_DECK: CaseBannerItem[] = [
   { ...helloFresh, hue: "lime", level: 2, actionLabel: "Read the case study" },
 ];
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -31,12 +32,12 @@ export function CapturedBody() {
         <HeroGlow />
         <div className="hp-container hp-hero-field">
           <div className="hp-hero-copy" data-rv-skip data-rv-onload>
-            <h1 className="hp-hero-title tano-display-lg">
+            <h1 className="hp-hero-title display-lg">
               <span>The Creator</span>
               <span>Advertising Platform</span>
             </h1>
-            <p className="hp-hero-sub tano-body-para-md">
-              Tano enables consumer brands to partner with creators programmatically, running it
+            <p className="hp-hero-sub body-para-md">
+              Kaplun enables consumer brands to partner with creators programmatically, running it
               like a performance channel. Everything from creator sourcing to outreach, payment and
               reporting is handled for you.
             </p>
@@ -62,7 +63,7 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/extras/a3d1b3db514b259a7324888f4fd0cc771420a787-2400x1800.webp"
+                      src="/sites/kaplun/extras/a3d1b3db514b259a7324888f4fd0cc771420a787-2400x1800.webp"
                       fetchPriority="high"
                       className="hp-camp-backdrop"
                       data-live="true"
@@ -83,7 +84,7 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/extras/8ccb7003ec4dd5506b0fd00e99fae9993a4fe5df-2400x1129.webp"
+                      src="/sites/kaplun/extras/8ccb7003ec4dd5506b0fd00e99fae9993a4fe5df-2400x1129.webp"
                       loading="lazy"
                       fetchPriority="low"
                       className="hp-camp-backdrop"
@@ -103,9 +104,9 @@ export function CapturedBody() {
                         loop
                         muted
                         playsInline
-                        poster="/sites/tano/images/tano-25.jpg"
+                        poster="/sites/kaplun/images/kaplun-25.jpg"
                         preload="none"
-                        src="/sites/tano/extras/1eabace16b5517e329d4a165bf497036ebacf433.mp4"
+                        src="/sites/kaplun/extras/1eabace16b5517e329d4a165bf497036ebacf433.mp4"
                       />
                       <span aria-hidden="true" className="hp-camp-video-blur" />
                       <span aria-hidden="true" className="hp-camp-video-fade" />
@@ -123,7 +124,7 @@ export function CapturedBody() {
                             bottom: 0,
                             color: "transparent",
                           }}
-                          src="/sites/tano/images/tano-2.png"
+                          src="/sites/kaplun/images/kaplun-2.png"
                         />
                       </span>
                     </div>
@@ -154,7 +155,7 @@ export function CapturedBody() {
                               bottom: 0,
                               color: "transparent",
                             }}
-                            src="/sites/tano/images/tano-118.jpg"
+                            src="/sites/kaplun/images/kaplun-118.jpg"
                           />
                         </span>
                         <span className="hp-camp-gift-name">The Sunshine Bouquet</span>
@@ -231,7 +232,7 @@ export function CapturedBody() {
                               height={72}
                               decoding="async"
                               style={{ color: "transparent" }}
-                              src="/sites/tano/images/tano-81.jpg"
+                              src="/sites/kaplun/images/kaplun-81.jpg"
                             />
                           </span>
                           <span className="wire-lockup-who">
@@ -258,7 +259,7 @@ export function CapturedBody() {
                                 cy={0}
                                 gradientTransform="matrix(-73.3295 -212.012 181.351 -72.7727 153.8000 189.9900)"
                                 gradientUnits="userSpaceOnUse"
-                                id="tano-glyph-spectrum-homereplica-1"
+                                id="glyph-spectrum-home-1"
                                 r={1}
                               >
                                 <stop offset={0} stopColor="var(--spectrum-cyan, #46b7d1)" />
@@ -268,7 +269,7 @@ export function CapturedBody() {
                             </defs>
                             <path
                               d="M88.0338 4.00741C94.2708 -1.07111 103.169 -0.35695 113.68 0.954679C124.143 2.59856 132.893 4.37172 137.492 10.9771C142.074 17.5585 141.747 29.3607 140.316 40.69C140.299 40.7994 139.455 46.8137 138.263 55.3068C138.066 56.7112 139.348 57.871 140.72 57.5277C158.642 53.0441 177.219 48.3977 177.41 48.3473C188.497 45.7363 200.169 44.1752 207.176 48.0563C214.209 51.9519 216.882 60.4922 219.606 70.7545C222.006 81.0979 223.645 89.8961 219.26 96.6461C214.89 103.371 203.853 107.488 192.84 110.402C192.649 110.447 174.818 114.9 157.244 119.29C155.723 119.67 155.214 121.579 156.341 122.67C167.99 133.945 178.721 144.331 178.849 144.452C186.933 152.496 194.438 161.595 194.868 169.61C195.3 177.654 189.494 184.452 182.258 192.207C174.781 199.728 168.207 205.784 160.174 205.632C152.17 205.48 142.84 198.277 134.54 190.458C134.357 190.276 110.985 167.638 95.749 152.879C94.8364 151.995 93.3481 152.183 92.6759 153.262C82.6871 169.296 72.0716 186.34 71.965 186.516C65.798 196.117 58.4822 205.369 50.7527 207.458C42.9946 209.554 35.1552 205.272 26.0855 199.788C17.1935 194.019 9.91902 188.831 8.39701 180.922C6.88068 173.04 11.9679 162.392 17.8709 152.626C18.0005 152.424 32.9447 128.454 44.0686 110.613C44.5958 109.767 44.4196 108.663 43.6575 108.022C30.5698 97.0155 17.998 86.4428 17.8505 86.3219C9.2263 78.8625 1.10598 70.3116 0.119118 62.3463C-0.871353 54.3518 4.44807 47.1643 11.1271 38.9225C18.0624 30.8963 24.1984 24.3953 32.2226 23.985C40.2175 23.5762 50.0271 30.1093 58.8513 37.3297C58.9474 37.4127 64.3671 41.9737 71.7693 48.2037C72.9695 49.2138 74.8114 48.5053 75.0292 46.9494C76.2575 38.1756 77.1354 31.9084 77.1505 31.7897C78.8896 20.5037 81.8197 9.06748 88.0338 4.00741Z"
-                              fill="url(#tano-glyph-spectrum-homereplica-1)"
+                              fill="url(#glyph-spectrum-home-1)"
                             />
                           </svg>
                         </span>
@@ -292,7 +293,7 @@ export function CapturedBody() {
                                 height={48}
                                 decoding="async"
                                 style={{ color: "transparent" }}
-                                src="/sites/tano/images/tano-81.jpg"
+                                src="/sites/kaplun/images/kaplun-81.jpg"
                               />
                             </span>
                           </span>
@@ -316,7 +317,7 @@ export function CapturedBody() {
                                 cy={0}
                                 gradientTransform="matrix(-73.3295 -212.012 181.351 -72.7727 153.8000 189.9900)"
                                 gradientUnits="userSpaceOnUse"
-                                id="tano-glyph-spectrum-homereplica-2"
+                                id="glyph-spectrum-home-2"
                                 r={1}
                               >
                                 <stop offset={0} stopColor="var(--spectrum-cyan, #46b7d1)" />
@@ -326,7 +327,7 @@ export function CapturedBody() {
                             </defs>
                             <path
                               d="M88.0338 4.00741C94.2708 -1.07111 103.169 -0.35695 113.68 0.954679C124.143 2.59856 132.893 4.37172 137.492 10.9771C142.074 17.5585 141.747 29.3607 140.316 40.69C140.299 40.7994 139.455 46.8137 138.263 55.3068C138.066 56.7112 139.348 57.871 140.72 57.5277C158.642 53.0441 177.219 48.3977 177.41 48.3473C188.497 45.7363 200.169 44.1752 207.176 48.0563C214.209 51.9519 216.882 60.4922 219.606 70.7545C222.006 81.0979 223.645 89.8961 219.26 96.6461C214.89 103.371 203.853 107.488 192.84 110.402C192.649 110.447 174.818 114.9 157.244 119.29C155.723 119.67 155.214 121.579 156.341 122.67C167.99 133.945 178.721 144.331 178.849 144.452C186.933 152.496 194.438 161.595 194.868 169.61C195.3 177.654 189.494 184.452 182.258 192.207C174.781 199.728 168.207 205.784 160.174 205.632C152.17 205.48 142.84 198.277 134.54 190.458C134.357 190.276 110.985 167.638 95.749 152.879C94.8364 151.995 93.3481 152.183 92.6759 153.262C82.6871 169.296 72.0716 186.34 71.965 186.516C65.798 196.117 58.4822 205.369 50.7527 207.458C42.9946 209.554 35.1552 205.272 26.0855 199.788C17.1935 194.019 9.91902 188.831 8.39701 180.922C6.88068 173.04 11.9679 162.392 17.8709 152.626C18.0005 152.424 32.9447 128.454 44.0686 110.613C44.5958 109.767 44.4196 108.663 43.6575 108.022C30.5698 97.0155 17.998 86.4428 17.8505 86.3219C9.2263 78.8625 1.10598 70.3116 0.119118 62.3463C-0.871353 54.3518 4.44807 47.1643 11.1271 38.9225C18.0624 30.8963 24.1984 24.3953 32.2226 23.985C40.2175 23.5762 50.0271 30.1093 58.8513 37.3297C58.9474 37.4127 64.3671 41.9737 71.7693 48.2037C72.9695 49.2138 74.8114 48.5053 75.0292 46.9494C76.2575 38.1756 77.1354 31.9084 77.1505 31.7897C78.8896 20.5037 81.8197 9.06748 88.0338 4.00741Z"
-                              fill="url(#tano-glyph-spectrum-homereplica-2)"
+                              fill="url(#glyph-spectrum-home-2)"
                             />
                           </svg>
                         </span>
@@ -474,170 +475,170 @@ export function CapturedBody() {
               </ol>
               <div className="hp-hero-strip-row" data-rv-skip>
                 <div className="hp-hero-strip-dock" data-floating="false" data-intro="false">
-                  <p className="hp-hero-strip-caption tano-body-mono-xs">
-                    Tano agents are working:
+                  <p className="hp-hero-strip-caption body-mono-xs">
+                    Kaplun agents are working:
                   </p>
-                  <div aria-label="Live on Tano" className="hp-hero-strip" role="group">
+                  <div aria-label="Live on Kaplun" className="hp-hero-strip" role="group">
                     <div className="hp-hero-strip-run">
                       <span className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           £14.50
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">median CAC</span>
+                        <span className="hp-loop-stat-label body-mono-xs">median CAC</span>
                       </span>
                       <span className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           70,023
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           products seeded
                         </span>
                       </span>
                       <span className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           17,340
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           content-active creators
                         </span>
                       </span>
                       <span className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           8.7
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           average posts per creator
                         </span>
                       </span>
                       <span className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           4,320
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           sales-active creators
                         </span>
                       </span>
                       <span className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           14.7
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           average sales per creator
                         </span>
                       </span>
                       <span className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           3,394
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           pieces of content whitelisted
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           £14.50
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">median CAC</span>
+                        <span className="hp-loop-stat-label body-mono-xs">median CAC</span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           70,023
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           products seeded
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           17,340
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           content-active creators
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           8.7
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           average posts per creator
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           4,320
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           sales-active creators
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           14.7
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           average sales per creator
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           3,394
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           pieces of content whitelisted
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           £14.50
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">median CAC</span>
+                        <span className="hp-loop-stat-label body-mono-xs">median CAC</span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           70,023
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           products seeded
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           17,340
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           content-active creators
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           8.7
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           average posts per creator
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           4,320
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           sales-active creators
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           14.7
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           average sales per creator
                         </span>
                       </span>
                       <span aria-hidden="true" className="hp-hero-stat">
-                        <span className="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">
+                        <span className="hp-loop-stat-chip hp-hero-stat-chip body-xs">
                           3,394
                         </span>
-                        <span className="hp-loop-stat-label tano-body-mono-xs">
+                        <span className="hp-loop-stat-label body-mono-xs">
                           pieces of content whitelisted
                         </span>
                       </span>
@@ -661,7 +662,7 @@ export function CapturedBody() {
           <BandHeading
             align="centre"
             titleId="loop-title"
-            subtitle="Tano runs your creator programme as an iterative loop that continuously improves and scales to your needs. Run thousands of creator partnerships with the care you’d give ten."
+            subtitle="Kaplun runs your creator programme as an iterative loop that continuously improves and scales to your needs. Run thousands of creator partnerships with the care you’d give ten."
           >
                 <span className="hp-title-words">Creator programmes</span>
                 <span className="hp-title-words">that scale</span>
@@ -809,33 +810,33 @@ export function CapturedBody() {
             <div aria-live="off" className="hp-pp-copy">
               <div className="hp-pp-slide" data-live="true">
                 <p
-                  className="hp-pp-owner tano-body-mono-sm"
+                  className="hp-pp-owner body-mono-sm"
                   data-owner="you"
                   style={{ "--hp-steps-count": 4, "--hp-steps-index": 0 }}
                 >
                   <span>01</span>
                   <span>Set by you</span>
                 </p>
-                <h3 className="hp-steps-label tano-heading-md">Your setup</h3>
-                <p className="hp-steps-body tano-body-para-md">
+                <h3 className="hp-steps-label heading-md">Your setup</h3>
+                <p className="hp-steps-body body-para-md">
                   You choose what the programme is for, which products to gift and the guardrails
                   every creator works within, such as no competitor partnerships and a clear #ad on
-                  every post. Everything Tano does next works from this setup, so the programme
+                  every post. Everything Kaplun does next works from this setup, so the programme
                   starts out pointing the way you want.
                 </p>
               </div>
               <div aria-hidden="true" className="hp-pp-slide" data-live="false">
                 <p
-                  className="hp-pp-owner tano-body-mono-sm"
-                  data-owner="tano"
+                  className="hp-pp-owner body-mono-sm"
+                  data-owner="own"
                   style={{ "--hp-steps-count": 4, "--hp-steps-index": 1 }}
                 >
                   <span>02</span>
-                  <span>Run by Tano</span>
+                  <span>Run by Kaplun</span>
                 </p>
-                <h3 className="hp-steps-label tano-heading-md">Find your creators</h3>
-                <p className="hp-steps-body tano-body-para-md">
-                  Tano scores thousands of creators on how likely they are to post and sell for you,
+                <h3 className="hp-steps-label heading-md">Find your creators</h3>
+                <p className="hp-steps-body body-para-md">
+                  Kaplun scores thousands of creators on how likely they are to post and sell for you,
                   working from your objective and within your guardrails. Those whose audiences buy
                   through links and who clear every guardrail are shortlisted, so the creators you
                   gift to are the ones most likely to sell.
@@ -843,16 +844,16 @@ export function CapturedBody() {
               </div>
               <div aria-hidden="true" className="hp-pp-slide" data-live="false">
                 <p
-                  className="hp-pp-owner tano-body-mono-sm"
-                  data-owner="tano"
+                  className="hp-pp-owner body-mono-sm"
+                  data-owner="own"
                   style={{ "--hp-steps-count": 4, "--hp-steps-index": 2 }}
                 >
                   <span>03</span>
-                  <span>Run by Tano</span>
+                  <span>Run by Kaplun</span>
                 </p>
-                <h3 className="hp-steps-label tano-heading-md">Get them posting</h3>
-                <p className="hp-steps-body tano-body-para-md">
-                  Tano’s agents write to each shortlisted creator personally, drawing on their own
+                <h3 className="hp-steps-label heading-md">Get them posting</h3>
+                <p className="hp-steps-body body-para-md">
+                  Kaplun’s agents write to each shortlisted creator personally, drawing on their own
                   posts, then match a gift from your product range and book the delivery. Every
                   message stays within your guardrails, so creators reply to a conversation rather
                   than a template.
@@ -860,16 +861,16 @@ export function CapturedBody() {
               </div>
               <div aria-hidden="true" className="hp-pp-slide" data-live="false">
                 <p
-                  className="hp-pp-owner tano-body-mono-sm"
-                  data-owner="tano"
+                  className="hp-pp-owner body-mono-sm"
+                  data-owner="own"
                   style={{ "--hp-steps-count": 4, "--hp-steps-index": 3 }}
                 >
                   <span>04</span>
-                  <span>Run by Tano</span>
+                  <span>Run by Kaplun</span>
                 </p>
-                <h3 className="hp-steps-label tano-heading-md">Learn what works</h3>
-                <p className="hp-steps-body tano-body-para-md">
-                  Tano tests who to recruit, what to say and which incentive to offer, each measured
+                <h3 className="hp-steps-label heading-md">Learn what works</h3>
+                <p className="hp-steps-body body-para-md">
+                  Kaplun tests who to recruit, what to say and which incentive to offer, each measured
                   against your objective and your products. The winners scale on their own while the
                   tests keep running, so the programme keeps learning which creators, messages and
                   rewards sell best.
@@ -967,7 +968,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/print-bouquet-glass.jpg"
+                    src="/sites/kaplun/images/print-bouquet-glass.jpg"
                    loading="lazy"/>
                 </span>
                 <span
@@ -989,7 +990,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/print-letterbox-glass.jpg"
+                    src="/sites/kaplun/images/print-letterbox-glass.jpg"
                    loading="lazy"/>
                 </span>
                 <div className="hp-pp-scene" data-scene="inputs" style={{ "--beat": "1200ms" }}>
@@ -1038,7 +1039,7 @@ export function CapturedBody() {
                             height={64}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/sunshine-glass.jpg"
+                            src="/sites/kaplun/images/sunshine-glass.jpg"
                            loading="lazy"/>
                         </span>
                         Sunshine Bouquet
@@ -1068,7 +1069,7 @@ export function CapturedBody() {
                             height={64}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/dahlia-glass.jpg"
+                            src="/sites/kaplun/images/dahlia-glass.jpg"
                            loading="lazy"/>
                         </span>
                         Dahlia Bunch
@@ -1098,7 +1099,7 @@ export function CapturedBody() {
                             height={64}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/vase-glass-2.jpg"
+                            src="/sites/kaplun/images/vase-glass-2.jpg"
                            loading="lazy"/>
                         </span>
                         Stoneware Vase
@@ -1128,7 +1129,7 @@ export function CapturedBody() {
                             height={64}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/peach-glass.jpg"
+                            src="/sites/kaplun/images/peach-glass.jpg"
                            loading="lazy"/>
                         </span>
                         Peach Roses
@@ -1210,7 +1211,7 @@ export function CapturedBody() {
                     data-tone="paper"
                     style={{ "--at": "5.9" }}
                   >
-                    <p className="hp-pp-label" data-tano>
+                    <p className="hp-pp-label" data-own>
                       <svg
                         aria-hidden="true"
                         className="hp-pp-mark"
@@ -1225,7 +1226,7 @@ export function CapturedBody() {
                             cy={0}
                             gradientTransform="matrix(-73.3295 -212.012 181.351 -72.7727 153.8000 189.9900)"
                             gradientUnits="userSpaceOnUse"
-                            id="tano-glyph-spectrum-homereplica-3"
+                            id="glyph-spectrum-home-3"
                             r={1}
                           >
                             <stop offset={0} stopColor="var(--spectrum-cyan, #46b7d1)" />
@@ -1235,10 +1236,10 @@ export function CapturedBody() {
                         </defs>
                         <path
                           d="M88.0338 4.00741C94.2708 -1.07111 103.169 -0.35695 113.68 0.954679C124.143 2.59856 132.893 4.37172 137.492 10.9771C142.074 17.5585 141.747 29.3607 140.316 40.69C140.299 40.7994 139.455 46.8137 138.263 55.3068C138.066 56.7112 139.348 57.871 140.72 57.5277C158.642 53.0441 177.219 48.3977 177.41 48.3473C188.497 45.7363 200.169 44.1752 207.176 48.0563C214.209 51.9519 216.882 60.4922 219.606 70.7545C222.006 81.0979 223.645 89.8961 219.26 96.6461C214.89 103.371 203.853 107.488 192.84 110.402C192.649 110.447 174.818 114.9 157.244 119.29C155.723 119.67 155.214 121.579 156.341 122.67C167.99 133.945 178.721 144.331 178.849 144.452C186.933 152.496 194.438 161.595 194.868 169.61C195.3 177.654 189.494 184.452 182.258 192.207C174.781 199.728 168.207 205.784 160.174 205.632C152.17 205.48 142.84 198.277 134.54 190.458C134.357 190.276 110.985 167.638 95.749 152.879C94.8364 151.995 93.3481 152.183 92.6759 153.262C82.6871 169.296 72.0716 186.34 71.965 186.516C65.798 196.117 58.4822 205.369 50.7527 207.458C42.9946 209.554 35.1552 205.272 26.0855 199.788C17.1935 194.019 9.91902 188.831 8.39701 180.922C6.88068 173.04 11.9679 162.392 17.8709 152.626C18.0005 152.424 32.9447 128.454 44.0686 110.613C44.5958 109.767 44.4196 108.663 43.6575 108.022C30.5698 97.0155 17.998 86.4428 17.8505 86.3219C9.2263 78.8625 1.10598 70.3116 0.119118 62.3463C-0.871353 54.3518 4.44807 47.1643 11.1271 38.9225C18.0624 30.8963 24.1984 24.3953 32.2226 23.985C40.2175 23.5762 50.0271 30.1093 58.8513 37.3297C58.9474 37.4127 64.3671 41.9737 71.7693 48.2037C72.9695 49.2138 74.8114 48.5053 75.0292 46.9494C76.2575 38.1756 77.1354 31.9084 77.1505 31.7897C78.8896 20.5037 81.8197 9.06748 88.0338 4.00741Z"
-                          fill="url(#tano-glyph-spectrum-homereplica-3)"
+                          fill="url(#glyph-spectrum-home-3)"
                         />
                       </svg>
-                      <span className="hp-pp-label-tano">Handed to Tano</span>
+                      <span className="hp-pp-label-own">Handed to Kaplun</span>
                     </p>
                     <ul className="hp-pp-rows">
                       <li className="hp-pp-row">
@@ -1318,7 +1319,7 @@ export function CapturedBody() {
                       height={28}
                       decoding="async"
                       style={{ color: "transparent" }}
-                      src="/sites/tano/images/cursor-2.svg"
+                      src="/sites/kaplun/images/cursor-2.svg"
                      loading="lazy"/>
                   </span>
                 </div>
@@ -1340,13 +1341,13 @@ export function CapturedBody() {
             cue
             cueText="Swipe to read the thread →"
             titleId="conversations-title"
-            subtitle="Tano’s agents talk to every creator one to one, over email, giving each of them a personalised, high-touch experience they don’t receive elsewhere. Before each reply they read the brand’s rules and the creator’s whole history, so every conversation teaches Tano what that creator cares about, what works and what doesn’t."
+            subtitle="Kaplun’s agents talk to every creator one to one, over email, giving each of them a personalised, high-touch experience they don’t receive elsewhere. Before each reply they read the brand’s rules and the creator’s whole history, so every conversation teaches Kaplun what that creator cares about, what works and what doesn’t."
           >
                 <span className="hp-title-words">Every conversation</span>
                 <span className="hp-title-group">
                   <span className="hp-title-bind">
                     <span aria-hidden="true" className="hp-inline-icon" data-size="sm">
-                      <span className="tano-title-mark" data-tone="fill">
+                      <span className="title-mark" data-tone="fill">
                         <svg
                           viewBox="0 0 14 14"
                           width="100%"
@@ -1396,11 +1397,11 @@ export function CapturedBody() {
                   </defs>
                 </svg>
                 <div className="hp-convo-reads">
-                  <p className="hp-convo-kicker tano-body-mono-sm">Read before every reply</p>
+                  <p className="hp-convo-kicker body-mono-sm">Read before every reply</p>
                   <div className="hp-convo-source">
-                    <h3 className="hp-convo-source-name tano-heading-xs">Brand</h3>
+                    <h3 className="hp-convo-source-name heading-xs">Brand</h3>
                     <ul className="hp-convo-chips">
-                      <li className="hp-convo-chip tano-body-sm" data-key="voice">
+                      <li className="hp-convo-chip body-sm" data-key="voice">
                         <span aria-hidden="true" className="hp-convo-chip-icon">
                           <svg
                             viewBox="0 0 14 14"
@@ -1420,7 +1421,7 @@ export function CapturedBody() {
                         </span>
                         Tone of voice
                       </li>
-                      <li className="hp-convo-chip tano-body-sm" data-key="brief">
+                      <li className="hp-convo-chip body-sm" data-key="brief">
                         <span aria-hidden="true" className="hp-convo-chip-icon">
                           <svg
                             viewBox="0 0 14 14"
@@ -1440,7 +1441,7 @@ export function CapturedBody() {
                         </span>
                         Programme details
                       </li>
-                      <li className="hp-convo-chip tano-body-sm" data-key="verdicts">
+                      <li className="hp-convo-chip body-sm" data-key="verdicts">
                         <span aria-hidden="true" className="hp-convo-chip-icon">
                           <svg
                             viewBox="0 0 14 14"
@@ -1463,9 +1464,9 @@ export function CapturedBody() {
                     </ul>
                   </div>
                   <div className="hp-convo-source">
-                    <h3 className="hp-convo-source-name tano-heading-xs">Creator</h3>
+                    <h3 className="hp-convo-source-name heading-xs">Creator</h3>
                     <ul className="hp-convo-chips">
-                      <li className="hp-convo-chip tano-body-sm" data-key="thread">
+                      <li className="hp-convo-chip body-sm" data-key="thread">
                         <span aria-hidden="true" className="hp-convo-chip-icon">
                           <svg
                             viewBox="0 0 14 14"
@@ -1485,7 +1486,7 @@ export function CapturedBody() {
                         </span>
                         Every thread
                       </li>
-                      <li className="hp-convo-chip tano-body-sm" data-key="gift">
+                      <li className="hp-convo-chip body-sm" data-key="gift">
                         <span aria-hidden="true" className="hp-convo-chip-icon">
                           <svg
                             viewBox="0 0 14 14"
@@ -1505,7 +1506,7 @@ export function CapturedBody() {
                         </span>
                         Delivered gifts
                       </li>
-                      <li className="hp-convo-chip tano-body-sm" data-key="code">
+                      <li className="hp-convo-chip body-sm" data-key="code">
                         <span aria-hidden="true" className="hp-convo-chip-icon">
                           <svg
                             viewBox="0 0 14 14"
@@ -1525,7 +1526,7 @@ export function CapturedBody() {
                         </span>
                         Product codes
                       </li>
-                      <li className="hp-convo-chip tano-body-sm" data-key="posts">
+                      <li className="hp-convo-chip body-sm" data-key="posts">
                         <span aria-hidden="true" className="hp-convo-chip-icon">
                           <svg
                             viewBox="0 0 14 14"
@@ -1556,17 +1557,17 @@ export function CapturedBody() {
                     decoding="async"
                     className="hp-convo-app-icon"
                     style={{ color: "transparent" }}
-                    src="/sites/tano/images/tano-app-icon.png"
+                    src="/sites/kaplun/images/kaplun-app-icon.png"
                    loading="lazy"/>
                 </div>
                 <figure className="hp-convo-chat">
-                  <figcaption className="hp-convo-kicker tano-body-mono-sm">
+                  <figcaption className="hp-convo-kicker body-mono-sm">
                     Messages with the creator
                   </figcaption>
                   <ol className="hp-convo-thread">
                     <li className="hp-convo-message" data-from="agent">
                       <span className="wire-visually-hidden">Ava at Ochre: </span>
-                      <p className="hp-convo-bubble tano-body-sm">
+                      <p className="hp-convo-bubble body-sm">
                         Hey Lena!{" "}
                         <mark className="hp-convo-fact" data-key="thread">
                           Hope the deload week went well
@@ -1576,7 +1577,7 @@ export function CapturedBody() {
                     </li>
                     <li className="hp-convo-message" data-from="agent">
                       <span className="wire-visually-hidden">Ava at Ochre: </span>
-                      <p className="hp-convo-bubble tano-body-sm">
+                      <p className="hp-convo-bubble body-sm">
                         Glad{" "}
                         <mark className="hp-convo-fact" data-key="gift">
                           the gift arrived on Tuesday
@@ -1590,7 +1591,7 @@ export function CapturedBody() {
                     </li>
                     <li className="hp-convo-message" data-from="creator">
                       <span className="wire-visually-hidden">Lena: </span>
-                      <p className="hp-convo-bubble tano-body-sm">
+                      <p className="hp-convo-bubble body-sm">
                         Thank you! The candle’s already half gone.
                       </p>
                       <img
@@ -1600,25 +1601,25 @@ export function CapturedBody() {
                         decoding="async"
                         className="hp-convo-avatar"
                         style={{ color: "transparent" }}
-                        src="/sites/tano/images/avatar-15.jpg"
+                        src="/sites/kaplun/images/avatar-15.jpg"
                        loading="lazy"/>
                     </li>
                     <li className="hp-convo-message" data-from="agent">
                       <span className="wire-visually-hidden">Ava at Ochre: </span>
-                      <p className="hp-convo-bubble tano-body-sm">
+                      <p className="hp-convo-bubble body-sm">
                         <mark className="hp-convo-fact" data-key="voice">
                           Love that
                         </mark>
                         ! Your code{" "}
                         <mark className="hp-convo-fact" data-key="code">
-                          TANOCAMPAIGN
+                          KAPLUNCAMPAIGN
                         </mark>{" "}
                         is still live.
                       </p>
                     </li>
                     <li className="hp-convo-message" data-from="agent">
                       <span className="wire-visually-hidden">Ava at Ochre: </span>
-                      <p className="hp-convo-bubble tano-body-sm">
+                      <p className="hp-convo-bubble body-sm">
                         Could{" "}
                         <mark className="hp-convo-fact" data-key="brief">
                           your second post go up by Friday
@@ -1632,7 +1633,7 @@ export function CapturedBody() {
                     </li>
                     <li className="hp-convo-message" data-from="creator">
                       <span className="wire-visually-hidden">Lena: </span>
-                      <p className="hp-convo-bubble tano-body-sm">Sounds good. Friday it is!</p>
+                      <p className="hp-convo-bubble body-sm">Sounds good. Friday it is!</p>
                       <img
                         alt=""
                         width={64}
@@ -1640,7 +1641,7 @@ export function CapturedBody() {
                         decoding="async"
                         className="hp-convo-avatar"
                         style={{ color: "transparent" }}
-                        src="/sites/tano/images/avatar-15.jpg"
+                        src="/sites/kaplun/images/avatar-15.jpg"
                        loading="lazy"/>
                     </li>
                   </ol>
@@ -1663,13 +1664,13 @@ export function CapturedBody() {
             cue
             cueText="Swipe to see every result →"
             titleId="loop-title-kloop"
-            subtitle="Tano tests creators, messages, incentives and content side by side, then compares what each combination converts. The best sellers join your proven pool, and every round starts from what worked, so your programme gets cheaper to run."
+            subtitle="Kaplun tests creators, messages, incentives and content side by side, then compares what each combination converts. The best sellers join your proven pool, and every round starts from what worked, so your programme gets cheaper to run."
           >
                 <span className="hp-title-words">Every result</span>
                 <span className="hp-title-group">
                   <span className="hp-title-bind">
                     <span aria-hidden="true" className="hp-inline-icon" data-size="sm">
-                      <span className="tano-title-mark" data-tone="fill">
+                      <span className="title-mark" data-tone="fill">
                         <svg
                           viewBox="0 0 14 14"
                           width="100%"
@@ -1721,7 +1722,7 @@ export function CapturedBody() {
                 </svg>
                 <div className="hp-xl-card" data-col="setup">
                   <div className="hp-xl-group">
-                    <p className="hp-xl-label tano-body-mono-xs">Product</p>
+                    <p className="hp-xl-label body-mono-xs">Product</p>
                     <div className="hp-xl-product">
                       <img
                         alt=""
@@ -1730,28 +1731,28 @@ export function CapturedBody() {
                         decoding="async"
                         className="hp-xl-product-shot"
                         style={{ color: "transparent" }}
-                        src="/sites/tano/images/the-sunshine.jpg"
+                        src="/sites/kaplun/images/the-sunshine.jpg"
                        loading="lazy"/>
-                      <span className="hp-xl-product-name tano-body-sm">
+                      <span className="hp-xl-product-name body-sm">
                         The Sunshine Bouquet<span className="hp-xl-soft">Bloom &amp; Wild</span>
                       </span>
                     </div>
                   </div>
                   <div className="hp-xl-group">
-                    <p className="hp-xl-label tano-body-mono-xs">Creator personas</p>
+                    <p className="hp-xl-label body-mono-xs">Creator personas</p>
                     <ul className="hp-xl-chips">
-                      <li className="hp-xl-chip tano-body-sm" data-picked="true">
+                      <li className="hp-xl-chip body-sm" data-picked="true">
                         <span className="wire-visually-hidden">Trying this round: </span>Home and
                         lifestyle
                       </li>
-                      <li className="hp-xl-chip tano-body-sm">New parents</li>
-                      <li className="hp-xl-chip tano-body-sm">Gift givers</li>
-                      <li className="hp-xl-chip tano-body-sm">Plant lovers</li>
-                      <li className="hp-xl-chip tano-body-sm">Dinner hosts</li>
+                      <li className="hp-xl-chip body-sm">New parents</li>
+                      <li className="hp-xl-chip body-sm">Gift givers</li>
+                      <li className="hp-xl-chip body-sm">Plant lovers</li>
+                      <li className="hp-xl-chip body-sm">Dinner hosts</li>
                     </ul>
                   </div>
                   <div className="hp-xl-group hp-xl-proven" data-group="proven">
-                    <p className="hp-xl-label tano-body-mono-xs">Proven creators</p>
+                    <p className="hp-xl-label body-mono-xs">Proven creators</p>
                     <span className="wire-visually-hidden">14 proven creators</span>
                     <span aria-hidden="true" className="hp-xl-pot">
                       <span aria-label="" className="wire-lockup" data-size="sm" role="img">
@@ -1762,7 +1763,7 @@ export function CapturedBody() {
                             height={72}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/avatar-03.jpg"
+                            src="/sites/kaplun/images/avatar-03.jpg"
                            loading="lazy"/>
                         </span>
                       </span>
@@ -1774,7 +1775,7 @@ export function CapturedBody() {
                             height={72}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/avatar-07.jpg"
+                            src="/sites/kaplun/images/avatar-07.jpg"
                            loading="lazy"/>
                         </span>
                       </span>
@@ -1786,7 +1787,7 @@ export function CapturedBody() {
                             height={72}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/avatar-11.jpg"
+                            src="/sites/kaplun/images/avatar-11.jpg"
                            loading="lazy"/>
                         </span>
                       </span>
@@ -1798,7 +1799,7 @@ export function CapturedBody() {
                             height={72}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/avatar-14.jpg"
+                            src="/sites/kaplun/images/avatar-14.jpg"
                            loading="lazy"/>
                         </span>
                       </span>
@@ -1810,7 +1811,7 @@ export function CapturedBody() {
                             height={72}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/avatar-18.jpg"
+                            src="/sites/kaplun/images/avatar-18.jpg"
                            loading="lazy"/>
                         </span>
                       </span>
@@ -1822,7 +1823,7 @@ export function CapturedBody() {
                             height={72}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/avatar-20.jpg"
+                            src="/sites/kaplun/images/avatar-20.jpg"
                            loading="lazy"/>
                         </span>
                       </span>
@@ -1834,7 +1835,7 @@ export function CapturedBody() {
                             height={72}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/avatar-22.jpg"
+                            src="/sites/kaplun/images/avatar-22.jpg"
                            loading="lazy"/>
                         </span>
                       </span>
@@ -1846,7 +1847,7 @@ export function CapturedBody() {
                             height={72}
                             decoding="async"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/avatar-24.jpg"
+                            src="/sites/kaplun/images/avatar-24.jpg"
                            loading="lazy"/>
                         </span>
                       </span>
@@ -1855,31 +1856,31 @@ export function CapturedBody() {
                 </div>
                 <div className="hp-xl-col" data-col="race">
                   <div aria-hidden="true" className="hp-xl-head">
-                    <span className="tano-body-mono-xs">
+                    <span className="body-mono-xs">
                       <span className="hp-xl-head-step">01</span>Messaging
                     </span>
-                    <span className="tano-body-mono-xs">
+                    <span className="body-mono-xs">
                       <span className="hp-xl-head-step">02</span>Incentivise
                     </span>
-                    <span className="tano-body-mono-xs">
+                    <span className="body-mono-xs">
                       <span className="hp-xl-head-step">03</span>Content
                     </span>
-                    <span className="tano-body-mono-xs">Result</span>
+                    <span className="body-mono-xs">Result</span>
                   </div>
                   <ol className="hp-xl-race">
                     <li className="hp-xl-runner" data-lead="true">
-                      <span className="tano-body-sm">
+                      <span className="body-sm">
                         <span className="wire-visually-hidden">In place 1. Message: </span>Variant A
                       </span>
-                      <span className="tano-body-sm">
+                      <span className="body-sm">
                         <span className="wire-visually-hidden">Incentive: </span>Commission increase
                       </span>
-                      <span className="tano-body-sm">
+                      <span className="body-sm">
                         <span className="wire-visually-hidden">Content: </span>A letterbox unboxing,
                         the first look on camera
                       </span>
                       <span className="hp-xl-result">
-                        <span className="hp-xl-rate tano-heading-sm">
+                        <span className="hp-xl-rate heading-sm">
                           <span className="wire-visually-hidden">Converts at </span>4.3%
                         </span>
                         <span aria-hidden="true" className="hp-xl-bar" data-lead="true">
@@ -1888,18 +1889,18 @@ export function CapturedBody() {
                       </span>
                     </li>
                     <li className="hp-xl-runner">
-                      <span className="tano-body-sm">
+                      <span className="body-sm">
                         <span className="wire-visually-hidden">In place 2. Message: </span>Variant B
                       </span>
-                      <span className="tano-body-sm">
+                      <span className="body-sm">
                         <span className="wire-visually-hidden">Incentive: </span>Bouquet and code
                       </span>
-                      <span className="tano-body-sm">
+                      <span className="body-sm">
                         <span className="wire-visually-hidden">Content: </span>Styling the bunch in
                         a vase at home
                       </span>
                       <span className="hp-xl-result">
-                        <span className="hp-xl-rate tano-heading-sm">
+                        <span className="hp-xl-rate heading-sm">
                           <span className="wire-visually-hidden">Converts at </span>3.6%
                         </span>
                         <span aria-hidden="true" className="hp-xl-bar">
@@ -1908,18 +1909,18 @@ export function CapturedBody() {
                       </span>
                     </li>
                     <li className="hp-xl-runner">
-                      <span className="tano-body-sm">
+                      <span className="body-sm">
                         <span className="wire-visually-hidden">In place 3. Message: </span>Variant C
                       </span>
-                      <span className="tano-body-sm">
+                      <span className="body-sm">
                         <span className="wire-visually-hidden">Incentive: </span>Monthly bouquet
                       </span>
-                      <span className="tano-body-sm">
+                      <span className="body-sm">
                         <span className="wire-visually-hidden">Content: </span>Gifting a friend, the
                         doorstep surprise
                       </span>
                       <span className="hp-xl-result">
-                        <span className="hp-xl-rate tano-heading-sm">
+                        <span className="hp-xl-rate heading-sm">
                           <span className="wire-visually-hidden">Converts at </span>2.4%
                         </span>
                         <span aria-hidden="true" className="hp-xl-bar">
@@ -1929,9 +1930,9 @@ export function CapturedBody() {
                     </li>
                   </ol>
                   <figure className="hp-xl-cac">
-                    <figcaption className="tano-body-mono-xs">CAC by variant</figcaption>
+                    <figcaption className="body-mono-xs">CAC by variant</figcaption>
                     <span className="hp-xl-cac-row">
-                      <span className="hp-xl-cac-value tano-heading-sm">£32.10</span>
+                      <span className="hp-xl-cac-value heading-sm">£32.10</span>
                       <svg
                         aria-hidden="true"
                         className="hp-xl-cac-line"
@@ -1977,7 +1978,7 @@ export function CapturedBody() {
             <BandHeading
               align="centre"
               titleId="deck-title-caseDeck"
-              subtitle="Leading consumer brands, and the results they have seen with Tano."
+              subtitle="Leading consumer brands, and the results they have seen with Kaplun."
             >
                   <span className="hp-title-words">Don’t take it</span>
                   <span className="hp-title-words">from us,</span>
@@ -2003,13 +2004,13 @@ export function CapturedBody() {
               <BandHeading
                 align="start"
                 titleId="tracking-title"
-                subtitle="Connect Tano with our Shopify app or API, and every creator action is attributed automatically."
+                subtitle="Connect Kaplun with our Shopify app or API, and every creator action is attributed automatically."
               >
                     <span className="hp-title-words">Everything</span>
                     <span className="hp-title-group">
                       <span className="hp-title-bind">
                         <span aria-hidden="true" className="hp-inline-icon" data-size="sm">
-                          <span className="tano-title-mark" data-tone="fill">
+                          <span className="title-mark" data-tone="fill">
                             <svg
                               viewBox="0 0 14 14"
                               width="100%"
@@ -2112,17 +2113,17 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/extras/1d409d97d28fbe2eb6df78b95f3c1452248f6b21-400x400.jpg"
+                  src="/sites/kaplun/extras/1d409d97d28fbe2eb6df78b95f3c1452248f6b21-400x400.jpg"
                  loading="lazy"/>
               </span>
               <div className="hp-track-cards">
                 <article className="hp-track-card" data-live="true">
                   <div className="hp-track-product">
                     <div className="hp-tm" data-micro="link">
-                      <span className="hp-tm-label tano-body-mono-xs">Tracked link</span>
+                      <span className="hp-tm-label body-mono-xs">Tracked link</span>
                       <span className="hp-tm-field">
-                        <span className="hp-tm-field-value tano-body-sm">
-                          www.tano.link/x7Kp9q2mWd
+                        <span className="hp-tm-field-value body-sm">
+                          go.kaplun.tech/x7Kp9q2mWd
                         </span>
                         <button
                           aria-label="Copy the tracked link"
@@ -2148,13 +2149,13 @@ export function CapturedBody() {
                       </span>
                       <span className="hp-tm-figure">
                         <span className="hp-tm-figure-value">312</span>
-                        <span className="hp-tm-unit tano-body-sm">clicks</span>
+                        <span className="hp-tm-unit body-sm">clicks</span>
                       </span>
                     </div>
                   </div>
                   <div className="hp-track-note">
-                    <h3 className="tano-heading-sm">Link tracking</h3>
-                    <p className="hp-sub tano-body-sm">
+                    <h3 className="heading-sm">Link tracking</h3>
+                    <p className="hp-sub body-sm">
                       Every click attributed to the creator who drove it.
                     </p>
                   </div>
@@ -2162,9 +2163,9 @@ export function CapturedBody() {
                 <article aria-hidden="true" className="hp-track-card" data-live="false" inert>
                   <div className="hp-track-product">
                     <div className="hp-tm" data-micro="code">
-                      <span className="hp-tm-label tano-body-mono-xs">Discount code</span>
+                      <span className="hp-tm-label body-mono-xs">Discount code</span>
                       <span className="hp-tm-field">
-                        <span className="hp-tm-field-value tano-body-sm">TANOCAMPAIGN</span>
+                        <span className="hp-tm-field-value body-sm">KAPLUNCAMPAIGN</span>
                         <button aria-label="Copy the code" className="hp-tm-copy" type="button">
                           <svg
                             viewBox="0 0 14 14"
@@ -2185,19 +2186,19 @@ export function CapturedBody() {
                       </span>
                       <span className="hp-tm-figure">
                         <span className="hp-tm-figure-value">14</span>
-                        <span className="hp-tm-unit tano-body-sm">orders</span>
+                        <span className="hp-tm-unit body-sm">orders</span>
                       </span>
                     </div>
                   </div>
                   <div className="hp-track-note">
-                    <h3 className="tano-heading-sm">Code redemption</h3>
-                    <p className="hp-sub tano-body-sm">Attribution on coupon use at checkout.</p>
+                    <h3 className="heading-sm">Code redemption</h3>
+                    <p className="hp-sub body-sm">Attribution on coupon use at checkout.</p>
                   </div>
                 </article>
                 <article aria-hidden="true" className="hp-track-card" data-live="false" inert>
                   <div className="hp-track-product">
                     <div className="hp-tm" data-micro="post">
-                      <span className="hp-tm-label tano-body-mono-xs">Post logged</span>
+                      <span className="hp-tm-label body-mono-xs">Post logged</span>
                       <div className="hp-tm-split">
                         <span className="hp-tm-reel">
                           <img
@@ -2207,7 +2208,7 @@ export function CapturedBody() {
                             decoding="async"
                             className="hp-tm-reel-poster"
                             style={{ color: "transparent" }}
-                            src="/sites/tano/images/comp-vase-glass.jpg"
+                            src="/sites/kaplun/images/comp-vase-glass.jpg"
                            loading="lazy"/>
                           <span aria-hidden="true" className="hp-tm-play">
                             <svg
@@ -2228,7 +2229,7 @@ export function CapturedBody() {
                           </span>
                         </span>
                         <ul className="hp-tm-checklist">
-                          <li className="tano-body-sm">
+                          <li className="body-sm">
                             <svg
                               viewBox="0 0 14 14"
                               width="100%"
@@ -2295,8 +2296,8 @@ export function CapturedBody() {
                     </div>
                   </div>
                   <div className="hp-track-note">
-                    <h3 className="tano-heading-sm">Post monitoring</h3>
-                    <p className="hp-sub tano-body-sm">
+                    <h3 className="heading-sm">Post monitoring</h3>
+                    <p className="hp-sub body-sm">
                       Every creator post detected and stored, with usage rights logged.
                     </p>
                   </div>
@@ -2304,7 +2305,7 @@ export function CapturedBody() {
                 <article aria-hidden="true" className="hp-track-card" data-live="false" inert>
                   <div className="hp-track-product">
                     <div className="hp-tm" data-micro="seeding">
-                      <span className="hp-tm-label tano-body-mono-xs">Products sent</span>
+                      <span className="hp-tm-label body-mono-xs">Products sent</span>
                       <ul className="hp-tm-rows">
                         <li className="hp-tm-row">
                           <span className="hp-tm-packshot" style={{ backgroundColor: "#f5c451" }}>
@@ -2314,11 +2315,11 @@ export function CapturedBody() {
                               height={96}
                               decoding="async"
                               style={{ color: "transparent" }}
-                              src="/sites/tano/images/sunshine-glass.jpg"
+                              src="/sites/kaplun/images/sunshine-glass.jpg"
                              loading="lazy"/>
                           </span>
-                          <span className="hp-tm-row-name tano-body-mono-xs">Sunshine Bouquet</span>
-                          <span className="hp-tm-chip tano-body-xs" data-done>
+                          <span className="hp-tm-row-name body-mono-xs">Sunshine Bouquet</span>
+                          <span className="hp-tm-chip body-xs" data-done>
                             <svg
                               viewBox="0 0 14 14"
                               width="100%"
@@ -2345,11 +2346,11 @@ export function CapturedBody() {
                               height={96}
                               decoding="async"
                               style={{ color: "transparent" }}
-                              src="/sites/tano/images/peach-glass.jpg"
+                              src="/sites/kaplun/images/peach-glass.jpg"
                              loading="lazy"/>
                           </span>
-                          <span className="hp-tm-row-name tano-body-mono-xs">Peach Roses</span>
-                          <span className="hp-tm-chip tano-body-xs" data-done>
+                          <span className="hp-tm-row-name body-mono-xs">Peach Roses</span>
+                          <span className="hp-tm-chip body-xs" data-done>
                             <svg
                               viewBox="0 0 14 14"
                               width="100%"
@@ -2376,18 +2377,18 @@ export function CapturedBody() {
                               height={96}
                               decoding="async"
                               style={{ color: "transparent" }}
-                              src="/sites/tano/images/vase-glass-2.jpg"
+                              src="/sites/kaplun/images/vase-glass-2.jpg"
                              loading="lazy"/>
                           </span>
-                          <span className="hp-tm-row-name tano-body-mono-xs">Stoneware Vase</span>
-                          <span className="hp-tm-chip tano-body-xs">On its way</span>
+                          <span className="hp-tm-row-name body-mono-xs">Stoneware Vase</span>
+                          <span className="hp-tm-chip body-xs">On its way</span>
                         </li>
                       </ul>
                     </div>
                   </div>
                   <div className="hp-track-note">
-                    <h3 className="tano-heading-sm">Product seeding</h3>
-                    <p className="hp-sub tano-body-sm">Seeding levels monitored across SKUs.</p>
+                    <h3 className="heading-sm">Product seeding</h3>
+                    <p className="hp-sub body-sm">Seeding levels monitored across SKUs.</p>
                   </div>
                 </article>
               </div>
@@ -2407,7 +2408,7 @@ export function CapturedBody() {
             cue
             cueText="Swipe to see both sides →"
             titleId="stats-title"
-            subtitle="One team, one place, helping you get better outcomes, faster. What the brands get running on Tano, and the creators running alongside them."
+            subtitle="One team, one place, helping you get better outcomes, faster. What the brands get running on Kaplun, and the creators running alongside them."
           >
                 <span className="hp-title-words">Brands see the numbers.</span>
                 <span className="hp-title-group" data-mark="end">
@@ -2415,7 +2416,7 @@ export function CapturedBody() {
                   <span className="hp-title-bind">
                     <span className="hp-title-words">difference.</span>
                     <span aria-hidden="true" className="hp-inline-icon" data-size="sm">
-                      <span className="tano-title-mark" data-tone="fill">
+                      <span className="title-mark" data-tone="fill">
                         <svg
                           viewBox="0 0 14 14"
                           width="100%"
@@ -2882,7 +2883,7 @@ export function CapturedBody() {
             titleId="comparison-title"
             actions={<ButtonLink href={"/talk-to-us"} label={"Get started"} />}
           >
-                <span className="hp-title-words">How Tano compares.</span>
+                <span className="hp-title-words">How Kaplun compares.</span>
           </BandHeading>
           <div
             className="hp-reveal hp-comparison-card"
@@ -2893,50 +2894,32 @@ export function CapturedBody() {
             <div className="hp-comparison-scroll" role="region" aria-label="Comparison table">
               <table className="hp-table">
                 <caption className="wire-visually-hidden">
-                  Traditional agencies, Creator software, Tano compared
+                  Traditional agencies, Creator software, Kaplun compared
                 </caption>
                 <thead>
                   <tr>
                     <th scope="col">
                       <span className="wire-visually-hidden">Attribute</span>
                     </th>
-                    <th className="hp-table-head tano-body-md" data-highlight="false" scope="col">
+                    <th className="hp-table-head body-md" data-highlight="false" scope="col">
                       Traditional agencies
                     </th>
-                    <th className="hp-table-head tano-body-md" data-highlight="false" scope="col">
+                    <th className="hp-table-head body-md" data-highlight="false" scope="col">
                       Creator software
                     </th>
-                    <th className="hp-table-head tano-body-md" data-highlight="true" scope="col">
-                      <span className="wire-visually-hidden">Tano</span>
+                    <th className="hp-table-head body-md" data-highlight="true" scope="col">
+                      <span className="wire-visually-hidden">Kaplun</span>
                       <svg
                         aria-hidden="true"
                         className="hp-table-wordmark"
                         fill="none"
-                        viewBox="0 0 606.001 208"
                         overflow="visible"
+                        viewBox={wordmarkViewBox}
                         xmlns="http://www.w3.org/2000/svg"
                       >
                         <path
                           clipRule="evenodd"
-                          d="M280.001 40C282.21 40.0003 284.001 41.791 284.001 44V199.861C284.001 202.07 282.209 203.861 280 203.861H252C249.791 203.861 248.001 202.07 248.001 199.861V196C248.001 195.176 247.056 194.704 246.386 195.183C234.859 203.417 222.565 207.77 206.001 208C182.028 207.623 159.051 205.328 145.666 190.082C133.745 176.505 130.353 149.638 130.001 122C130.353 94.3625 133.828 67.5345 146.666 54.8213C161.051 40.5757 182.028 40.3767 206.001 40C222.502 40.2294 235.67 41.8333 246.385 48.8818C247.068 49.331 248.001 48.8534 248.001 48.0361V44C248.001 41.7909 249.792 40 252.001 40H280.001ZM207.001 76C176.001 76 166.001 80 166.001 124C166.001 168 176.001 172 207.001 172C238.001 172 248.001 168 248.001 124C248.001 80.0002 238.001 76 207.001 76Z"
-                          fill="currentColor"
-                          fillRule="evenodd"
-                        />
-                        <path
-                          clipRule="evenodd"
-                          d="M530.001 40C553.974 40.3767 577.95 41.5767 590.335 54.8223C602.675 68.0194 605.649 96.3628 606.001 122C605.649 147.637 602.675 177.885 590.335 191.082C577.95 204.327 553.974 207.623 530.001 208C506.028 207.623 482.052 204.327 469.667 191.082C457.327 177.885 454.353 147.638 454.001 122C454.353 96.3626 457.327 68.0193 469.667 54.8223C482.052 41.5769 506.028 40.3767 530.001 40ZM530.001 76C499.001 76 489.001 80 489.001 124C489.001 168 499.001 172 530.001 172C561.001 172 571.001 168 571.001 124C571.001 80.0002 561.001 76 530.001 76Z"
-                          fill="currentColor"
-                          fillRule="evenodd"
-                        />
-                        <path
-                          clipRule="evenodd"
-                          d="M72.001 0C74.2099 0.000263219 76.001 1.79102 76.001 4V42C76.001 43.1046 76.8964 44 78.001 44H116.001C118.21 44.0003 120.001 45.791 120.001 48V76C120.001 78.2091 118.209 80 116 80H78.001C76.8964 80 76.001 80.8954 76.001 82V152C76.001 164.25 79.0002 168 92.001 168H120.001C122.21 168 124.001 169.791 124.001 172V200C124.001 202.209 122.21 204 120.001 204H74.001C44.999 204 32.001 191.305 32.001 164V82C32.001 80.8956 31.1053 80.0003 30.001 80H4.00098C1.79184 80 1.61047e-08 78.2091 0 76V48C0 45.7909 1.79184 44 4.00098 44H30.001C31.1053 43.9997 32.001 43.1044 32.001 42V4C32.001 1.79086 33.7918 0 36.001 0H72.001Z"
-                          fill="currentColor"
-                          fillRule="evenodd"
-                        />
-                        <path
-                          clipRule="evenodd"
-                          d="M371.001 40C396.591 40.3767 415.95 42.0001 428.335 56C439.992 69.1771 444.001 95.0002 444.001 122V199.992C444.001 202.201 442.209 204 440 204H412.001C409.792 204 408.001 202.21 408.001 200.001V126C408.001 83.0002 402.59 76.0001 371.001 76C342.591 76 334.001 83 334.001 126C334.001 150.157 334 182.038 334 200.011C334 202.22 332.21 204 330.001 204H302.001C299.792 204 298.001 202.211 298.001 200.002V122C298.001 95 300.804 69 313.667 56C326.611 42.0002 346.591 40.3767 371.001 40Z"
+                          d={wordmarkPath}
                           fill="currentColor"
                           fillRule="evenodd"
                         />
@@ -2946,22 +2929,22 @@ export function CapturedBody() {
                 </thead>
                 <tbody>
                   <tr>
-                    <th className="hp-table-label tano-body-md" scope="row">
+                    <th className="hp-table-label body-md" scope="row">
                       Sourcing
                     </th>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Manual, relationship-based</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">
                           Self-serve search, operated by your team
                         </span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="true">
+                    <td className="body-md" data-highlight="true">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">AI-driven</span>
                         <button
@@ -2970,7 +2953,7 @@ export function CapturedBody() {
                           className="hp-table-info"
                           type="button"
                         >
-                          <span className="wire-visually-hidden">How Tano handles sourcing</span>
+                          <span className="wire-visually-hidden">How Kaplun handles sourcing</span>
                           <svg
                             viewBox="0 0 14 14"
                             width="100%"
@@ -2995,22 +2978,22 @@ export function CapturedBody() {
                     </td>
                   </tr>
                   <tr>
-                    <th className="hp-table-label tano-body-md" scope="row">
+                    <th className="hp-table-label body-md" scope="row">
                       Onboarding
                     </th>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">2 to 4 weeks</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">
                           Weeks of setup, training, and integration
                         </span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="true">
+                    <td className="body-md" data-highlight="true">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Under 24 hours</span>
                         <button
@@ -3019,7 +3002,7 @@ export function CapturedBody() {
                           className="hp-table-info"
                           type="button"
                         >
-                          <span className="wire-visually-hidden">How Tano handles onboarding</span>
+                          <span className="wire-visually-hidden">How Kaplun handles onboarding</span>
                           <svg
                             viewBox="0 0 14 14"
                             width="100%"
@@ -3044,20 +3027,20 @@ export function CapturedBody() {
                     </td>
                   </tr>
                   <tr>
-                    <th className="hp-table-label tano-body-md" scope="row">
+                    <th className="hp-table-label body-md" scope="row">
                       Scale
                     </th>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Typically under 50 creators</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Limited by your team’s capacity</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="true">
+                    <td className="body-md" data-highlight="true">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">10 to 1,000+ creators per campaign</span>
                         <button
@@ -3066,7 +3049,7 @@ export function CapturedBody() {
                           className="hp-table-info"
                           type="button"
                         >
-                          <span className="wire-visually-hidden">How Tano handles scale</span>
+                          <span className="wire-visually-hidden">How Kaplun handles scale</span>
                           <svg
                             viewBox="0 0 14 14"
                             width="100%"
@@ -3091,20 +3074,20 @@ export function CapturedBody() {
                     </td>
                   </tr>
                   <tr>
-                    <th className="hp-table-label tano-body-md" scope="row">
+                    <th className="hp-table-label body-md" scope="row">
                       Pricing
                     </th>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Custom quotes</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Per-seat subscriptions, often annual</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="true">
+                    <td className="body-md" data-highlight="true">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Paid on performance</span>
                         <button
@@ -3113,7 +3096,7 @@ export function CapturedBody() {
                           className="hp-table-info"
                           type="button"
                         >
-                          <span className="wire-visually-hidden">How Tano handles pricing</span>
+                          <span className="wire-visually-hidden">How Kaplun handles pricing</span>
                           <svg
                             viewBox="0 0 14 14"
                             width="100%"
@@ -3138,29 +3121,29 @@ export function CapturedBody() {
                     </td>
                   </tr>
                   <tr>
-                    <th className="hp-table-label tano-body-md" scope="row">
+                    <th className="hp-table-label body-md" scope="row">
                       Who runs it
                     </th>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">The agency’s team</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Your in-house team</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="true">
+                    <td className="body-md" data-highlight="true">
                       <span className="hp-table-answer">
-                        <span className="hp-table-cell">Tano, with in-house strategists</span>
+                        <span className="hp-table-cell">Kaplun, with in-house strategists</span>
                         <button
                           aria-describedby="compare-who-runs-it"
                           aria-expanded="false"
                           className="hp-table-info"
                           type="button"
                         >
-                          <span className="wire-visually-hidden">How Tano handles who runs it</span>
+                          <span className="wire-visually-hidden">How Kaplun handles who runs it</span>
                           <svg
                             viewBox="0 0 14 14"
                             width="100%"
@@ -3184,22 +3167,22 @@ export function CapturedBody() {
                     </td>
                   </tr>
                   <tr>
-                    <th className="hp-table-label tano-body-md" scope="row">
+                    <th className="hp-table-label body-md" scope="row">
                       Communication
                     </th>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Agency-led, capped at working hours</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">
                           Brand-led, too many conversations to manage
                         </span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="true">
+                    <td className="body-md" data-highlight="true">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">Agentic, messaging 24/7</span>
                         <button
@@ -3209,7 +3192,7 @@ export function CapturedBody() {
                           type="button"
                         >
                           <span className="wire-visually-hidden">
-                            How Tano handles communication
+                            How Kaplun handles communication
                           </span>
                           <svg
                             viewBox="0 0 14 14"
@@ -3235,20 +3218,20 @@ export function CapturedBody() {
                     </td>
                   </tr>
                   <tr>
-                    <th className="hp-table-label tano-body-md" scope="row">
+                    <th className="hp-table-label body-md" scope="row">
                       What you get
                     </th>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">A campaign</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="false">
+                    <td className="body-md" data-highlight="false">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">A sourcing list</span>
                       </span>
                     </td>
-                    <td className="tano-body-md" data-highlight="true">
+                    <td className="body-md" data-highlight="true">
                       <span className="hp-table-answer">
                         <span className="hp-table-cell">A programme that compounds</span>
                         <button
@@ -3258,7 +3241,7 @@ export function CapturedBody() {
                           type="button"
                         >
                           <span className="wire-visually-hidden">
-                            How Tano handles what you get
+                            How Kaplun handles what you get
                           </span>
                           <svg
                             viewBox="0 0 14 14"
@@ -3305,7 +3288,7 @@ export function CapturedBody() {
                 <span className="hp-title-group">
                   <span className="hp-title-bind">
                     <span aria-hidden="true" className="hp-inline-icon" data-size="sm">
-                      <span className="tano-title-mark" data-tone="fill">
+                      <span className="title-mark" data-tone="fill">
                         <svg
                           viewBox="0 0 14 14"
                           width="100%"
@@ -3326,7 +3309,7 @@ export function CapturedBody() {
                     <span className="hp-title-words">win</span>
                   </span>
                 </span>
-                <span className="hp-title-words">with Tano</span>
+                <span className="hp-title-words">with Kaplun</span>
           </BandHeading>
           <div className="hp-objectives-row">
             <div
@@ -3351,13 +3334,13 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/revenue-glass.jpg"
+                    src="/sites/kaplun/images/revenue-glass.jpg"
                    loading="lazy"/>
                 </span>
                 <div className="hp-objective-tile" data-slot="read">
                   <span className="hp-objective-art-label">Attributed revenue</span>
-                  <span className="hp-objective-art-figure tano-heading-lg">£248k</span>
-                  <span className="hp-objective-art-period tano-body-sm">Last 90 days</span>
+                  <span className="hp-objective-art-figure heading-lg">£248k</span>
+                  <span className="hp-objective-art-period body-sm">Last 90 days</span>
                 </div>
                 <div className="hp-objective-tile" data-slot="bars">
                   <svg
@@ -3398,15 +3381,15 @@ export function CapturedBody() {
                   </svg>
                   <span className="hp-objective-cac">
                     <span className="hp-objective-art-label">CAC</span>
-                    <span className="hp-objective-art-figure tano-heading-lg">£15</span>
-                    <span className="hp-objective-art-period tano-body-sm">On target</span>
+                    <span className="hp-objective-art-figure heading-lg">£15</span>
+                    <span className="hp-objective-art-period body-sm">On target</span>
                   </span>
                 </div>
               </div>
-              <h3 className="tano-heading-md">Tano drives revenue</h3>
-              <p className="hp-objective-body tano-body-md">
+              <h3 className="heading-md">Kaplun drives revenue</h3>
+              <p className="hp-objective-body body-md">
                 Build a large community of creators selling your products on performance-based fees.
-                Tano sources, onboards, seeds product, tracks revenue and pays creators out —
+                Kaplun sources, onboards, seeds product, tracks revenue and pays creators out —
                 continuously, without your team ever touching it.
               </p>
               <ButtonLink href={"/use-cases/drive-revenue"} label={"Learn about revenue"} variant={"secondary"} />
@@ -3433,7 +3416,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/creative-glass.jpg"
+                    src="/sites/kaplun/images/creative-glass.jpg"
                    loading="lazy"/>
                 </span>
                 <div className="hp-objective-tile" data-slot="creators">
@@ -3447,12 +3430,12 @@ export function CapturedBody() {
                           height={88}
                           decoding="async"
                           style={{ color: "transparent" }}
-                          src="/sites/tano/images/cherrrymyint.jpg"
+                          src="/sites/kaplun/images/cherrrymyint.jpg"
                          loading="lazy"/>
                       </span>
                       <span className="hp-objective-who">
-                        <span className="hp-objective-handle tano-body-mono-xs">@cherrrymyint</span>
-                        <span className="hp-objective-reach tano-body-mono-xs">14 posts</span>
+                        <span className="hp-objective-handle body-mono-xs">@cherrrymyint</span>
+                        <span className="hp-objective-reach body-mono-xs">14 posts</span>
                       </span>
                     </li>
                     <li className="hp-objective-creator" style={{ "--i": 1 }}>
@@ -3463,12 +3446,12 @@ export function CapturedBody() {
                           height={88}
                           decoding="async"
                           style={{ color: "transparent" }}
-                          src="/sites/tano/images/vickifox.jpg"
+                          src="/sites/kaplun/images/vickifox.jpg"
                          loading="lazy"/>
                       </span>
                       <span className="hp-objective-who">
-                        <span className="hp-objective-handle tano-body-mono-xs">@vickifox_</span>
-                        <span className="hp-objective-reach tano-body-mono-xs">9 posts</span>
+                        <span className="hp-objective-handle body-mono-xs">@vickifox_</span>
+                        <span className="hp-objective-reach body-mono-xs">9 posts</span>
                       </span>
                     </li>
                     <li className="hp-objective-creator" style={{ "--i": 2 }}>
@@ -3479,28 +3462,28 @@ export function CapturedBody() {
                           height={88}
                           decoding="async"
                           style={{ color: "transparent" }}
-                          src="/sites/tano/images/whiitneylovee.jpg"
+                          src="/sites/kaplun/images/whiitneylovee.jpg"
                          loading="lazy"/>
                       </span>
                       <span className="hp-objective-who">
-                        <span className="hp-objective-handle tano-body-mono-xs">
+                        <span className="hp-objective-handle body-mono-xs">
                           @whiitneylovee
                         </span>
-                        <span className="hp-objective-reach tano-body-mono-xs">21 posts</span>
+                        <span className="hp-objective-reach body-mono-xs">21 posts</span>
                       </span>
                     </li>
                   </ul>
                 </div>
                 <div className="hp-objective-tile" data-slot="posts">
-                  <span className="hp-objective-art-figure tano-heading-lg">412</span>
-                  <span className="hp-objective-art-period tano-body-sm">Posts this week</span>
-                  <span className="hp-objective-art-period tano-body-sm">25% whitelisted</span>
+                  <span className="hp-objective-art-figure heading-lg">412</span>
+                  <span className="hp-objective-art-period body-sm">Posts this week</span>
+                  <span className="hp-objective-art-period body-sm">25% whitelisted</span>
                 </div>
               </div>
-              <h3 className="tano-heading-md">Tano drives creative</h3>
-              <p className="hp-objective-body tano-body-md">
+              <h3 className="heading-md">Kaplun drives creative</h3>
+              <p className="hp-objective-body body-md">
                 Put your product in the hands of thousands of creators and get their perspective, in
-                volume and in variety. Tano surfaces the best-performing content for paid media and
+                volume and in variety. Kaplun surfaces the best-performing content for paid media and
                 handles whitelisting automatically, in-platform.
               </p>
               <ButtonLink href={"/use-cases/creative-velocity"} label={"Learn about creative"} variant={"secondary"} />
@@ -3531,7 +3514,7 @@ export function CapturedBody() {
                 bottom: 0,
                 color: "transparent",
               }}
-              src="/sites/tano/extras/5a8a4e17b579f54116fc05fb187602eb869bce4a-1800x1800.jpg"
+              src="/sites/kaplun/extras/5a8a4e17b579f54116fc05fb187602eb869bce4a-1800x1800.jpg"
              loading="lazy"/>
           </div>
           <div
@@ -3541,10 +3524,10 @@ export function CapturedBody() {
             style={{ "--hp-reveal-delay": "80ms" }}
           >
             <div className="hp-hairline" aria-hidden="true" />
-            <h2 className="hp-creator-title tano-display-xs" id="creator-band-title">
+            <h2 className="hp-creator-title display-xs" id="creator-band-title">
               Are you a creator?
             </h2>
-            <p className="hp-creator-sub hp-sub tano-body-md">
+            <p className="hp-creator-sub hp-sub body-md">
               Work with brands that actually fit you. Clear terms, real products, paid on time,
               every time.
             </p>
@@ -3556,7 +3539,7 @@ export function CapturedBody() {
                   </label>
                   <input
                     autoComplete="email"
-                    className="tano-body-md"
+                    className="body-md"
                     id="_R_bhbpcnjb_"
                     placeholder="Email address"
                     required
@@ -3570,7 +3553,7 @@ export function CapturedBody() {
               <label className="wire-contact-consent" htmlFor="_R_bhbpcnjb_-consent">
                 <input id="_R_bhbpcnjb_-consent" required type="checkbox" name="consent" />
                 <span>
-                  I agree to Tano storing and processing these details in order to respond to this
+                  I agree to Kaplun storing and processing these details in order to respond to this
                   request, as described in the{" "}
                   <Link className="wire-contact-link" href="/privacy-policy">
                     privacy policy
@@ -3579,7 +3562,7 @@ export function CapturedBody() {
                 </span>
               </label>
               <p
-                className="hp-creator-status tano-body-sm"
+                className="hp-creator-status body-sm"
                 id="_R_bhbpcnjb_-status"
                 role="status"
               />
@@ -3595,7 +3578,7 @@ export function CapturedBody() {
                   <span className="hp-title-group">
                     <span className="hp-title-bind">
                       <span aria-hidden="true" className="hp-inline-icon" data-size="sm">
-                        <span className="tano-title-mark" data-tone="fill">
+                        <span className="title-mark" data-tone="fill">
                           <svg
                             viewBox="0 0 14 14"
                             width="100%"
@@ -3621,7 +3604,7 @@ export function CapturedBody() {
           </>
         }
         subtitle="Everything on pricing, channels, timeframes, and how we can support you."
-        art={{ src: "/sites/tano/extras/3e4f8b0078c8fd030b423aabdaadc6cd9f27dc9c-1224x1224.jpg" }}
+        art={{ src: "/sites/kaplun/extras/3e4f8b0078c8fd030b423aabdaadc6cd9f27dc9c-1224x1224.jpg" }}
         tabs={[
           { id: "faq-tab-start", label: "Getting started" },
           { id: "faq-tab-creators", label: "Creators" },
@@ -3629,34 +3612,34 @@ export function CapturedBody() {
         ]}
         rows={[
           {
-            id: "faq-what-does-tano-do",
-            question: "What does Tano do?",
-            answer: "Tano runs performance-driven creator programmes at scale, from sourcing and vetting to outreach, product gifting, ongoing relationships and performance tracking. We also help you identify creator content to use in paid ads.",
+            id: "faq-what-does-kaplun-do",
+            question: "What does Kaplun do?",
+            answer: "Kaplun runs performance-driven creator programmes at scale, from sourcing and vetting to outreach, product gifting, ongoing relationships and performance tracking. We also help you identify creator content to use in paid ads.",
           },
           {
             id: "faq-self-serve",
-            question: "Is Tano a self-serve platform?",
-            answer: "No. Tano manages the programme for you through its own platform. Your team sets the direction, provides brand feedback and selects content for paid media.",
+            question: "Is Kaplun a self-serve platform?",
+            answer: "No. Kaplun manages the programme for you through its own platform. Your team sets the direction, provides brand feedback and selects content for paid media.",
           },
           {
             id: "faq-cost",
-            question: "What does Tano cost?",
-            answer: "Tano is paid on results. It earns when a creator's post goes live, and most of all through a 20% share of the sales those creators drive. Tano carries the upfront risk alongside you: it finds, onboards and sends product to every creator, and if a creator doesn't post, Tano doesn't get paid. The fee per post falls as your programme grows. Programmes start at 100 seeded products a month, which typically comes to about $3,000. Product, shipping, creator commissions, milestone rewards, content rights and media spend should also be included in your budget.",
+            question: "What does Kaplun cost?",
+            answer: "Kaplun is paid on results. It earns when a creator's post goes live, and most of all through a 20% share of the sales those creators drive. Kaplun carries the upfront risk alongside you: it finds, onboards and sends product to every creator, and if a creator doesn't post, Kaplun doesn't get paid. The fee per post falls as your programme grows. Programmes start at 100 seeded products a month, which typically comes to about $3,000. Product, shipping, creator commissions, milestone rewards, content rights and media spend should also be included in your budget.",
           },
           {
             id: "faq-agency-tools",
-            question: "Can Tano work alongside our agency or existing tools?",
-            answer: "Yes. Tano can manage the smaller-creator programme while your team or agency retains responsibility for larger partnerships, PR and media buying.",
+            question: "Can Kaplun work alongside our agency or existing tools?",
+            answer: "Yes. Kaplun can manage the smaller-creator programme while your team or agency retains responsibility for larger partnerships, PR and media buying.",
           },
           {
             id: "faq-tiktok-shop",
-            question: "Does Tano replace TikTok Shop?",
+            question: "Does Kaplun replace TikTok Shop?",
             answer: "Not necessarily. The programmes can run separately, with creator lists cross-referenced to manage overlap.",
           },
           {
             id: "faq-shopify",
             question: "Do we need Shopify?",
-            answer: "Tano supports automated gifting through Shopify. If you use another ordering system, compatibility and the fulfilment approach need to be confirmed before launch.",
+            answer: "Kaplun supports automated gifting through Shopify. If you use another ordering system, compatibility and the fulfilment approach need to be confirmed before launch.",
           },
         ]}
       />

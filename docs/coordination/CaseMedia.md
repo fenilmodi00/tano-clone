@@ -1,8 +1,8 @@
 # CaseMedia — case-study films, gates and reels
 
-Owner files: `src/components/sites/tano/media/case-films.tsx`,
-`src/components/sites/tano/motion/use-case-media.ts`,
-`src/styles/tano/media.css`, `public/sites/tano/media/*`, this file.
+Owner files: `src/components/sections/study-films.tsx`,
+`src/app/case-studies/_components/use-case-study-media.ts`,
+`src/styles/case-media.css`, `public/sites/kaplun/media/*`, this file.
 No replica, runtime, layout or globals edits (HelloFresh poster URLs in the
 replica were localised by Main through `asset-map.json`).
 
@@ -25,19 +25,19 @@ Reel counts (`.wire-study-films .wire-reel`):
 
 | Route | Unique films | Rendered cards | Reel source |
 |---|---|---|---|
-| bloom-and-wild | 10 | 50 (5 copies) | `/home/boxd/tano/vids/fileassets.json` → `extras/*.mp4`, `*-432x768.jpg`, `*-320x320.jpg` |
+| bloom-and-wild | 10 | 50 (5 copies) | the frozen source media manifest → `extras/*.mp4`, `*-432x768.jpg`, `*-320x320.jpg` |
 | hellofresh | 10 (two Erin clips) | 50 | same |
 | papier | 9 | 45 | same |
 | skin-and-me | 10 | 50 | same |
 | `/case-studies` hub | 8 | 40 | same (hub band, also wired) |
 
 Every one of those 39 brand clips (plus 8 hub clips) already existed in
-`public/sites/tano/extras/`; no clip needed downloading. All reel posters and
+`public/sites/kaplun/extras/`; no clip needed downloading. All reel posters and
 avatars likewise already existed in `extras/`. The only newly downloaded media
 are the five film posters and `papier-case-study.mp4`.
 
 Gates: all three HelloFresh frames keep the source poster, heading, email input,
-"Send me Tano's other case studies" checkbox and Watch button. No `<mux-player>`
+"Send me Kaplun's other case studies" checkbox and Watch button. No `<mux-player>`
 exists there in the capture.
 
 ## Behaviour
@@ -80,7 +80,7 @@ Run against `/case-studies`, the four brand pages, after load + 1.8 s:
 - Gates: invalid submit on all 3 remains `locked` and form visible; valid
   submit on all 3 → `disclosed`, form hidden, disclosure note present, and
   **0 network requests**. No request to `image.mux.com`, `stream.mux.com`,
-  `cdn.sanity.io`, `www.tano.ai` or `_next/image` on any route (request log
+  `cdn.sanity.io`, `www.kaplun.tech` or `_next/image` on any route (request log
   filtered non-local hosts: empty).
 - Console errors: none.
 
@@ -93,12 +93,12 @@ for local mp4s; metadata and playback succeed.
    film was fabricated. Posters are the signed 160×90 thumbnails (the token
    clamps width), blurred/upscaled by the source gate CSS. Gate discloses this.
 2. Native `<video controls>` replaces the source Mux custom control chrome
-   (`mux-player` + `template#tano-player-theme`). That is the requested
+   (`mux-player` + `template#player-theme`). That is the requested
    replacement; the source's custom accent/centre-play styling is not replicated
    on native controls.
 3. Skin+Me has no main film in the source capture; none was invented.
 4. Reel posters/avatars are corrected in the hydration hook, because the
-   generated replicas still ship generic `tano/images/tano-*.jpg` placeholders.
+   generated replicas still ship generic `kaplun/images/kaplun-*.jpg` placeholders.
    Final DOM matches source; for one frame before hydration the placeholders are
    visible.
 5. The source reel's 24 px gap computes to 0 px on these pages because a later

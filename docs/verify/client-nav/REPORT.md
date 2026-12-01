@@ -7,7 +7,7 @@ no-preference` · Chromium (Playwright).
 Command:
 
 ```sh
-cd /home/boxd/tano-clone
+# run from the repo root
 node scripts/audit-client-nav.mjs --base http://127.0.0.1:3000 \
   --label baseline --json docs/verify/client-nav/baseline.json
 ```
@@ -25,8 +25,8 @@ node scripts/audit-client-nav.mjs --base http://127.0.0.1:3000 \
 | Exit code | 0 |
 
 **Failure list: empty.** At run time the client-side reveal fix was already
-present: `src/components/sites/tano/runtime.tsx` (mtime 12:07:09Z, 85 s
-before this run started) keys `PageRuntime` by `pathname`, so the page hooks —
+present: `src/app/_runtime/page-effects.tsx` (mtime 12:07:09Z, 85 s
+before this run started) keys `PageEffectsForRoute` by `pathname`, so the page hooks —
 including `useReveal` — remount after the router commits a new route. This
 baseline therefore measures the fixed tree, not the broken one.
 
@@ -85,10 +85,10 @@ anchor dispatching through `useClientNav`; `direct` = direct load (see above);
 | `/case-studies/papier` | PASS | temp | 5890 | 1 / 2 | 0 | 0 | 0 |
 | `/case-studies/skin-and-me` | PASS | anchor | 5857 | 1 / 2 | 0 | 0 | 0 |
 | `/compare` | PASS | anchor | 2162 | 1 / 9 | 0 | 0 | 0 |
-| `/compare/agentio-vs-tano` | PASS | anchor | 11324 | 1 / 6 | 0 | 0 | 0 |
-| `/compare/grin-vs-tano` | PASS | anchor | 13158 | 1 / 8 | 0 | 0 | 0 |
-| `/compare/ltk-vs-tano` | PASS | anchor | 16541 | 1 / 9 | 0 | 0 | 0 |
-| `/compare/shopmy-vs-tano` | PASS | anchor | 17547 | 1 / 9 | 0 | 0 | 0 |
+| `/compare/agentio-vs-kaplun` | PASS | anchor | 11324 | 1 / 6 | 0 | 0 | 0 |
+| `/compare/grin-vs-kaplun` | PASS | anchor | 13158 | 1 / 8 | 0 | 0 | 0 |
+| `/compare/ltk-vs-kaplun` | PASS | anchor | 16541 | 1 / 9 | 0 | 0 | 0 |
+| `/compare/shopmy-vs-kaplun` | PASS | anchor | 17547 | 1 / 9 | 0 | 0 | 0 |
 | `/for-creators` | PASS | anchor | 4456 | 1 / 85 | 0 | 0 | 0 |
 | `/guides` | PASS | anchor | 3938 | 1 / 9 | 0 | 0 | 0 |
 | `/guides/creator-ads` | PASS | anchor | 11962 | 1 / 5 | 0 | 0 | 0 |
@@ -106,7 +106,7 @@ anchor dispatching through `useClientNav`; `direct` = direct load (see above);
 | `/guides/usage-rights-pricing` | PASS | anchor | 9123 | 1 / 6 | 0 | 0 | 0 |
 | `/guides/win-on-meta-muse-with-creators` | PASS | anchor | 8441 | 1 / 5 | 0 | 0 | 0 |
 | `/news` | PASS | anchor | 399 | 1 / 7 | 0 | 0 | 0 |
-| `/news/tano-raises-4m-seed-round` | PASS | anchor-dom | 6522 | 1 / 6 | 0 | 0 | 0 |
+| `/news/kaplun-raises-4m-seed-round` | PASS | anchor-dom | 6522 | 1 / 6 | 0 | 0 | 0 |
 | `/playbooks` | PASS | temp | 1489 | 1 / 18 | 0 | 0 | 0 |
 | `/playbooks/content-analysis-framework` | PASS | temp | 458 | 1 / 4 | 0 | 0 | 0 |
 | `/playbooks/creator-discovery` | PASS | temp | 598 | 1 / 6 | 0 | 0 | 0 |

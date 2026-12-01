@@ -26,6 +26,10 @@ export const cardSchema = z.object({
   body: z.string().optional(),
   href: z.string(),
   group: z.string().optional(),
+  eyebrow: z.string().optional(),
+  cta: z.string().optional(),
+  tone: z.enum(["dark", "light"]).optional(),
+  icon: z.enum(["creator", "brand"]).optional(),
 });
 
 export const statSchema = z.object({

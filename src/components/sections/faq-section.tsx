@@ -60,11 +60,11 @@ export function FaqSection({
         <div className="hp-faq-head">
           <div className="hp-band-heading" data-align="start">
             <div className="hp-band-heading-copy">
-              <h2 className="hp-title tano-display-xs" id={titleId}>
+              <h2 className="hp-title display-xs" id={titleId}>
                 {heading}
               </h2>
-              {subtitle ? <p className="hp-sub tano-body-para-md">{subtitle}</p> : null}
-              {intro ? <p className="hp-sub tano-body-para-md">{intro}</p> : null}
+              {subtitle ? <p className="hp-sub body-para-md">{subtitle}</p> : null}
+              {intro ? <p className="hp-sub body-para-md">{intro}</p> : null}
             </div>
           </div>
         </div>
@@ -121,7 +121,7 @@ export function FaqSection({
                 </span>
                 <input
                   autoComplete="off"
-                  className="hp-faq-search-input tano-body-md"
+                  className="hp-faq-search-input body-md"
                   enterKeyHint="search"
                   id="faq-search"
                   placeholder="Search questions"
@@ -140,7 +140,7 @@ export function FaqSection({
                     <button
                       aria-controls="faq-panel"
                       aria-selected={index === 0}
-                      className="hp-faq-tab tano-body-sm"
+                      className="hp-faq-tab body-sm"
                       data-active={index === 0 ? "true" : "false"}
                       id={tab.id}
                       key={tab.id}

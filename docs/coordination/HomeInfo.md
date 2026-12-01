@@ -1,17 +1,17 @@
 # HomeInfo — steps, FAQ, comparison, tracker
 
 Status: implemented, measured on the dev server at http://127.0.0.1:3000.
-Owner files: `src/components/sites/tano/motion/use-home-info.ts`,
-`src/components/sites/tano/home/info-sections.tsx`,
-`src/styles/tano/home-info.css`, this note.
+Owner files: `src/app/_home/hooks/use-home-info.ts`,
+`src/app/_home/info-sections.ts`,
+`src/styles/home-info.css`, this note.
 
 ## Source truth used
 
-- Live `https://www.tano.ai/` rendered in Chromium (1568x900 and 390x844), plus
-  the frozen captures in `/home/boxd/tano`.
+- Live `https://www.kaplun.tech/` rendered in Chromium (1568x900 and 390x844), plus
+  the frozen captures in `docs/research/source/`.
 - Four step scenes serialized from the live `.hp-pp-stage`: `inputs`, `source`,
   `outreach`, `optimise`. All image URLs were rewritten to local
-  `/sites/tano/...` assets before gzip+base64 storage in `info-sections.tsx`.
+  `/sites/kaplun/...` assets before gzip+base64 storage in `src/app/_home/info-sections.ts`.
 - FAQ: live page renders 18 questions across the three tabs; the SSR capture
   contains only the first six. All 18 rows were serialized.
 - Home uses the pitch-deck ProcessPlayer (`.hp-steps` + `.hp-pp`), not the
@@ -60,7 +60,7 @@ Pause test: pause at +3 s, wait 2 s, resume -> advanced after 9 209 ms
 (12.2 s - 3 s), with the active step unchanged while paused.
 
 All four scenes render their content and local images (`naturalWidth > 0`):
-- inputs: Objective / Products to gift / Revenue target / Guardrails / Handed to Tano
+- inputs: Objective / Products to gift / Revenue target / Guardrails / Handed to Kaplun
 - source: Creators scored / 12 480 / compatibility rows / Shortlisted to gift
 - outreach: creator chat, matched products, Agent actions
 - optimise: Tests running against your objective, three test tables, What's working
@@ -101,18 +101,18 @@ consecutive 5 s beats); pause held the active card for 1.5 s.
 
 ## Brand / creator two-sided tabs
 
-These are owned by `HomeMedia` in `home/media-sections.tsx` and already measured
-there (6 s cadence, `data-active`/`aria-selected`/roving tabindex, 260 ms fade).
+These are owned by `mountBrandTabs` in `src/hooks/use-brand-tabs.ts` (mounted from
+`PageEffects`) and already measured there (6 s cadence, `data-active`/`aria-selected`/roving tabindex, 260 ms fade).
 HomeInfo deliberately does not attach a second timer: doing so would double
 advance and fight focus. After removing the duplicate, ArrowLeft on the second
-brand tab returned focus and active state to tab 0 correctly. Our captured
-second-card payloads remain available as `BRAND_CARDS_GZ` in
-`info-sections.tsx` for the owner who wants to fill HomeMedia's noted
-stat/speaker/action gap.
+brand tab returned focus and active state to tab 0 correctly.
+`src/app/_home/info-sections.ts` exports only `STEP_DURATIONS`, `STEP_SCENES_GZ`,
+`FAQ_CATEGORY_ROWS_GZ`, `FAQ_EMPTY_GZ` and `FAQ_CLEAR_GZ`; it holds no
+second-card payload for HomeMedia's noted stat/speaker/action gap.
 
 ## Targeted CSS
 
-`styles/home-info.css` only adds: hidden FAQ rows/empty/clear (`display:none`,
+`src/styles/home-info.css` only adds: hidden FAQ rows/empty/clear (`display:none`,
 needed because the clear button is `display:grid`), non-interactive
 `data-fading` brand card, and non-interactive leaving frame. No source rules
 were overridden.

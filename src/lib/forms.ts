@@ -7,7 +7,8 @@
  * local success state.
  */
 
-export const DRAWER_OPEN_EVENT = "tano:drawer-open";
+export const DRAWER_OPEN_EVENT = "app:drawer-open";
+export const MOBILE_MENU_ID = "mobile-menu";
 
 export const TALK_CONSENT_ERROR = "Agree to the privacy policy to send this";
 export const TALK_WORK_EMAIL_ERROR = "Please use a work email.";

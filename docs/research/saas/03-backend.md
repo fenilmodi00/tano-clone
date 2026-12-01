@@ -7,7 +7,7 @@ Existing deploy: Next.js 16.4.6 on Workers via vinext, 44 static routes, `bun.lo
 
 | Question | Decision |
 | --- | --- |
-| Language + shape | **TypeScript on Hono**, standalone API Worker; dashboards are a **Vite + React Router SPA** (no SSR, no RSC) sharing `@tano/theme` tokens with marketing. |
+| Language + shape | **TypeScript on Hono**, standalone API Worker; dashboards are a **Vite + React Router SPA** (no SSR, no RSC) sharing `@kaplun/theme` tokens with marketing. |
 | Contract | **oRPC contract-first**, OpenAPI 3.1 from the same contract. Fallback: Hono + `@hono/zod-openapi`. |
 | Runtime + jobs | **Workers Free** + **Neon Free over its HTTP driver**; Queues/Cron for light work, GitHub Actions for heavy batch. |
 | Layout | **Bun workspaces**, marketing stays at root. No Turborepo/Nx; Workers Paid ($5) is a later upgrade. |
@@ -64,7 +64,7 @@ calls invoke a script, and page loads are pure static assets. Browser sees one o
    CPU (only `/api/*` invokes a script); API calls pay the CPU.
 3. **One authz choke point.** The API resolves `actor` once per request and every procedure checks
    a permission. A dashboard cannot bypass authz because it has no DB credentials and cannot import
-   `@tano/db` (enforced by ESLint `no-restricted-imports`).
+   `@kaplun/db` (enforced by ESLint `no-restricted-imports`).
 4. **Client and platform-admin surfaces reuse the same API and session.** Role decides the landing route; the API
    decides what data exists. Route prefixes are UI organization, not a security boundary.
 5. **SPA deep links are served by the asset Worker.** `not_found_handling: "single-page-application"` returns `index.html` for
@@ -81,9 +81,9 @@ calls invoke a script, and page loads are pure static assets. Browser sees one o
 **Chosen: (c).** The dashboard is authenticated and `noindex`; SSR buys nothing. Vite is already in the repo (vinext builds
 through it, Vitest runs on it), Astryx is React 19, and Static Assets serves `index.html` for unmatched navigation requests
 (`https://developers.cloudflare.com/workers/static-assets/routing/single-page-application/`). React Router v8.5.3 (2026-11-24)
-owns routing and nested layouts. Design tokens and the built Astryx `tano` theme come from the workspace `@tano/theme` package —
-one token source for marketing and the SPA — and components come from `@tano/ui`. Tradeoff: two UI toolchains (marketing
-unchanged, Vite for the app) and no RSC — accepted; shared React, `@tano/theme`, Astryx and `@tano/contracts` keep them aligned.
+owns routing and nested layouts. Design tokens and the built Astryx `kaplun` theme come from the workspace `@kaplun/theme` package —
+one token source for marketing and the SPA — and components come from `@kaplun/ui`. Tradeoff: two UI toolchains (marketing
+unchanged, Vite for the app) and no RSC — accepted; shared React, `@kaplun/theme`, Astryx and `@kaplun/contracts` keep them aligned.
 
 Auth/data flow: `POST /api/auth/*` sets a host-only, HttpOnly, `SameSite=Lax` cookie on `app.example.com`; the oRPC client uses
 relative `/api/rpc`, so the cookie rides along with no CORS. Each role layout wraps `RequireRole`, which calls `session.get` and
@@ -107,7 +107,7 @@ roles. `users.platform_role` is not part of it.
 | `client_viewer` | client | read-only |
 
 `packages/auth/src/policy.ts` exports the `OrgRole` enum (those eight values, shared with the Drizzle `org_role` type and the Zod
-enums in `@tano/contracts`) and one pure `can(actor, action, resource)` function with a table-driven policy and table tests.
+enums in `@kaplun/contracts`) and one pure `can(actor, action, resource)` function with a table-driven policy and table tests.
 Procedures declare `requiredPermission`; no ad-hoc role string comparisons in route files. Platform admin is a separate check: the
 actor carries `isPlatformAdmin` from `users.platform_role='admin'` (`user|support|admin`), and every `admin.*` procedure runs
 `requirePlatformAdmin` before `can(...)` — audited impersonation, metadata only, no standing data access. Same API; a separate
@@ -237,7 +237,7 @@ Bun is already the lockfile in this repo and **Workers Builds preinstalls Bun 1.
 (`https://developers.cloudflare.com/workers/ci-cd/builds/build-image/`). So the manager switch does not break the Cloudflare build.
 
 ```
-tano-clone/                      # root package = marketing app (44 routes, untouched)
+kaplun/                      # root package = marketing app (44 routes, untouched)
   package.json                   # private, workspaces, packageManager, catalog
   bun.lock                       # single lockfile
   next.config.ts  worker/  src/  # marketing, unchanged
@@ -245,12 +245,12 @@ tano-clone/                      # root package = marketing app (44 routes, unto
     dashboard/                   # Vite SPA; layouts creator|client|admin; wrangler SPA fallback
     api/                         # Hono + oRPC Worker (wrangler.jsonc)
   packages/
-    contracts/                   # @tano/contracts: oRPC contracts + Zod schemas (no server imports)
-    db/                          # @tano/db: Drizzle schema, migrations, repositories
-    auth/                        # @tano/auth: Better Auth factory, actor resolver, policy.ts
-    theme/                       # @tano/theme: Tano tokens + Astryx tano theme (no React)
-    ui/                          # @tano/ui: Astryx wrappers + dashboard primitives
-    config/                      # @tano/config: tsconfig bases, ESLint, env schemas
+    contracts/                   # @kaplun/contracts: oRPC contracts + Zod schemas (no server imports)
+    db/                          # @kaplun/db: Drizzle schema, migrations, repositories
+    auth/                        # @kaplun/auth: Better Auth factory, actor resolver, policy.ts
+    theme/                       # @kaplun/theme: reference tokens + Astryx kaplun theme (no React)
+    ui/                          # @kaplun/ui: Astryx wrappers + dashboard primitives
+    config/                      # @kaplun/config: tsconfig bases, ESLint, env schemas
 ```
 
 Root `package.json` additions:
@@ -263,9 +263,9 @@ Root `package.json` additions:
 
 Package rules that keep blast radius small:
 
-- `@tano/contracts` depends only on `zod` + `@orpc/contract`; safe in browser bundles. `@tano/db` is
+- `@kaplun/contracts` depends only on `zod` + `@orpc/contract`; safe in browser bundles. `@kaplun/db` is
   imported only by `apps/api` and scripts — the SPA gets a lint error if it tries.
-- `@tano/theme` owns the token source and the built Astryx theme; `@tano/ui` is the SPA's only
+- `@kaplun/theme` owns the token source and the built Astryx theme; `@kaplun/ui` is the SPA's only
   Astryx component entry point (marketing keeps its ported CSS). Both stay framework-neutral
   (no `next/*`), so they can be reused if marketing later adopts Astryx.
 - Apps use `workspace:*`; shared versions live in `catalog:`.
@@ -285,8 +285,8 @@ Package rules that keep blast radius small:
 Explicitly rejected: moving marketing to `apps/marketing` — it rewrites the Workers root, watch paths, scripts, docs, and the static
 assertion for zero product benefit.
 
-Deploy topology: marketing Worker unchanged on `www`; `tano-dashboard` (Workers Builds root `apps/dashboard`) on `app.example.com/*`
-with `run_worker_first: ["/api/*"]`, SPA fallback and a service binding `API` -> `tano-api`; `tano-api` is internal (root
+Deploy topology: marketing Worker unchanged on `www`; `kaplun-dashboard` (Workers Builds root `apps/dashboard`) on `app.example.com/*`
+with `run_worker_first: ["/api/*"]`, SPA fallback and a service binding `API` -> `kaplun-api`; `kaplun-api` is internal (root
 `apps/api`), exposed publicly only as `api.example.com` for webhooks. Same origin: host-only cookies, no CORS.
 Better Auth: `baseURL=https://app.example.com`, `basePath=/api/auth`, `trustedOrigins=["https://app.example.com"]`
 (`https://better-auth.com/docs/reference/security`). The API also gets `api.example.com` only for third-party webhooks, which never
@@ -296,7 +296,7 @@ use cookies.
 
 | Concern | Command / mechanism |
 | --- | --- |
-| Task runner | `bun run --filter './apps/*' <script>` and `--filter @tano/api`; no extra tool |
+| Task runner | `bun run --filter './apps/*' <script>` and `--filter @kaplun/api`; no extra tool |
 | Fast loop | `bun run check:fast` = contracts typecheck + API unit tests (PGlite) + OpenAPI snapshot diff, target <60 s |
 | Env validation | `packages/config/src/env.ts`: Zod `serverEnv`/`clientEnv`; parsed at Worker entry; `NEXT_PUBLIC_*` (marketing) and `VITE_*` (SPA) validated at build; `.env.example` per app; CI uses dummy values |
 | DB URLs | `DATABASE_URL` = pooled runtime URL, set with `wrangler secret put DATABASE_URL` (`.dev.vars` locally); `DATABASE_URL_UNPOOLED` = migrations/CI only, from GitHub secrets, never a Worker binding |

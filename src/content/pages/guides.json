@@ -2,7 +2,7 @@
   "route": "/guides",
   "family": "guides-index",
   "meta": {
-    "title": "Guides for Brands Running Creator Programmes | Tano",
+    "title": "Guides for Brands Running Creator Programmes | Kaplun",
     "description": "Practical guides for brands running a creator programme: agency or platform, scaling without hiring, and keeping your best creators posting."
   },
   "hero": {
@@ -73,7 +73,7 @@
             },
             {
               "title": "Trybe alternatives: when DTC brands outgrow it and where they go",
-              "body": "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Tano.",
+              "body": "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Kaplun.",
               "href": "/guides/trybe-alternatives"
             }
           ]
@@ -118,7 +118,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Get started",
@@ -176,7 +176,7 @@
     },
     {
       "title": "Trybe alternatives: when DTC brands outgrow it and where they go",
-      "body": "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Tano.",
+      "body": "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Kaplun.",
       "href": "/guides/trybe-alternatives",
       "group": "Creator ads and platforms"
     },

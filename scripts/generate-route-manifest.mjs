@@ -1,5 +1,5 @@
 /**
- * Generate the canonical route/SEO manifest from the captured page JSON.
+ * Generate the canonical route/SEO manifest from the page JSON.
  *
  *   node scripts/generate-route-manifest.mjs
  *   node scripts/generate-route-manifest.mjs --check
@@ -12,30 +12,28 @@ import path from "node:path";
 import { format } from "prettier";
 
 const CONTENT_DIR = "src/content/pages";
-const ROUTES_FILE = "docs/research/tano/routes.json";
 const OUT = "src/content/routes.ts";
 const check = process.argv.includes("--check");
 
-const order = JSON.parse(fs.readFileSync(ROUTES_FILE, "utf8"));
-const byRoute = new Map();
-for (const file of fs
+const order = fs
   .readdirSync(CONTENT_DIR, { recursive: true })
-  .filter((name) => String(name).endsWith(".json"))) {
-  const data = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, String(file)), "utf8"));
-  byRoute.set(data.route, data);
-}
-const missing = order.filter((entry) => !byRoute.has(entry.route));
-if (missing.length) {
-  console.error(`Missing content JSON for: ${missing.map((entry) => entry.route).join(", ")}`);
+  .filter((name) => String(name).endsWith(".json"))
+  .map((file) => JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, String(file)), "utf8")))
+  .sort((a, b) => (a.route < b.route ? -1 : a.route > b.route ? 1 : 0));
+
+const duplicates = order.filter(
+  (page, index) => index > 0 && page.route === order[index - 1].route,
+);
+if (duplicates.length) {
+  console.error(`Duplicate routes: ${duplicates.map((page) => page.route).join(", ")}`);
   process.exit(1);
 }
 
-const families = [...new Set(order.map((entry) => byRoute.get(entry.route).family))].sort();
-const rows = order.map((entry) => {
-  const page = byRoute.get(entry.route);
+const families = [...new Set(order.map((page) => page.family))].sort();
+const rows = order.map((page) => {
   return `  {
     path: ${JSON.stringify(page.route)},
-    slug: ${JSON.stringify(entry.slug)},
+    slug: ${JSON.stringify(page.route === "/" ? "home" : page.route.slice(1).replaceAll("/", "-"))},
     family: ${JSON.stringify(page.family)},
     title: ${JSON.stringify(page.meta.title)},
     description: ${JSON.stringify(page.meta.description)},

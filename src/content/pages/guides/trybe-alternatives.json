@@ -2,8 +2,8 @@
   "route": "/guides/trybe-alternatives",
   "family": "guide",
   "meta": {
-    "title": "Trybe Alternatives: When DTC Brands Outgrow It and Where They Go | Tano",
-    "description": "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Tano."
+    "title": "Trybe Alternatives: When DTC Brands Outgrow It and Where They Go | Kaplun",
+    "description": "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Kaplun."
   },
   "hero": {
     "title": "Trybe alternatives: when DTC brands outgrow it and where they go",
@@ -105,9 +105,9 @@
             ],
             [
               "A partner that goes out to creators for you",
-              "Tano",
+              "Kaplun",
               "You want an always-on programme of hundreds or thousands of creators without hiring a team to run it",
-              "Costs more than Trybe, from 100 seeded products a month, but Tano is only paid when posts go live and sell"
+              "Costs more than Trybe, from 100 seeded products a month, but Kaplun is only paid when posts go live and sell"
             ]
           ]
         },
@@ -126,20 +126,20 @@
       ]
     },
     {
-      "heading": "How is Tano different from Trybe?",
+      "heading": "How is Kaplun different from Trybe?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "With Trybe, creators come to you. <a href=\"/\">Tano</a>, the creator advertising platform for consumer brands, goes out to them. Tano's agents search 230 million creators, score them on how likely they are to post and sell for your brand, and write to each one personally, drawing on their own posts. That last mile of outbound is how Tano reaches the creators who already like your product but would never apply: 79% of Tano creators were already fans of the brand before they joined."
+          "html": "With Trybe, creators come to you. <a href=\"/\">Kaplun</a>, the creator advertising platform for consumer brands, goes out to them. Kaplun's agents search 230 million creators, score them on how likely they are to post and sell for your brand, and write to each one personally, drawing on their own posts. That last mile of outbound is how Kaplun reaches the creators who already like your product but would never apply: 79% of Kaplun creators were already fans of the brand before they joined."
         },
         {
           "type": "prose",
-          "html": "Tano's AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and in-house strategists make the calls that matter, while your team sets the direction and picks which content goes to paid media. Tano recruits creators who already have audiences and communities, so you get organic sales from their posts as well as ad performance when you run them as paid. Usage rights are cleared before anything runs, and through Tano's Meta integration, creator ads run in your own ad account with licence end dates enforced. With Tano, <a href=\"/case-studies/hellofresh\">HelloFresh</a> lifted its conversion rate by 93% compared with running its creator programme in-house, and has cut its acquisition cost by 62% since starting."
+          "html": "Kaplun's AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and in-house strategists make the calls that matter, while your team sets the direction and picks which content goes to paid media. Kaplun recruits creators who already have audiences and communities, so you get organic sales from their posts as well as ad performance when you run them as paid. Usage rights are cleared before anything runs, and through Kaplun's Meta integration, creator ads run in your own ad account with licence end dates enforced. With Kaplun, <a href=\"/case-studies/hellofresh\">HelloFresh</a> lifted its conversion rate by 93% compared with running its creator programme in-house, and has cut its acquisition cost by 62% since starting."
         },
         {
           "type": "prose",
-          "html": "Trybe stays the better choice while you're small, have a media buyer with time to run it and want the lowest possible cost. Tano is paid on results: a fee for each post that goes live and 20% of the sales creators drive. If a seeded creator doesn't post, Tano isn't paid. Programmes start at 100 seeded products a month, typically about $3,000, with no seats and no annual contract."
+          "html": "Trybe stays the better choice while you're small, have a media buyer with time to run it and want the lowest possible cost. Kaplun is paid on results: a fee for each post that goes live and 20% of the sales creators drive. If a seeded creator doesn't post, Kaplun isn't paid. Programmes start at 100 seeded products a month, typically about $3,000, with no seats and no annual contract."
         }
       ]
     },
@@ -192,10 +192,10 @@
         },
         {
           "type": "quote",
-          "text": "Partnering with Tano on a hybrid model completely transformed our micro-influencer strategy.",
+          "text": "Partnering with Kaplun on a hybrid model completely transformed our micro-influencer strategy.",
           "name": "Stephanie Terziyski",
           "role": "Growth Influencer Marketing Manager · HelloFresh",
-          "image": "/sites/tano/extras/4b3629a7ba68267054fddc88cc3c919272b61bbe-320x320.jpg"
+          "image": "/sites/kaplun/extras/4b3629a7ba68267054fddc88cc3c919272b61bbe-320x320.jpg"
         }
       ]
     }
@@ -215,7 +215,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Talk to us about your creator ads programme",

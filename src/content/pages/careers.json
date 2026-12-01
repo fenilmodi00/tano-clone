@@ -2,14 +2,14 @@
   "route": "/careers",
   "family": "careers-index",
   "meta": {
-    "title": "Careers at Tano: engineering and creator growth roles | Tano",
-    "description": "Join Tano. We build AI agents that run influencer marketing end-to-end for global consumer brands. See open engineering and creator roles in London."
+    "title": "Careers at Kaplun: engineering and creator growth roles | Kaplun",
+    "description": "Join Kaplun. We build AI agents that run influencer marketing end-to-end for global consumer brands. See open engineering and creator roles in London."
   },
   "hero": {
     "eyebrow": "Join the team",
-    "title": "Careers at Tano",
+    "title": "Careers at Kaplun",
     "paragraphs": [
-      "Tano is an AI-native influencer marketing company. We pair human experts with AI agents to run influencer and affiliate campaigns for consumer brands end-to-end. We're a small, fast-growing team in London, working with brands like Hello Fresh, Bloom & Wild and Unilever. We're hiring across engineering and client growth."
+      "Kaplun is an AI-native influencer marketing company. We pair human experts with AI agents to run influencer and affiliate campaigns for consumer brands end-to-end. We're a small, fast-growing team in London, working with brands like Hello Fresh, Bloom & Wild and Unilever. We're hiring across engineering and client growth."
     ],
     "actions": [
       {
@@ -17,7 +17,7 @@
         "href": "#roles"
       }
     ],
-    "media": "/sites/tano/extras/maxresdefault.jpg"
+    "media": "/sites/kaplun/extras/maxresdefault.jpg"
   },
   "sections": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "heading": "We work hard, together.",
-      "eyebrow": "Life at Tano",
+      "eyebrow": "Life at Kaplun",
       "variant": "team",
       "blocks": [
         {
@@ -61,22 +61,22 @@
         },
         {
           "type": "media",
-          "src": "/sites/tano/images/team-colosseum.jpg",
+          "src": "/sites/kaplun/images/team-colosseum.jpg",
           "alt": "Six of the team standing together inside the Colosseum in Rome"
         },
         {
           "type": "media",
-          "src": "/sites/tano/images/team-dinner.jpg",
+          "src": "/sites/kaplun/images/team-dinner.jpg",
           "alt": "The team around a long dinner table under an olive tree"
         },
         {
           "type": "media",
-          "src": "/sites/tano/images/team-pizza-steps.jpg",
+          "src": "/sites/kaplun/images/team-pizza-steps.jpg",
           "alt": "The team sharing pizza on stone steps by a lake at sunset"
         },
         {
           "type": "media",
-          "src": "/sites/tano/images/pasta.jpg",
+          "src": "/sites/kaplun/images/pasta.jpg",
           "alt": "Plates of pasta passed across a candlelit table"
         }
       ]

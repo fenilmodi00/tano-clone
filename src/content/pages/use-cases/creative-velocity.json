@@ -2,8 +2,8 @@
   "route": "/use-cases/creative-velocity",
   "family": "use-case",
   "meta": {
-    "title": "Creative Velocity: Creator Ads at Scale | Tano",
-    "description": "Ship hundreds of new creator ads a month. Tano sources creators, clears usage rights and surfaces the best-performing posts for your paid media."
+    "title": "Creative Velocity: Creator Ads at Scale | Kaplun",
+    "description": "Ship hundreds of new creator ads a month. Kaplun sources creators, clears usage rights and surfaces the best-performing posts for your paid media."
   },
   "hero": {
     "title": "Run hundreds of new ads a month, with no two the same.",
@@ -31,11 +31,11 @@
           "items": [
             {
               "value": "+125%",
-              "label": "Higher CTR than non-Tano ads at Bloom & Wild."
+              "label": "Higher CTR than non-Kaplun ads at Bloom & Wild."
             },
             {
               "value": "−18%",
-              "label": "Lower CPA than non-Tano ads at Bloom & Wild."
+              "label": "Lower CPA than non-Kaplun ads at Bloom & Wild."
             },
             {
               "value": "138+",
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "heading": "The worlds most ambitious consumer brands build their creator programmes with Tano",
+      "heading": "The worlds most ambitious consumer brands build their creator programmes with Kaplun",
       "variant": "logos",
       "blocks": [
         {
@@ -116,28 +116,28 @@
           "items": [
             {
               "title": "Sourcing",
-              "body": "Tano finds creators whose audiences buy from you and whose posts already work as ads, working from your creator personas and within your guardrails. Each is scored on how likely they are to post and sell, so the creators you gift to are the ones whose content is most likely to work in your ads.",
-              "meta": "01Run by Tano"
+              "body": "Kaplun finds creators whose audiences buy from you and whose posts already work as ads, working from your creator personas and within your guardrails. Each is scored on how likely they are to post and sell, so the creators you gift to are the ones whose content is most likely to work in your ads.",
+              "meta": "01Run by Kaplun"
             },
             {
               "title": "Onboarding",
-              "body": "Tano’s agents write to each creator personally, choose a gift from your products and set them up with a code and link connected to your Shopify store. A portal invite follows for sales and payouts, so the first post can follow within days of delivery.",
-              "meta": "02Run by Tano"
+              "body": "Kaplun’s agents write to each creator personally, choose a gift from your products and set them up with a code and link connected to your Shopify store. A portal invite follows for sales and payouts, so the first post can follow within days of delivery.",
+              "meta": "02Run by Kaplun"
             },
             {
               "title": "Post recommendation",
-              "body": "Tano reviews every post against your ad account and content library: the sales it drove, how it ranks across the programme, how quickly the product appears and whether it is clear of music, stickers and other brands. The posts that already sell and pass are put forward for you to license.",
-              "meta": "03Run by Tano"
+              "body": "Kaplun reviews every post against your ad account and content library: the sales it drove, how it ranks across the programme, how quickly the product appears and whether it is clear of music, stickers and other brands. The posts that already sell and pass are put forward for you to license.",
+              "meta": "03Run by Kaplun"
             },
             {
               "title": "Invitations",
               "body": "Your best performers from the last 30 days are invited to make something specific for your content library, each invitation with the reward, the deadline and the usage rights, such as two months as a partnership ad, agreed before they say yes. Creators know what they are making and what it is for.",
-              "meta": "04Run by Tano"
+              "meta": "04Run by Kaplun"
             },
             {
               "title": "Whitelisting and licence",
-              "body": "You set a rate card and Tano negotiates inside it, agreeing the fee, the contract and the usage period with each creator from your contract templates. Once it is signed, the ad code is delivered and the post goes live as a partnership ad, with the licence period starting that day.",
-              "meta": "05Run by Tano"
+              "body": "You set a rate card and Kaplun negotiates inside it, agreeing the fee, the contract and the usage period with each creator from your contract templates. Once it is signed, the ad code is delivered and the post goes live as a partnership ad, with the licence period starting that day.",
+              "meta": "05Run by Kaplun"
             }
           ]
         }
@@ -149,7 +149,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Every post your creators publish lands in your content library. Tano puts forward the ones worth licensing on two signals, performance and content fit, and checks each one is ready to run on Meta."
+          "html": "Every post your creators publish lands in your content library. Kaplun puts forward the ones worth licensing on two signals, performance and content fit, and checks each one is ready to run on Meta."
         }
       ]
     },
@@ -159,7 +159,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Run creator ads from your own Meta account and compare them creator by creator in the Tano Meta app. Tano reads every result and feeds it back, so winning hooks, formats and creators shape your next invitations, recommendations and licences."
+          "html": "Run creator ads from your own Meta account and compare them creator by creator in the Kaplun Meta app. Kaplun reads every result and feeds it back, so winning hooks, formats and creators shape your next invitations, recommendations and licences."
         }
       ]
     },
@@ -169,7 +169,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Every round of creator content shapes the next. Tano’s agents manage thousands of creator relationships, with your team setting the creative direction and choosing what goes behind paid spend."
+          "html": "Every round of creator content shapes the next. Kaplun’s agents manage thousands of creator relationships, with your team setting the creative direction and choosing what goes behind paid spend."
         },
         {
           "type": "cards",
@@ -180,15 +180,15 @@
             },
             {
               "title": "We keep creators posting with rewards",
-              "body": "Creators choose from an agreed product range and share their experience in their own words. Tano manages outreach, onboarding, gifting and follow-up, whilst rewards give creators a reason to return. Monthly output targets are set against what your product costs to seed, so your volume never outruns your margin."
+              "body": "Creators choose from an agreed product range and share their experience in their own words. Kaplun manages outreach, onboarding, gifting and follow-up, whilst rewards give creators a reason to return. Monthly output targets are set against what your product costs to seed, so your volume never outruns your margin."
             },
             {
               "title": "We turn the strongest content into ads",
-              "body": "Shop organic posts to test, or invite a proven creator to make something specific. Tano manages the invitation, delivery, payment, and usage rights. Fees and licence terms are agreed before content runs."
+              "body": "Shop organic posts to test, or invite a proven creator to make something specific. Kaplun manages the invitation, delivery, payment, and usage rights. Fees and licence terms are agreed before content runs."
             },
             {
               "title": "We iterate on your programme over time",
-              "body": "Your team’s selections and paid results help refine future recruitment, coaching and invitations. Tano also tests outreach, gifting, and rewards to learn what keeps the right creators contributing."
+              "body": "Your team’s selections and paid results help refine future recruitment, coaching and invitations. Kaplun also tests outreach, gifting, and rewards to learn what keeps the right creators contributing."
             }
           ]
         }
@@ -200,7 +200,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "One is waiting on a delivery, one has posted and heard nothing back, and one is a single post away from their next reward. Tano holds the whole history of every creator: products, posts, payouts and conversations, so our agents can follow up with support that fits, and every interaction is measured in your reporting."
+          "html": "One is waiting on a delivery, one has posted and heard nothing back, and one is a single post away from their next reward. Kaplun holds the whole history of every creator: products, posts, payouts and conversations, so our agents can follow up with support that fits, and every interaction is measured in your reporting."
         }
       ]
     },
@@ -210,7 +210,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Pick a post, or take one of Tano’s recommendations. We check ad suitability, agree the fee and usage period, collect the signed licence, and pay the creator. You can see when every licence expires, and renew before it does."
+          "html": "Pick a post, or take one of Kaplun’s recommendations. We check ad suitability, agree the fee and usage period, collect the signed licence, and pay the creator. You can see when every licence expires, and renew before it does."
         }
       ]
     },
@@ -220,7 +220,7 @@
       "blocks": [
         {
           "type": "media",
-          "src": "/sites/tano/extras/c1cd2ee5d91ca6b52ed6360a47d27429ac6a3cdf-1240x1240.jpg",
+          "src": "/sites/kaplun/extras/c1cd2ee5d91ca6b52ed6360a47d27429ac6a3cdf-1240x1240.jpg",
           "alt": "Bloom & Wild letterbox flowers arranged at home",
           "href": "/case-studies/bloom-and-wild"
         },
@@ -247,7 +247,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Inform every decision with real-time data, all in Tano."
+          "html": "Inform every decision with real-time data, all in Kaplun."
         },
         {
           "type": "cards",

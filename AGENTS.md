@@ -8,12 +8,12 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-# Tano clone — production rebuild
+# Kaplun clone — production rebuild
 
 ## What this is
 
-A 44-route Next.js 16 rebuild of the Tano marketing site: captured copy/assets, source-faithful
-layout, motion and interactions. It is a reference build, not a deployment of Tano.
+A 45-route Next.js 16 rebuild of the Kaplun marketing site: captured copy/assets, source-faithful
+layout, motion and interactions. It is a reference build, not a deployment of Kaplun.
 
 Read `docs/ARCHITECTURE.md` before changing route structure, styling, metadata or motion, and
 `docs/EVIDENCE.md` before touching captures or assets.
@@ -21,7 +21,7 @@ Read `docs/ARCHITECTURE.md` before changing route structure, styling, metadata o
 ## Tech stack
 
 - **Framework:** Next.js 16 App Router, React 19, TypeScript strict.
-- **Styling:** the ported Tano design system in `src/styles/` (tokens, layers, keyframes).
+- **Styling:** the ported design-system CSS in `src/styles/` (tokens, layers, keyframes).
   Tailwind utilities and the shadcn scaffold were removed; do not add a second styling convention.
 - **Motion:** CSS keyframes plus small DOM-query hooks; Lenis for smooth scroll.
 - **Content:** per-route JSON validated by a Zod page schema, a generated route/SEO manifest, and
@@ -42,7 +42,7 @@ Read `docs/ARCHITECTURE.md` before changing route structure, styling, metadata o
 - `npm run verify:visibility`, `npm run verify:links`, `npm run verify:smoke`,
   `npm run verify:client-nav` — runtime gates against port 3000.
 - `npm run verify` / `npm run verify:motion` — live-source pixel/motion matrix.
-- `npm run assert:static` — 44 prerendered routes, zero dynamic routes, SEO endpoints present.
+- `npm run assert:static` — 45 prerendered routes, zero dynamic routes, SEO endpoints present.
 
 ## Code style
 

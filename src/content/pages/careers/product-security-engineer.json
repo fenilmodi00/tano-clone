@@ -2,8 +2,8 @@
   "route": "/careers/product-security-engineer",
   "family": "career-role",
   "meta": {
-    "title": "Product Security Engineer | Tano Careers | Tano",
-    "description": "Product Security Engineer at Tano, in person in central London: own security for agents that talk to tens of thousands of people and spend live brand budgets."
+    "title": "Product Security Engineer | Kaplun Careers | Kaplun",
+    "description": "Product Security Engineer at Kaplun, in person in central London: own security for agents that talk to tens of thousands of people and spend live brand budgets."
   },
   "hero": {
     "eyebrow": "Engineering",
@@ -45,7 +45,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Everything security at Tano, across the infrastructure, the apps, the agents and the data, with nobody between you and the work. You decide what matters, write it down and ship it, then explain it to the board and to the security teams at the brands we work with."
+          "html": "Everything security at Kaplun, across the infrastructure, the apps, the agents and the data, with nobody between you and the work. You decide what matters, write it down and ship it, then explain it to the board and to the security teams at the brands we work with."
         },
         {
           "type": "prose",
@@ -100,7 +100,7 @@
           "type": "list",
           "ordered": false,
           "items": [
-            "Take Tano through SOC 2 Type I and into Type II, with evidence collected automatically through Oneleet.",
+            "Take Kaplun through SOC 2 Type I and into Type II, with evidence collected automatically through Oneleet.",
             "Own security reviews and questionnaires from brands, and the trust centre that answers most of them before they are asked.",
             "Run vendor reviews, access reviews, pentests and security training for the whole company."
           ]

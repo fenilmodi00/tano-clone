@@ -1,6 +1,6 @@
 import { RoleClosing, RoleHero } from "@/components/sections/role-hero";
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -20,7 +20,7 @@ export function CapturedBody() {
         <div className="hp-container">
           <article className="hp-rp-body">
             <div className="hp-rp-intro">
-              <p className="tano-body-para-lg">
+              <p className="body-para-lg">
                 <span>
                   Own a portfolio of creator programmes as growth channels in their own right:{" "}
                 </span>
@@ -29,9 +29,9 @@ export function CapturedBody() {
               </p>
             </div>
             <div className="hp-rp-prose">
-              <p className="tano-body-para-md">
+              <p className="body-para-md">
                 <span>
-                  Tano is the creator advertising channel, powered by an AI-native platform. We run
+                  Kaplun is the creator advertising channel, powered by an AI-native platform. We run
                   the creator growth flywheel for brands like{" "}
                 </span>
                 <strong>Skin+Me, Bloom &amp; Wild, and Fussy</strong>
@@ -42,24 +42,24 @@ export function CapturedBody() {
               </p>
             </div>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">The role</h2>
+              <h2 className="heading-md">The role</h2>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
-                    Tano helps some of the fastest-growing consumer brands build creator programmes
+                    Kaplun helps some of the fastest-growing consumer brands build creator programmes
                     that operate as real, scalable growth channels. We combine strategy, software
                     and agentic AI to help brands activate, engage and retain thousands of creators
                     through personalised, lifecycle-driven programmes: driving revenue, customer
                     acquisition and a consistent supply of high-performing creative.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     We're looking for an amazing Senior Account Manager to own and grow a portfolio
                     of these programmes.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     This isn't a traditional account management role where success means keeping the
                     client happy and delivering campaigns on time.{" "}
@@ -71,7 +71,7 @@ export function CapturedBody() {
                     experimenting to improve performance.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You'll be part strategist, part operator and part account manager. You'll be
                     comfortable moving between a client strategy session, interrogating programme
@@ -79,7 +79,7 @@ export function CapturedBody() {
                     infrastructure to execute it at scale.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     Ultimately, we want you to treat each creator programme like a growth channel
                     you own.
@@ -88,26 +88,26 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">What you'll do</h2>
+              <h2 className="heading-md">What you'll do</h2>
               <div className="hp-rp-prose" />
             </section>
             <section className="hp-rp-section" data-level="sub">
-              <h3 className="tano-heading-sm">Own and grow your accounts</h3>
+              <h3 className="heading-sm">Own and grow your accounts</h3>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You'll own the day-to-day and strategic relationship with a portfolio of
                     high-growth DTC brands.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     That means understanding their business beyond the creator programme: their
                     customer, product, growth model, commercial priorities and the role creators
                     need to play within them.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You'll translate that into a clear programme strategy and be accountable for
                     delivering against the client's objectives: whether that's new customer
@@ -115,7 +115,7 @@ export function CapturedBody() {
                     social.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You won't wait for clients to tell you what to do next. You'll identify the
                     opportunity, build the recommendation and confidently lead them towards it.
@@ -124,9 +124,9 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section" data-level="sub">
-              <h3 className="tano-heading-sm">Build brilliant creator programmes</h3>
+              <h3 className="heading-sm">Build brilliant creator programmes</h3>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You'll design programmes that systematically drive the creator behaviours our
                     clients need. That might mean:
@@ -134,42 +134,42 @@ export function CapturedBody() {
                 </p>
               </div>
               <ul className="hp-rp-bullets">
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Identifying the creator niches and consumer communities most likely to drive
                     incremental growth.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Building creator personas around a brand's highest-value customer segments.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Designing creator journeys from first activation through to repeat posting,
                     sales and long-term advocacy.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>Developing gifting, incentive, commission and retention strategies.</span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Identifying how and when creators should be re-engaged around product launches,
                     seasonal moments and commercial priorities.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
-                    Using Tano's agentic infrastructure to deliver personalised creator experiences
+                    Using Kaplun's agentic infrastructure to deliver personalised creator experiences
                     across thousands of relationships.
                   </span>
                 </li>
               </ul>
             </section>
             <div className="hp-rp-prose">
-              <p className="tano-body-para-md">
+              <p className="body-para-md">
                 <span>
                   We don't believe there's one blueprint for a successful creator programme, and the
                   goalposts are always moving. You'll understand the psychology of the product and
@@ -178,31 +178,31 @@ export function CapturedBody() {
               </p>
             </div>
             <section className="hp-rp-section" data-level="sub">
-              <h3 className="tano-heading-sm">Turn data into decisions</h3>
+              <h3 className="heading-sm">Turn data into decisions</h3>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>You'll own the performance story for your accounts.</span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You'll know which metrics matter, which don't, and what the numbers are actually
                     telling us.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     Rather than reporting that creator activation increased 15%, you'll want to
                     understand why it increased, what changed, whether we can replicate it and what
                     we should do differently as a result.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You'll combine quantitative performance data with qualitative signals from
                     creators and clients to identify opportunities others might miss.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     And you'll communicate those insights simply and persuasively, whether that's in
                     a weekly update or a strategic recommendation to a CMO.
@@ -211,23 +211,23 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section" data-level="sub">
-              <h3 className="tano-heading-sm">Experiment constantly</h3>
+              <h3 className="heading-sm">Experiment constantly</h3>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     We're building a new category, so there often won't be an existing playbook.
                     You'll form hypotheses, design experiments and use the results to continuously
                     improve the programmes you own.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     That could mean testing creator segments, gifting strategies, incentive
                     structures, communication cadence, messaging, lifecycle interventions or
                     hundreds of smaller variables that influence creator behaviour.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You understand that sometimes the biggest performance unlock is a sophisticated
                     programme redesign, and sometimes it's changing a 200-word creator email to 50
@@ -239,9 +239,9 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section" data-level="sub">
-              <h3 className="tano-heading-sm">Shape what we build next</h3>
+              <h3 className="heading-sm">Shape what we build next</h3>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You'll work closely with product and engineering, a critical part of the job.
                     You are closest to how these programmes actually run and what clients actually
@@ -252,55 +252,55 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">Who you are</h2>
+              <h2 className="heading-md">Who you are</h2>
               <div className="hp-rp-prose" />
               <ul className="hp-rp-bullets">
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You're commercially minded and genuinely curious about how consumer businesses
                     grow. You understand that creator marketing doesn't exist in isolation from the
                     rest of a brand's marketing mix.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You love performance DTC marketing, and you're excited by the idea of growing an
                     influencer channel into something that genuinely moves the numbers.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You love account management. You enjoy getting underneath a client's business,
                     earning their trust and becoming the person they rely on to tell them what
                     should happen next.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You're analytical, but you're not a reporting machine. Data is useful to you
                     because it helps you make better decisions. No data for data's sake.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You're equally comfortable with the quantitative and qualitative. You can spot a
                     pattern in a dataset, but you also understand that creator behaviour is human:
                     messaging, timing, incentives, relationships and experience all matter.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You're a builder. Ambiguity doesn't make you wait for instructions; it makes you
                     start forming a hypothesis.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You have a bias towards action. You'll make sensible decisions quickly, test
                     them, learn and course-correct rather than endlessly seeking certainty.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You're excited by what AI makes possible. You don't need to be technical, but
                     you're interested in how agentic AI can fundamentally change the economics and
@@ -310,14 +310,14 @@ export function CapturedBody() {
               </ul>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">Your experience</h2>
+              <h2 className="heading-md">Your experience</h2>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     We care more about how you think than having followed one specific career path.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You might have done a few years brand side (growth, ecommerce, creator marketing
                     or CRM at a high-growth consumer brand) and be looking for a new avenue for
@@ -325,54 +325,54 @@ export function CapturedBody() {
                     properly, and want to switch gears and join a tech company.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>We'd expect you to have:</span>
                 </p>
               </div>
               <ul className="hp-rp-bullets">
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     3+ years' experience in DTC/ecommerce, growth marketing, performance marketing,
                     creator/affiliate marketing or performance-led agency account management.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Strong commercial instincts and a good understanding of how DTC businesses
                     acquire and retain customers.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Experience owning a channel, account, programme or commercial workstream against
                     measurable targets.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Strong analytical skills and experience turning performance data into clear
                     recommendations and actions.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Experience designing and running structured experiments rather than relying
                     purely on intuition.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Excellent communication skills, including presenting recommendations and
                     performance to senior stakeholders.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     The confidence to challenge clients constructively, make a recommendation and
                     own the next step.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Evidence that you've built or improved something, not simply operated an
                     existing process.
@@ -381,7 +381,7 @@ export function CapturedBody() {
               </ul>
             </section>
             <div className="hp-rp-prose">
-              <p className="tano-body-para-md">
+              <p className="body-para-md">
                 <span>
                   Experience in affiliate or creator marketing is useful, but it isn't
                   essential.{" "}
@@ -395,9 +395,9 @@ export function CapturedBody() {
               </p>
             </div>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">Why Tano</h2>
+              <h2 className="heading-md">Why Kaplun</h2>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     Creator marketing has become very good at activation. Brands can find creators,
                     gift them products, pay them and track their sales.{" "}
@@ -405,7 +405,7 @@ export function CapturedBody() {
                   <strong>The harder problem is what happens next.</strong>
                   <span />
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     How do you turn thousands of individual creator activations into long-term
                     relationships? How do you get the right creator to take the right action at the
@@ -414,15 +414,15 @@ export function CapturedBody() {
                     enormous operations team?
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
-                    That's what we're building Tano to solve. We think creator programmes will
+                    That's what we're building Kaplun to solve. We think creator programmes will
                     increasingly operate like lifecycle and loyalty programmes: personalised,
                     continuously optimised and designed around the behaviours that ultimately drive
                     commercial outcomes.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     Agentic AI makes it possible to do that across thousands of creator
                     relationships. You'll be one of the people figuring out how.
@@ -431,10 +431,10 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section">
-              <h2 className="tano-heading-md">What is on offer</h2>
+              <h2 className="heading-md">What is on offer</h2>
               <dl className="hp-rp-table">
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -454,12 +454,12 @@ export function CapturedBody() {
                     </span>
                     Base
                   </dt>
-                  <dd className="tano-body-para-md">
+                  <dd className="body-para-md">
                     £55,000–£90,000 (dependent on level and experience)
                   </dd>
                 </div>
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -479,12 +479,12 @@ export function CapturedBody() {
                     </span>
                     Equity
                   </dt>
-                  <dd className="tano-body-para-md">
+                  <dd className="body-para-md">
                     EMI share options, a meaningful stake rather than a token one
                   </dd>
                 </div>
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -504,16 +504,16 @@ export function CapturedBody() {
                     </span>
                     Location
                   </dt>
-                  <dd className="tano-body-para-md">
+                  <dd className="body-para-md">
                     Full-time, in person, London, 5 days per week
                   </dd>
                 </div>
               </dl>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">How to apply</h2>
+              <h2 className="heading-md">How to apply</h2>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     Apply below with your CV and one paragraph on a channel, account or programme
                     you grew: where it started, where it got to, and the single decision that made

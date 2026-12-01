@@ -16,16 +16,16 @@
  */
 import fs from "node:fs/promises";
 import path from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { pathToFileURL } from "node:url";
+import { ROUTES } from "../src/content/routes.ts";
 import { compareRoute, launchBrowser, slugFor, DEFAULT_OUT } from "./compare-route.mjs";
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const WIDTHS = [1568, 1440, 1024, 390];
-const REPORT_TITLE = "# Tano clone verification baseline";
+const REPORT_TITLE = "# Kaplun clone verification baseline";
 
-async function readRoutes() {
-  const raw = await fs.readFile("docs/research/tano/routes.json", "utf8");
-  return JSON.parse(raw);
+function readRoutes() {
+  return ROUTES.map((entry) => ({ route: entry.path }));
 }
 
 async function readJson(file) {
@@ -153,7 +153,7 @@ async function buildReport({ results, routes, widths, outDir }) {
     `Matrix: **${routes.length} routes × ${widths.join(" / ")} px**, viewport height **${results[0]?.viewportHeight ?? 900} px**, DPR 1, \`prefers-reduced-motion: no-preference\`.`,
   );
   lines.push("");
-  lines.push("Source: `https://www.tano.ai` (live). Local: `http://127.0.0.1:3000`.");
+  lines.push("Source: `https://www.kaplun.tech` (live). Local: `http://127.0.0.1:3000`.");
   lines.push(
     "This is a **baseline**, not a pass/fail gate. Motion and video bands are measured but excluded from the strict static percentage.",
   );
@@ -381,7 +381,7 @@ async function buildReport({ results, routes, widths, outDir }) {
   lines.push("## Reproduce");
   lines.push("");
   lines.push("```bash");
-  lines.push("cd /home/boxd/tano-clone");
+  lines.push(`cd "$(git rev-parse --show-toplevel)"`);
   lines.push("node scripts/verify-all.mjs --widths 1568,1440,1024,390 --concurrency 3");
   lines.push("node scripts/compare-motion.mjs --scene all --width 1568");
   lines.push("node scripts/verify-all.mjs --report-only");
@@ -504,7 +504,7 @@ function parseArgs(argv) {
 
 async function main() {
   const options = parseArgs(process.argv.slice(2));
-  const allRoutes = await readRoutes();
+  const allRoutes = readRoutes();
   const routes = options.routes
     ? allRoutes.filter((item) => options.routes.includes(item.route))
     : allRoutes;

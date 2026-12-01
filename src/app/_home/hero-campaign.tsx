@@ -23,12 +23,12 @@ const GLYPH_PATH =
 
 const GLYPH =
   '<svg aria-hidden="true" fill="none" viewBox="0 0 222 208" overflow="visible" xmlns="http://www.w3.org/2000/svg">' +
-  '<defs><radialGradient cx="0" cy="0" gradientTransform="matrix(-73.3295 -212.012 181.351 -72.7727 153.8000 189.9900)" gradientUnits="userSpaceOnUse" id="tano-glyph-spectrum" r="1">' +
+  '<defs><radialGradient cx="0" cy="0" gradientTransform="matrix(-73.3295 -212.012 181.351 -72.7727 153.8000 189.9900)" gradientUnits="userSpaceOnUse" id="glyph-spectrum" r="1">' +
   '<stop offset="0" stop-color="var(--spectrum-cyan, #46b7d1)"></stop>' +
   '<stop offset="0.5" stop-color="var(--spectrum-magenta, #cc6add)"></stop>' +
   '<stop offset="1" stop-color="var(--spectrum-orange, #fb751f)"></stop>' +
   "</radialGradient></defs>" +
-  `<path d="${GLYPH_PATH}" fill="url(#tano-glyph-spectrum)"></path>` +
+  `<path d="${GLYPH_PATH}" fill="url(#glyph-spectrum)"></path>` +
   "</svg>";
 
 const mounted = new WeakMap<HTMLElement, () => void>();

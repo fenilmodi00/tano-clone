@@ -2,8 +2,8 @@
   "route": "/playbooks/creator-discovery",
   "family": "playbook",
   "meta": {
-    "title": "Free Creator Discovery Guide | Tano",
-    "description": "Find the 3–5 creators who drive 80% of revenue. A free guide from Tano with a creator tiering framework, a sourcing checklist and a Bloom & Wild case study."
+    "title": "Free Creator Discovery Guide | Kaplun",
+    "description": "Find the 3–5 creators who drive 80% of revenue. A free guide from Kaplun with a creator tiering framework, a sourcing checklist and a Bloom & Wild case study."
   },
   "hero": {
     "eyebrow": "Free guide",
@@ -45,9 +45,9 @@
   ],
   "closing": {
     "title": "Scale the Number of Creators with AI Agents",
-    "body": "We built Tano's AI agents to run this playbook at 10x the scale - automating the discovery, outreach, and management that used to take weeks.",
+    "body": "We built Kaplun's AI agents to run this playbook at 10x the scale - automating the discovery, outreach, and management that used to take weeks.",
     "cta": {
-      "label": "Book a Call with Tano",
+      "label": "Book a Call with Kaplun",
       "href": "/talk-to-us"
     }
   }

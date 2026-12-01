@@ -2,14 +2,14 @@
   "route": "/talk-to-us",
   "family": "contact",
   "meta": {
-    "title": "Get Started | Tano",
-    "description": "Tell us about your brand and your goals, and we’ll show you what a creator programme run by Tano could do for you."
+    "title": "Get Started | Kaplun",
+    "description": "Tell us about your brand and your goals, and we’ll show you what a creator programme run by Kaplun could do for you."
   },
   "hero": {
     "title": "Tell us about your brand, and we’ll tell you how we can help.",
-    "paragraphs": ["Want to reach out by email? Find us at team@tano.ai"],
+    "paragraphs": ["Want to reach out by email? Find us at team@kaplun.tech"],
     "actions": [],
-    "media": "/sites/tano/images/talk-to-us-glass.jpg"
+    "media": "/sites/kaplun/images/talk-to-us-glass.jpg"
   },
   "sections": [
     {
@@ -18,7 +18,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Want to reach out by email? Find us at <a href=\"mailto:team@tano.ai\">team@tano.ai</a>"
+          "html": "Want to reach out by email? Find us at <a href=\"mailto:team@kaplun.tech\">team@kaplun.tech</a>"
         }
       ]
     }

@@ -18,7 +18,6 @@ const REEL_SCROLL_TRAVEL = 4;
 
 function injectFilm(frame: HTMLElement, film: CaseFilm, signal: AbortSignal): HTMLVideoElement {
   frame.querySelectorAll("mux-player").forEach((placeholder) => placeholder.remove());
-  frame.querySelector<HTMLElement>('template[id="tano-player-theme"]')?.remove();
 
   const existing = frame.querySelector<HTMLVideoElement>("[data-case-film-video]");
   if (existing) return existing;
@@ -106,11 +105,11 @@ function wireGate(frame: HTMLElement, film: CaseFilm, signal: AbortSignal): void
       frame.dataset.gateState = "disclosed";
 
       const gate = frame.querySelector<HTMLElement>(".wire-study-video-gate");
-      const promise = gate?.querySelector<HTMLElement>(".tano-body-md");
+      const promise = gate?.querySelector<HTMLElement>(".body-md");
       if (promise) promise.textContent = "This private film is not mirrored in this archive.";
       if (gate && !gate.querySelector(".wire-study-video-gate-note")) {
         const note = document.createElement("p");
-        note.className = "wire-study-video-gate-note tano-body-sm";
+        note.className = "wire-study-video-gate-note body-sm";
         note.setAttribute("role", "status");
         note.textContent = film.note ?? "This private film is not mirrored in this archive.";
         gate.append(note);

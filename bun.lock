@@ -3,7 +3,7 @@
   "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "tano-clone",
+      "name": "kaplun",
       "dependencies": {
         "@vinext/cloudflare": "^1.5.0",
         "lenis": "^1.3.29",

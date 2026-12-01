@@ -1,14 +1,14 @@
 # HeroCampaign — four home hero reels
 
-Status: complete. Files: `home/hero-campaign.tsx`, `motion/use-hero-campaign.ts`,
-`content/hero-campaigns.ts`, `styles/tano/hero.css`, `scripts/capture-hero.mjs`,
+Status: complete. Files: `src/app/_home/hero-campaign.tsx`, `src/app/_home/hooks/use-hero-campaign.ts`,
+`src/app/_home/data/hero-campaigns.ts`, `src/styles/home-hero.css`, `scripts/capture-hero.mjs`,
 this report. No files outside this list were edited. The temporary campaign switcher
-was removed from `interactions.tsx` by the orchestrator; this hook is now the only
+was removed from `global-interactions.tsx` by the orchestrator; this hook is now the only
 campaign controller.
 
 ## Source evidence
 
-- `docs/research/tano/motion/js-orchestration.md` §4, §8: `HeroCampaignStage`
+- `docs/research/source/motion/js-orchestration.md` §4, §8: `HeroCampaignStage`
   (`1wjb414e95an5.js:8051`) advances four reels every **8000 ms**, keeps the outgoing
   `.hp-camp-scene` mounted for **600 ms** with `data-leaving` (`hp-camp-out`), and
   pauses on `useMotionPause`/`usePlayZone` (`rootMargin: 0 0 -40%`, leave at
@@ -18,11 +18,11 @@ campaign controller.
 - `1wjb414e95an5.js` module 30417 is the authoritative campaign data: brand name,
   logo, backdrop, clip src/poster, creator handle/avatar, product name/image/tint.
   Reel order: Bloom & Wild → NEOM → Peachies → Papier.
-- `source.css`: `.hp-camp-scene` enters with `hp-camp-in .6s ease both`;
+- `design-system.css`: `.hp-camp-scene` enters with `hp-camp-in .6s ease both`;
   `[data-opening]` suppresses that animation; `[data-leaving]` uses `hp-camp-out`;
   `.hp-camp-backdrop[data-live=true]` cross-fades over .7 s; the panel keeps the
   current + next backdrop.
-- `docs/research/tano/motion/home-frames/`: 8 s per campaign, 32 s rotation, 600 ms
+- `docs/research/source/motion/home-frames/`: 8 s per campaign, 32 s rotation, 600 ms
   scene crossfade, no hero pin at 1568×900, `data-inview` flips at the 200 px margin.
 
 ## Data capture
@@ -30,8 +30,8 @@ campaign controller.
 `node scripts/capture-hero.mjs` drives the live page with Playwright (1568×900,
 reduced motion off), resets the reel through its own play zone, waits for each
 `data-state="live"` index, and reads the settled DOM (creator score included).
-It rewrites every asset through `docs/research/tano/asset-map.json` and fails if a
-value cannot be mapped to an existing `public/sites/tano/...` file; the generated
+It rewrites every asset through `docs/research/source/asset-map.json` and fails if a
+value cannot be mapped to an existing `public/sites/kaplun/...` file; the generated
 module is asserted to contain no remote runtime URL.
 
 | # | Handle | Brand | Product | Video | Poster | Backdrop |
@@ -41,18 +41,18 @@ module is asserted to contain no remote runtime URL.
 | 2 | `@whiitneylovee` | Peachies | Bamboo Nappies | `95194127….mp4` | `d4f42886…-432x768.jpg` | `309deb12…-2400x1255.jpg` |
 | 3 | `@reginafoster.us` | Papier | Wellness Journal | `4f0e11e4….mp4` | `7740af55…-432x768.jpg` | `bcc31f72…-2400x1350.jpg` |
 
-Avatars are distinct per reel (Bloom/Papier reuse `images/tano-81.jpg` and
-`images/tano-94.jpg`; NEOM/Peachies use their Sanity originals in `extras/`).
+Avatars are distinct per reel (Bloom/Papier reuse `images/kaplun-81.jpg` and
+`images/kaplun-94.jpg`; NEOM/Peachies use their Sanity originals in `extras/`).
 Brand logos, product images, tints, chips, target labels, score rows, chat copy and
-both metric paths are in `content/hero-campaigns.ts`. Creator names verified during
+both metric paths are in `src/app/_home/data/hero-campaigns.ts`. Creator names verified during
 capture: Lucinda / Vicki / Whitney / Regina.
 
 ## Implementation
 
-`motion/use-hero-campaign.ts` is a thin route-aware hook (`usePathname` dep):
+`src/app/_home/hooks/use-hero-campaign.ts` is a thin route-aware hook (`usePathname` dep):
 it finds `.hp-camp`, calls `mountHeroCampaign(camp)` once, and returns its cleanup.
 
-`home/hero-campaign.tsx` exports `mountHeroCampaign(root: HTMLElement): () => void`
+`src/app/_home/hero-campaign.tsx` exports `mountHeroCampaign(root: HTMLElement): () => void`
 and reproduces the source DOM for each reel (`.hp-camp-panel` backdrops, `.hp-camp-scene`,
 `.hp-camp-post` video/logo, the four `data-slot` cards, the chat turns and metric SVGs).
 Behavior:
@@ -83,7 +83,7 @@ Behavior:
   WeakMap mount. The hook re-runs on `pathname`, so client navigation away destroys
   it and returning home mounts a fresh campaign.
 
-`styles/tano/hero.css` only adds video `object-fit/object-position`/poster fallback
+`src/styles/home-hero.css` only adds video `object-fit/object-position`/poster fallback
 and an explicit 600 ms `[data-leaving]` duration (the source already defines the
 `hp-camp-in`/`hp-camp-out` keyframes).
 
@@ -97,10 +97,10 @@ Evidence run after the final edits (`/` on the dev server, no console errors):
 
 | Observed page time | Live | Handle | Avatar | Video | readyState | currentTime advance (1.2 s) | Track states |
 |---|---|---|---|---|---|---|---|
-| 1991 ms | 0 | `@lucindachapmanofficial` | `images/tano-81.jpg` | `1eabace1….mp4` | 4 | 1.232 s | live,idle,idle,idle |
+| 1991 ms | 0 | `@lucindachapmanofficial` | `images/kaplun-81.jpg` | `1eabace1….mp4` | 4 | 1.232 s | live,idle,idle,idle |
 | 9473 ms | 1 | `@vickifox_` | `extras/c1912772…jpg` | `71778a59….mp4` | 0→4 | 1.162 s | done,live,idle,idle |
 | 17499 ms | 2 | `@whiitneylovee` | `extras/490f56a5…jpg` | `95194127….mp4` | 4 | 1.202 s | done,done,live,idle |
-| 25514 ms | 3 | `@reginafoster.us` | `images/tano-94.jpg` | `4f0e11e4….mp4` | 4 | 1.202 s | done,done,done,live |
+| 25514 ms | 3 | `@reginafoster.us` | `images/kaplun-94.jpg` | `4f0e11e4….mp4` | 4 | 1.202 s | done,done,done,live |
 
 Intervals: 9473−1991 = 7.48 s (timer started ~0.5 s before the first sample),
 17499−9473 = **8.03 s**, 25514−17499 = **8.02 s**. At the swaps there are 2 scenes
@@ -137,11 +137,8 @@ Additional checks:
   `hp-camp-in` entrance plays; the source keeps `data-opening` only on the initial
   SSR scene (so the visible result matches: the 600 ms crossfade is carried by both
   scenes rather than a hard cut).
-- `scripts/build-campaign-data.mjs` is an older generator that still writes the
-  `HERO_CAMPAIGNS: string[]` shape to the same content path. It is outside this
-  workstream's file set; the orchestrator should delete it, otherwise running it
-  would overwrite the typed module. The maintained generator is
-  `scripts/capture-hero.mjs`.
+- The older untyped `build-campaign-data.mjs` generator is gone. Only the maintained generator
+  remains: `scripts/capture-hero.mjs`.
 - No page reload or HMR must occur during a timed capture; Next dev Fast Refresh
   remounts the hook and restarts the reel at Bloom & Wild, which reads as a false
   early cycle in a long sample.

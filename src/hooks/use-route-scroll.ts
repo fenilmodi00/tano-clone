@@ -16,7 +16,7 @@ type ScrollMode = "auto" | "smooth";
 
 /** Move the document to the top, through Lenis when it owns the scroll. */
 export function scrollPageToTop(mode: ScrollMode = "auto"): void {
-  const lenis = window.__tanoLenis;
+  const lenis = window.__lenis;
   if (lenis) {
     lenis.scrollTo(0, { immediate: mode === "auto", force: true });
     if (mode === "auto") {

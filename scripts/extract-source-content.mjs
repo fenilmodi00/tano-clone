@@ -1,13 +1,12 @@
 #!/usr/bin/env node
 /**
- * Extract the editorial content of the captured tano.ai pages into the typed
+ * Extract the editorial content of the captured kaplun.tech pages into the typed
  * content model consumed by the clone.
  *
  * Inputs:
- *   docs/research/tano/routes.json
- *   docs/research/tano/<slug>/page.html
- *   docs/research/tano/asset-map.json
- *   /home/boxd/tano/site/<route>.html (fallback when a capture is missing)
+ *   docs/research/source/routes.json
+ *   docs/research/source/<slug>/page.html
+ *   docs/research/source/asset-map.json
  *
  * Outputs:
  *   src/content/pages/<route path>.json
@@ -23,8 +22,8 @@ import * as cheerio from "cheerio";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..");
-const RESEARCH = path.join(ROOT, "docs/research/tano");
-const FALLBACK_SITE = "/home/boxd/tano/site";
+const RESEARCH = path.join(ROOT, "docs/research/source");
+const SRC = process.env.KAPLUN_SRC || process.env.TANO_SRC || RESEARCH;
 const PUBLIC_DIR = path.join(ROOT, "public");
 const OUT_DIR = path.join(ROOT, "src/content");
 const PAGES_DIR = path.join(OUT_DIR, "pages");
@@ -72,13 +71,13 @@ function unwrapSource(raw) {
   const value = String(raw).trim();
   if (!value || value.startsWith("data:")) return "";
   try {
-    const url = new URL(value, "https://www.tano.ai");
+    const url = new URL(value, "https://www.kaplun.tech");
     if (url.pathname === "/_next/image") {
       const inner = url.searchParams.get("url");
       if (inner) return decodeURIComponent(inner);
     }
     if (
-      url.hostname === "www.tano.ai" &&
+      url.hostname === "www.kaplun.tech" &&
       /^\/(brand|legacy|images|videos|brand-mark)\//.test(url.pathname)
     ) {
       return url.pathname;
@@ -105,7 +104,7 @@ for (const [key, value] of Object.entries(assetMap)) {
   remember(exactAssets, normalized, value);
   remember(baseAssets, normalized.split("?")[0], value);
   try {
-    remember(pathAssets, new URL(normalized, "https://www.tano.ai").pathname, value);
+    remember(pathAssets, new URL(normalized, "https://www.kaplun.tech").pathname, value);
   } catch {
     // ignore malformed asset keys
   }
@@ -129,7 +128,7 @@ function resolveAsset(raw, { video = false } = {}) {
   add(pickAsset(exactAssets.get(normalized)));
   add(pickAsset(baseAssets.get(normalized.split("?")[0])));
   try {
-    add(pickAsset(pathAssets.get(new URL(normalized, "https://www.tano.ai").pathname)));
+    add(pickAsset(pathAssets.get(new URL(normalized, "https://www.kaplun.tech").pathname)));
   } catch {
     // ignore
   }
@@ -378,7 +377,7 @@ function tableBlock($, node) {
         const name = cell.name.toLowerCase();
         if (name === "th" || name === "td") {
           let text = visibleText(cell);
-          // The Tano column head is a wordmark plus a visually hidden label;
+          // The Kaplun column head is a wordmark plus a visually hidden label;
           // keep the accessible label when there is no visible text. The
           // leading attribute cell intentionally stays blank.
           if (!text && index > 0) text = cleanText($(cell).text());
@@ -1327,7 +1326,7 @@ function proseSections($, band) {
             if (child.type !== "tag") continue;
             const tag = child.name.toLowerCase();
             if (tag === "h3") continue;
-            if (tag === "p" && child.attribs?.class?.includes("tano-body-mono")) continue;
+            if (tag === "p" && child.attribs?.class?.includes("body-mono")) continue;
             const result = collectBlocks($, { type: "tag", name: "div", children: [child] });
             blocks.push(...result.blocks);
           }
@@ -1356,10 +1355,7 @@ function proseSections($, band) {
           for (const child of entry.column.children || []) {
             if (child.type !== "tag") continue;
             if (child.name.toLowerCase() === "h3") continue;
-            if (
-              child.name.toLowerCase() === "p" &&
-              child.attribs?.class?.includes("tano-body-mono")
-            )
+            if (child.name.toLowerCase() === "p" && child.attribs?.class?.includes("body-mono"))
               continue;
             const result = collectBlocks($, { type: "tag", name: "div", children: [child] });
             blocks.push(...result.blocks);
@@ -2328,15 +2324,9 @@ function familyFor(route) {
 }
 
 function readCapture(route) {
-  const primary = path.join(RESEARCH, route.slug, "page.html");
-  if (fs.existsSync(primary)) return { html: fs.readFileSync(primary, "utf8") };
-  const fallbackName =
-    route.route === "/"
-      ? "_root.html"
-      : `${route.route.replace(/^\//, "").replaceAll("/", "__")}.html`;
-  const fallback = path.join(FALLBACK_SITE, fallbackName);
-  if (fs.existsSync(fallback)) return { html: fs.readFileSync(fallback, "utf8") };
-  throw new Error(`${route.route}: no capture at ${primary} and no fallback at ${fallback}`);
+  const file = path.join(SRC, route.slug, "page.html");
+  if (fs.existsSync(file)) return { html: fs.readFileSync(file, "utf8") };
+  throw new Error(`${route.route}: no capture at ${file}`);
 }
 
 function topBands($, main) {

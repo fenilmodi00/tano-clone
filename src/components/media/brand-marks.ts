@@ -183,7 +183,7 @@ export const FEATURED_MARKS: readonly LogoMark[] = [
 ];
 
 export const BRAND_BAND_CAPTION =
-  "The worlds most ambitious consumer brands build their creator programmes with Tano";
+  "The worlds most ambitious consumer brands build their creator programmes with Kaplun";
 
 export const FOR_CREATORS_BAND_CAPTION = "Work with the brands you already love";
 

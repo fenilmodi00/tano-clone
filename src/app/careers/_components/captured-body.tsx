@@ -3,7 +3,7 @@ import { HeroGlow } from "@/components/sections/hero-glow";
 import { BandHeading } from "@/components/sections/band-heading";
 import { RoleCard, TeamPrint } from "@/components/sections/role-card";
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -17,12 +17,12 @@ export function CapturedBody() {
         <HeroGlow />
         <div className="hp-container hp-uc-hero-field">
           <div className="hp-uc-hero-copy">
-            <p className="hp-careers-eyebrow tano-body-mono-sm">Join the team</p>
-            <h1 className="hp-title tano-display-md" id="careers-title">
-              <span className="hp-title-words">Careers at Tano</span>
+            <p className="hp-careers-eyebrow body-mono-sm">Join the team</p>
+            <h1 className="hp-title display-md" id="careers-title">
+              <span className="hp-title-words">Careers at Kaplun</span>
             </h1>
-            <p className="hp-uc-hero-sub tano-body-para-md">
-              Tano is an AI-native influencer marketing company. We pair human experts with AI
+            <p className="hp-uc-hero-sub body-para-md">
+              Kaplun is an AI-native influencer marketing company. We pair human experts with AI
               agents to run influencer and affiliate campaigns for consumer brands end-to-end. We're
               a small, fast-growing team in London, working with brands like Hello Fresh, Bloom
               &amp; Wild and Unilever. We're hiring across engineering and client growth.
@@ -51,7 +51,7 @@ export function CapturedBody() {
                   bottom: 0,
                   color: "transparent",
                 }}
-                src="/sites/tano/images/maxresdefault.jpg"
+                src="/sites/kaplun/images/maxresdefault.jpg"
               />
               <span aria-hidden="true" className="hp-careers-film-play">
                 <svg viewBox="0 0 24 24">
@@ -61,20 +61,12 @@ export function CapturedBody() {
             </a>
             <div className="hp-careers-film-foot">
               <a
-                className="hp-careers-film-title tano-heading-xs"
+                className="hp-careers-film-title heading-xs"
                 href="https://www.youtube.com/watch?v=oETf0gCPzWE"
                 rel="noopener noreferrer"
                 target="_blank"
               >
                 We Gave 30 Engineers 8 Hours to Build a Product
-              </a>
-              <a
-                className="hp-careers-film-channel tano-body-sm"
-                href="https://www.youtube.com/@Tano-AI"
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                Our channel
               </a>
             </div>
           </div>
@@ -133,7 +125,7 @@ export function CapturedBody() {
       >
         <div className="hp-container hp-team">
           <div className="hp-team-head">
-            <p className="hp-careers-eyebrow tano-body-mono-sm">Life at Tano</p>
+            <p className="hp-careers-eyebrow body-mono-sm">Life at Kaplun</p>
             <BandHeading
               align="centre"
               titleId="team-photos-title"
@@ -143,10 +135,10 @@ export function CapturedBody() {
             </BandHeading>
           </div>
           <div className="hp-team-prints" data-count={4}>
-            <TeamPrint src="/sites/tano/images/team-colosseum.jpg" alt="Six of the team standing together inside the Colosseum in Rome" delayMs={0} />
-            <TeamPrint src="/sites/tano/images/team-dinner.jpg" alt="The team around a long dinner table under an olive tree" delayMs={80} />
-            <TeamPrint src="/sites/tano/images/team-pizza-steps.jpg" alt="The team sharing pizza on stone steps by a lake at sunset" delayMs={160} />
-            <TeamPrint src="/sites/tano/images/pasta.jpg" alt="Plates of pasta passed across a candlelit table" delayMs={240} />
+            <TeamPrint src="/sites/kaplun/images/team-colosseum.jpg" alt="Six of the team standing together inside the Colosseum in Rome" delayMs={0} />
+            <TeamPrint src="/sites/kaplun/images/team-dinner.jpg" alt="The team around a long dinner table under an olive tree" delayMs={80} />
+            <TeamPrint src="/sites/kaplun/images/team-pizza-steps.jpg" alt="The team sharing pizza on stone steps by a lake at sunset" delayMs={160} />
+            <TeamPrint src="/sites/kaplun/images/pasta.jpg" alt="Plates of pasta passed across a candlelit table" delayMs={240} />
           </div>
         </div>
       </section>

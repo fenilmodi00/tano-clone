@@ -78,14 +78,14 @@ function createBandMark(mark: LogoMark, decorative: boolean): HTMLElement {
 
   if (mark.category !== null) {
     const category = document.createElement("span");
-    category.className = "wire-cases-mark-category tano-body-mono-xs";
+    category.className = "wire-cases-mark-category body-mono-xs";
     category.textContent = mark.category;
     root.append(category);
   }
 
   if (mark.href) {
     const read = document.createElement("span");
-    read.className = "wire-cases-mark-read tano-body-mono-xs";
+    read.className = "wire-cases-mark-read body-mono-xs";
     read.append(document.createTextNode("Read the case study"));
     const chevron = document.createElement("span");
     chevron.className = "wire-cases-mark-read-chevron";

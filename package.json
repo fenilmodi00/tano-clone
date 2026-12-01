@@ -1,8 +1,8 @@
 {
-  "name": "tano-clone",
+  "name": "kaplun",
   "version": "1.0.0",
   "private": true,
-  "description": "Production-grade Next.js rebuild of the Tano marketing site",
+  "description": "Production-grade Next.js rebuild of the Kaplun marketing site",
   "license": "MIT",
   "keywords": [
     "nextjs",
@@ -38,11 +38,7 @@
     "verify:remote": "node scripts/check-motion-origin.mjs https://dev.kaplun.tech",
     "assert:static": "node scripts/assert-static-output.mjs",
     "verify:reload": "node scripts/check-reload-scroll.mjs",
-    "verify:nav-tone": "node scripts/check-nav-tone.mjs",
-    "dev:vinext": "vite dev --port 3001",
-    "build:vinext": "vite build",
-    "start:vinext": "vite preview",
-    "deploy:vinext": "vinext-cloudflare deploy"
+    "verify:nav-tone": "node scripts/check-nav-tone.mjs"
   },
   "dependencies": {
     "@vinext/cloudflare": "^1.5.0",

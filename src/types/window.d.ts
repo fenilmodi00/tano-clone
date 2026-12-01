@@ -4,7 +4,7 @@ export {};
 
 declare global {
   interface Window {
-    __tanoRestoreY?: number;
-    __tanoLenis?: Lenis;
+    __restoreY?: number;
+    __lenis?: Lenis;
   }
 }

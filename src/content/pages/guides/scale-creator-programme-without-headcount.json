@@ -2,7 +2,7 @@
   "route": "/guides/scale-creator-programme-without-headcount",
   "family": "guide",
   "meta": {
-    "title": "How to Scale a Creator Programme Without Adding Headcount | Tano",
+    "title": "How to Scale a Creator Programme Without Adding Headcount | Kaplun",
     "description": "One person can look after about 100 creators. See where a creator programme's time goes and four ways to scale it past a few hundred without hiring."
   },
   "hero": {
@@ -107,20 +107,20 @@
       ]
     },
     {
-      "heading": "How could Tano help me scale without hiring?",
+      "heading": "How could Kaplun help me scale without hiring?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "<a href=\"/\">Tano</a> is a creator advertising platform for consumer brands. It builds performance-powered creator communities: a programme of your genuine customers that works as an always-on content engine, built around creative volume for Meta and TikTok, and new customer acquisition and revenue. Tano's in-house strategists lead the programme, automated systems handle outreach, onboarding and follow-up under their oversight, and your team approves the key decisions."
+          "html": "<a href=\"/\">Kaplun</a> is a creator advertising platform for consumer brands. It builds performance-powered creator communities: a programme of your genuine customers that works as an always-on content engine, built around creative volume for Meta and TikTok, and new customer acquisition and revenue. Kaplun's in-house strategists lead the programme, automated systems handle outreach, onboarding and follow-up under their oversight, and your team approves the key decisions."
         },
         {
           "type": "prose",
-          "html": "Before working with Tano, <a href=\"/case-studies/skin-and-me\">Skin+Me</a> had one person managing every channel, which capped how far outreach could go. Tano took on sourcing, outreach, onboarding and creator questions, and Skin+Me saw 3.5x growth in creator-driven sign-ups and revenue. Katie McKane, Influencer Executive at Skin+Me, said: \"You've removed all the admin stuff,\" and \"I finally have time to focus on engagement.\" <a href=\"/case-studies/bloom-and-wild\">Bloom &amp; Wild</a>'s Tano creator ads saw a 125% higher click-through rate and a 10% lower cost per acquisition than its non-Tano ads."
+          "html": "Before working with Kaplun, <a href=\"/case-studies/skin-and-me\">Skin+Me</a> had one person managing every channel, which capped how far outreach could go. Kaplun took on sourcing, outreach, onboarding and creator questions, and Skin+Me saw 3.5x growth in creator-driven sign-ups and revenue. Katie McKane, Influencer Executive at Skin+Me, said: \"You've removed all the admin stuff,\" and \"I finally have time to focus on engagement.\" <a href=\"/case-studies/bloom-and-wild\">Bloom &amp; Wild</a>'s Kaplun creator ads saw a 125% higher click-through rate and a 10% lower cost per acquisition than its non-Kaplun ads."
         },
         {
           "type": "prose",
-          "html": "Tano is paid on results: a fee for each post that goes live and 20% of the sales creators drive. If a seeded creator doesn't post, Tano isn't paid. Programmes start at 100 seeded products a month, typically about $3,000. Compare that with the cost of the people you would otherwise hire."
+          "html": "Kaplun is paid on results: a fee for each post that goes live and 20% of the sales creators drive. If a seeded creator doesn't post, Kaplun isn't paid. Programmes start at 100 seeded products a month, typically about $3,000. Compare that with the cost of the people you would otherwise hire."
         }
       ]
     },
@@ -158,13 +158,13 @@
           "text": "We were trying to use a traditional affiliate platform to onboard influencers, and I think we got two in a month. […] I think we got like 130 something like that in a month, which is amazing.",
           "name": "Yasmin MacDonnell",
           "role": "Marketing Manager · Bloom & Wild",
-          "image": "/sites/tano/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
+          "image": "/sites/kaplun/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
         }
       ]
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "See where your programme's time goes",

@@ -51,22 +51,21 @@ detector can go red.
 - Full 44-route × 2-viewport × 2-mode run pending.
 - No app files touched; no coordination contracts exposed.
 
-## Concrete finding (pre-full-run)
+## Resolved finding (pre-full-run)
 
-The reveal layer hides `li` elements but the runtime never reveals them:
+The reveal layer originally hid `li` elements while the runtime did not reveal
+them; this is already resolved:
 
-- `src/styles/tano/reveal.css` base rule includes `li` in the hidden
+- `src/styles/reveal.css` base rule includes `li` in the hidden
   `opacity: 0` selector and in `.rv-in { opacity: 1 }`.
-- `src/components/sites/tano/motion/use-reveal.ts` `revealSelector` omits
+- `src/hooks/use-reveal.ts` `revealSelector` now includes
   `"li"`, both in the observer set and in the above-fold
   `requestAnimationFrame` set.
-- Therefore every visible `main li` stays at computed opacity 0. Descendant
-  `h1/h2/p` receive `.rv-in` individually, but the parent `li` opacity still
-  multiplies the whole card/list row to 0.
-- Confirmed on `/guides` (`li.wire-grid-item`, 17/17 hidden at 1568×829),
-  `/compare` (7/7), `/for-creators` (56/56), `/privacy-policy` (54/61),
-  `/webinars` (6/7). Child paragraph opacity 0 is a consequence, not a second
-  cause.
+- Visible `main li` elements are therefore observed and receive `.rv-in` with
+  their descendants.
+
+Related latent gaps (unchanged):
+
 - The same asymmetry exists for footer content: CSS hides
   `.rv-scope footer … li …`, while `use-reveal.ts` only queries
   `main :is(...)`. No footer `li` exists in the current shell, so this is a

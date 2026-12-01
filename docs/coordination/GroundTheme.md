@@ -1,8 +1,8 @@
 # GroundTheme — Lenis + dark↔light ground
 
-Status: complete. Files: `motion/use-lenis.ts`, `motion/use-ground-tone.ts`,
-`lib/tano/motion.ts`, `styles/tano/ground.css`, this report (+ `GroundTheme-shots/`).
-No files outside this list were edited. `runtime.tsx` already calls both hooks and
+Status: complete. Files: `src/hooks/use-lenis.ts`, `src/hooks/use-ground-tone.ts`,
+`src/lib/motion.ts`, `src/styles/ground.css`, this report (+ `GroundTheme-shots/`).
+No files outside this list were edited. `src/app/_runtime/site-runtime.tsx` already calls both hooks and
 its temporary ground block has been removed by the orchestrator.
 
 ## Source evidence
@@ -21,7 +21,7 @@ its temporary ground block has been removed by the orchestrator.
   `main > *, .wire-nav, .wire-footer` text/SVG (max 300), veil flips to the old tone
   and fades `.5 → 0`. Without a veil it tweens the variables (600 ms ground, 150 ms
   ink at 225 ms delay). Route change resets, then re-measures.
-- `source.css` already owns the veil, `html` ground mix, `--ground-ms: .6s`,
+- `design-system.css` already owns the veil, `html` ground mix, `--ground-ms: .6s`,
   `--ground-ease: cubic-bezier(.45,0,.55,1)`, `--ink-ms: .15s`,
   `--ink-ease`, `--ink-delay`, `[data-ground-tone]`, `[data-ground-moving]`,
   `[data-ground-swap]`, `[data-ground-near]` and `.wire-veiled` transparency.
@@ -41,13 +41,13 @@ its temporary ground block has been removed by the orchestrator.
   veil/swap/near sequence above. Reduced motion (initial, media change) and the
   first application snap; an interrupted swap fades the veil from its current
   opacity instead of jumping.
-- `lib/tano/motion.ts` exports `clamp`, `lerp`, `prefersReducedMotion`,
-  `onScrollRaf`; the ground hook uses all four.
+- `src/lib/motion.ts` exports `clamp`, `prefersReducedMotion` and
+  `onScrollRaf`; the ground hook uses all three.
 
 ## Contract for PageFamilies / other workstreams
 
 ```ts
-window.__tanoGround = {
+window.__groundTone = {
   readonly tone: "dark" | "light";      // committed tone (flips at the veil midpoint)
   setGroundTone(tone): void;            // pin a tone, animated (snap under reduced motion)
   clearGroundTone(): void;              // release the pin, re-resolve at the 45% line
@@ -123,7 +123,7 @@ converted to sRGB via canvas and sampled per frame across all 8 runs:
 | `/talk-to-us` | no | contact sheet is `100svh; overflow:hidden`; native inner scrolling |
 | 390×844, `hasTouch: true` (`pointer: coarse`) | no | source query |
 | `reducedMotion: "reduce"` | no | source query; ground snaps (veil opacity 0, no moving attr) |
-| client nav `/compare` → `/` | yes | one veil, one `__tanoGround`, no duplicate listeners/console errors |
+| client nav `/compare` → `/` | yes | one veil, one `__groundTone`, no duplicate listeners/console errors |
 
 Reduced motion snap was measured across 8 rAF frames after `scrollTo`: frame 0–1
 `--ground-t: 1.000`, frame 2+ `0.000`, `data-ground-tone=light`, veil opacity 0,

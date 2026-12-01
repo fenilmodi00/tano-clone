@@ -2,7 +2,7 @@
  * Owner: ConvoExperiments.
  *
  * The conversation figure's real content and the pure geometry for the
- * connector strings that the source draws after hydration. The SSR replica
+ * connector strings that the source draws after hydration. The server-rendered markup
  * already carries the reads panel, the six-message thread and the seven fact
  * marks; only the 14 `<g class="hp-convo-string">` routes are client-rendered.
  *
@@ -69,7 +69,7 @@ export const CONVERSATION_FIGURE: ConversationFigure = {
     label: "Messages with the creator",
     agent: "Ava at Ochre",
     creator: "Lena",
-    creatorAvatar: "/sites/tano/images/avatar-15.jpg",
+    creatorAvatar: "/sites/kaplun/images/avatar-15.jpg",
     messages: [
       {
         id: "hello",
@@ -98,7 +98,7 @@ export const CONVERSATION_FIGURE: ConversationFigure = {
         runs: [
           { text: "Love that", from: "voice" },
           "! Your code ",
-          { text: "TANOCAMPAIGN", from: "code" },
+          { text: "KAPLUNCAMPAIGN", from: "code" },
           " is still live.",
         ],
       },

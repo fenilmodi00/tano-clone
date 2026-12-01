@@ -9,7 +9,7 @@ page.on("pageerror", (error) => errors.push(error.message.split("\n")[0]));
 await page.goto(origin, { waitUntil: "networkidle" });
 await page.evaluate(() => scrollTo(0, 4000));
 await page.waitForTimeout(1200);
-const saved = await page.evaluate(() => Number(sessionStorage.getItem("tano:scroll:/") ?? 0));
+const saved = await page.evaluate(() => Number(sessionStorage.getItem("app:scroll:/") ?? 0));
 
 await page.reload({ waitUntil: "commit" });
 const samples = [];

@@ -30,13 +30,13 @@ export function LegalHero({
     >
       <HeroGlow variant="spectrum" />
       <div className="wire-legal-hero-copy">
-        {kicker ? <p className="wire-resource-kicker tano-body-mono-sm">{kicker}</p> : null}
-        <h1 className="tano-display-md" id={titleId}>
+        {kicker ? <p className="wire-resource-kicker body-mono-sm">{kicker}</p> : null}
+        <h1 className="display-md" id={titleId}>
           {title}
         </h1>
         <div className="wire-legal-hero-measure">
           {paragraphs.map((paragraph) => (
-            <p className="tano-body-para-md wire-ink-soft" key={paragraph}>
+            <p className="body-para-md wire-ink-soft" key={paragraph}>
               {paragraph}
             </p>
           ))}

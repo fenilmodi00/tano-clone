@@ -2,8 +2,8 @@
   "route": "/playbooks/rebriefing",
   "family": "playbook",
   "meta": {
-    "title": "Free Rebriefing Playbook | Tano",
-    "description": "How to turn your best organic creators into a high-converting paid ads engine — without cold outreach, guesswork, or wasted spend. Free from Tano."
+    "title": "Free Rebriefing Playbook | Kaplun",
+    "description": "How to turn your best organic creators into a high-converting paid ads engine — without cold outreach, guesswork, or wasted spend. Free from Kaplun."
   },
   "hero": {
     "eyebrow": "Free · The Rebriefing Playbook",
@@ -48,7 +48,7 @@
   ],
   "closing": {
     "title": "Ready to build your rebriefing programme?",
-    "body": "Tano helps brands connect their seeding, affiliate, and paid creative pipelines into one system that compounds over time.",
+    "body": "Kaplun helps brands connect their seeding, affiliate, and paid creative pipelines into one system that compounds over time.",
     "cta": {
       "label": "Talk to the Team",
       "href": "/talk-to-us"

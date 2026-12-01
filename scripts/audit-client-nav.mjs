@@ -2,7 +2,7 @@
 /**
  * Site-wide client-navigation regression audit.
  *
- * For every route in docs/research/tano/routes.json:
+ * For every route in src/content/routes.ts:
  *   1. load "/" (fresh document),
  *   2. navigate client-side to the target by clicking a real internal
  *      anchor on the page,
@@ -32,10 +32,10 @@ import { chromium } from "playwright";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { ROUTES } from "../src/content/routes.ts";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..");
-const ROUTES_FILE = path.join(ROOT, "docs/research/tano/routes.json");
 const DEFAULT_BASE = process.env.CLIENT_NAV_BASE || "http://127.0.0.1:3000";
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -126,13 +126,8 @@ async function waitForServer(base, timeoutMs) {
   throw new Error(`Dev server not reachable at ${base} after ${timeoutMs}ms (${lastError})`);
 }
 
-async function loadRoutes() {
-  const raw = JSON.parse(await fs.readFile(ROUTES_FILE, "utf8"));
-  const routes = raw.map((entry) =>
-    typeof entry === "string"
-      ? { route: entry, slug: entry.replace(/[^a-z0-9]+/gi, "-").replace(/^-|-$/g, "") || "home" }
-      : entry,
-  );
+function loadRoutes() {
+  const routes = ROUTES.map((entry) => ({ route: entry.path, slug: entry.slug }));
   if (!opts.only) return routes;
   return routes.filter((entry) => opts.only.some((needle) => entry.route.includes(needle)));
 }
@@ -756,7 +751,7 @@ function printHistory(history) {
 }
 
 async function main() {
-  const routes = await loadRoutes();
+  const routes = loadRoutes();
   if (!routes.length) throw new Error("No routes matched --only");
 
   await fs.mkdir(path.dirname(jsonPath), { recursive: true });

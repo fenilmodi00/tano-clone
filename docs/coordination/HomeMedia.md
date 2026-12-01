@@ -9,12 +9,12 @@ local page, the live page, or the reduced-motion runs.
 |---|---|
 | `src/components/media/brand-marks.ts` | Shared logo-band capture: name, local mask, aspect, optical scale, hue, category, case-study link, band captions. |
 | `src/components/media/logo-band.tsx` | Server-rendered `.hp-logo-band` shell plus its per-band marquee island. |
-| `src/components/sites/tano/motion/use-home-media.ts` | `useEffect` entry point called by `SiteRuntime`; returns the cleanup. |
-| `src/styles/home-media.css` | `data-copied` feedback and reduced-motion copy transition. |
+| `src/app/_home/hooks/use-home-media.ts` | `useEffect` entry point called by `HomeEffects`; returns the cleanup. |
+| `src/styles/design-system.css` | Base `.hp-tm-copy` styling only; no `[data-copied]` rule exists in `src/styles` (the attribute is set by `media-sections.tsx`). |
 | `docs/coordination/HomeMedia.md` | This report. |
 
-The SSR markup is treated as content. No replica route, `runtime.tsx`, `layout.tsx`
-or `globals.css` was edited. `interactions.tsx` no longer handles `.hp-tm-copy`;
+The SSR markup is treated as content. No replica route, `site-runtime.tsx`, `layout.tsx`
+or `globals.css` was edited. `global-interactions.tsx` no longer handles `.hp-tm-copy`;
 this hook is the sole copy-button owner (confirmed by Main).
 
 ## 1. Featured logo marks
@@ -109,7 +109,7 @@ from `HomeBrands` (`3wa99p2ledxp-.js:41142`):
 - the live blockquote is rebuilt from the active brand's ghost quote with the
   source 40 ms per-word stagger.
 
-Measured on `/compare/agentio-vs-tano` at 1568: active tab 0 on arrival; one
+Measured on `/compare/agentio-vs-kaplun` at 1568: active tab 0 on arrival; one
 transition to active tab 1 at ~6.0 s from arrival (6.2 s from the first sample,
 including setup), with no second advance over 7.5 s; `data-fading=true` during
 the 260 ms swap; shot `data-live` and quote index switch 0 -> 1; ArrowRight
@@ -128,13 +128,13 @@ it is not a motion gap.
 Delegated click on `.hp-tm-copy`, reading `.hp-tm-field-value`:
 
 - writes once via `navigator.clipboard.writeText`;
-- sets `data-copied="true"` for 1400 ms (CSS: spectrum-lime fill, dimmed glyph);
+- sets `data-copied="true"` for 1400 ms (`media-sections.tsx` sets the attribute; no `[data-copied]` rule exists in `src/styles`);
 - changes `aria-label` to `"<label> copied"` and restores the original label;
 - no state change on clipboard rejection; timers cleaned on unmount.
 
 Measured: `data-copied=true` at +120 ms, removed by +1.52 s, original
 `aria-label` restored, no console errors. Main removed the duplicate
-`interactions.tsx` handler.
+`global-interactions.tsx` handler.
 
 ## 5. Closing cards
 
@@ -148,10 +148,10 @@ all four cards at opacity 1.
 
 ## 6. Verification setup
 
-- Local: `http://127.0.0.1:3000/` and `/compare/agentio-vs-tano`, Chromium via
+- Local: `http://127.0.0.1:3000/` and `/compare/agentio-vs-kaplun`, Chromium via
   the repo's Playwright, 1568x900 DPR 1, `prefers-reduced-motion: no-preference`
   (plus a separate `reduce` run).
-- Live: `https://www.tano.ai/` and `/compare/agentio-vs-tano`, same viewport.
+- Live: `https://www.kaplun.tech/` and `/compare/agentio-vs-kaplun`, same viewport.
 - Console/page errors collected on every run: `[]` local and live.
 - Mobile spot check at 390x844: featured band correctly stays at two copies
   (10 marks) under the same `ceil(390/1050)+1` formula; no horizontal overflow.
@@ -161,6 +161,6 @@ all four cards at opacity 1.
 - `BRAND_MARKS`, `FEATURED_MARKS`, their band captions and `LogoMark` from
   `src/components/media/brand-marks.ts`; `LogoBand` from
   `src/components/media/logo-band.tsx`.
-- `mountHomeMediaSections(): () => void` from `home/media-sections.tsx`.
-- `useHomeMedia()` from `motion/use-home-media.ts`; already invoked once by
-  `SiteRuntime`.
+- `mountHomeMediaSections(): () => void` from `src/app/_home/media-sections.tsx`.
+- `useHomeMedia()` from `src/app/_home/hooks/use-home-media.ts`; already invoked once by
+  `HomeEffects`.

@@ -29,7 +29,7 @@ export default function GlobalError({ error, retry }: { error: unknown; retry: (
             Application error
           </p>
           <h1 style={{ fontSize: 44, lineHeight: 1.05, margin: "16px 0" }}>
-            Tano is temporarily unavailable.
+            Kaplun is temporarily unavailable.
           </h1>
           <p style={{ fontSize: 18, lineHeight: 1.5, color: "#b9b4ad" }}>
             The application shell failed to render. Retry the request; if it keeps failing, check

@@ -5,11 +5,9 @@
  * when no above-fold content is visible.
  */
 import { chromium } from "playwright";
-import fs from "node:fs/promises";
+import { ROUTES } from "../src/content/routes.ts";
 
-const routes = JSON.parse(await fs.readFile("docs/research/tano/routes.json", "utf8")).map(
-  (r) => r.route,
-);
+const routes = ROUTES.map((r) => r.path);
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1568, height: 829 } });
 const failures = [];

@@ -1,5 +1,5 @@
 /**
- * Generate React replica components from the saved (SSR) Tano HTML.
+ * Generate React replica components from the saved (SSR) Kaplun HTML.
  * Keeps the source design-system class structure (styles ported in source.css),
  * localizes every asset and strips runtime scripts.
  */
@@ -10,14 +10,15 @@ import { parse } from "node:url";
 const require = createRequire(import.meta.url);
 const HTMLtoJSX = require("htmltojsx");
 import * as cheerio from "cheerio";
+import { translateMarkup } from "./lib/app-markup.mjs";
 
-const SRC = process.env.TANO_SRC || "/home/boxd/tano/site";
+const SRC = process.env.KAPLUN_SRC || process.env.TANO_SRC || "docs/research/source";
 const CONTENT_DIR = "src/content/pages";
 const TEMPLATE_FAMILIES = new Set(["guide", "compare", "playbook"]);
 const dryRun = process.argv.includes("--dry-run");
-const MAP = JSON.parse(fs.readFileSync("docs/research/tano/asset-map.json", "utf8"));
-const ROUTES = JSON.parse(fs.readFileSync("docs/research/tano/routes.json", "utf8"));
-const ORIGIN = "https://www.tano.ai";
+const MAP = JSON.parse(fs.readFileSync("docs/research/source/asset-map.json", "utf8"));
+const ROUTES = JSON.parse(fs.readFileSync("docs/research/source/routes.json", "utf8"));
+const ORIGIN = "https://www.kaplun.tech";
 
 const byInner = new Map();
 const byPath = new Map();
@@ -37,7 +38,7 @@ for (const [k, v] of Object.entries(MAP)) {
 function localize(url) {
   if (!url) return null;
   const u = url.trim().replace(/&amp;/g, "&");
-  if (u.startsWith("data:") || u.startsWith("/sites/tano/") || u.startsWith("/brand-mark/"))
+  if (u.startsWith("data:") || u.startsWith("/sites/kaplun/") || u.startsWith("/brand-mark/"))
     return u;
   if (MAP[u]) return MAP[u];
   if (u.startsWith("/") && MAP[ORIGIN + u]) return MAP[ORIGIN + u];
@@ -55,8 +56,8 @@ function localize(url) {
     if (byInner.has(p)) return byInner.get(p);
     const base = p.split("/").filter(Boolean).at(-1);
     if (base) {
-      const extra = path.join("public/sites/tano/extras", base);
-      if (fs.existsSync(extra)) return "/sites/tano/extras/" + base;
+      const extra = path.join("public/sites/kaplun/extras", base);
+      if (fs.existsSync(extra)) return "/sites/kaplun/extras/" + base;
       const mark = path.join("public/brand-mark", base);
       if (fs.existsSync(mark)) return "/brand-mark/" + base;
     }
@@ -64,10 +65,8 @@ function localize(url) {
   return null;
 }
 
-function savedFile(route) {
-  const parts = route.split("/").filter(Boolean);
-  if (parts.length === 0) return "_root.html";
-  return parts.join("__") + ".html";
+function savedFile(row) {
+  return path.join(row.slug, "page.html");
 }
 
 function camelStyleKeys(jsx) {
@@ -197,10 +196,9 @@ function main() {
       made.push({ route, file: outFile });
       continue;
     }
-    const file = path.join(SRC, savedFile(route));
+    const file = path.join(SRC, savedFile(row));
     if (!fs.existsSync(file)) {
-      console.log("MISSING", route, savedFile(route));
-      continue;
+      throw new Error(`Missing capture for ${route}: ${file}`);
     }
     const html = fs.readFileSync(file, "utf8");
     const $ = cheerio.load(html, { decodeEntities: false });
@@ -236,7 +234,7 @@ function main() {
         return `${k}=${JSON.stringify(v)}`;
       })
       .join(" ");
-    const out = `/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+    const out = `/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main ${attrStr}>
@@ -247,7 +245,7 @@ ${jsx}
 }
 `;
     fs.mkdirSync(path.dirname(outFile), { recursive: true });
-    fs.writeFileSync(outFile, out);
+    fs.writeFileSync(outFile, translateMarkup(out));
     made.push({ route, file: outFile, bytes: out.length });
     console.log(String(out.length).padStart(7), route, "->", outFile);
   }

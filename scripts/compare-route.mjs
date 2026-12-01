@@ -6,7 +6,7 @@
  *   node scripts/compare-route.mjs /case-studies 1440
  *
  * What it does:
- *   - opens https://www.tano.ai<route> and http://127.0.0.1:3000<route> at
+ *   - opens https://www.kaplun.tech<route> and http://127.0.0.1:3000<route> at
  *     width x 900, DPR 1, no reduced motion;
  *   - waits for fonts, dismisses the announcement/consent overlays;
  *   - scrolls through the whole page to trigger lazy images and reveals,
@@ -32,8 +32,8 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import sharp from "sharp";
 import pixelmatch from "pixelmatch";
 
-export const SOURCE_ORIGIN = process.env.TANO_SOURCE_ORIGIN || "https://www.tano.ai";
-export const LOCAL_ORIGIN = process.env.TANO_LOCAL_ORIGIN || "http://127.0.0.1:3000";
+export const SOURCE_ORIGIN = process.env.KAPLUN_SOURCE_ORIGIN || "https://www.kaplun.tech";
+export const LOCAL_ORIGIN = process.env.KAPLUN_LOCAL_ORIGIN || "http://127.0.0.1:3000";
 export const VIEWPORT_HEIGHT = 900;
 export const DEFAULT_OUT = "docs/verify";
 
@@ -68,9 +68,9 @@ export async function newSideContext(browser, width, side) {
   if (side === "source") {
     await context.addCookies([
       {
-        name: "tano_consent",
+        name: "consent",
         value: "denied",
-        domain: ".tano.ai",
+        domain: ".kaplun.tech",
         path: "/",
         secure: true,
         sameSite: "Lax",

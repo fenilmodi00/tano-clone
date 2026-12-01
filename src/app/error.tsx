@@ -19,7 +19,7 @@ export default function ErrorPage({ error, retry }: { error: unknown; retry: () 
       <Button onClick={() => retry()} type="button">
         Try again
       </Button>
-      <Link className="wire-contact-link tano-body-md" href="/">
+      <Link className="wire-contact-link body-md" href="/">
         Back to home
       </Link>
     </StatusPage>

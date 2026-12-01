@@ -36,7 +36,7 @@ const scrolled = await page.evaluate(() => {
     y: scrollY,
     dockFloating: dock?.getAttribute("data-floating") ?? null,
     dockPosition: dock ? getComputedStyle(dock).position : null,
-    headerScrolled: document.querySelector(".wire-header")?.getAttribute("data-scrolled") ?? null,
+    headerScrolled: document.querySelector(".wire-chrome")?.getAttribute("data-scrolled") ?? null,
   };
 });
 const failures = [];

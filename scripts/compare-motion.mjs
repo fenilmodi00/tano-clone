@@ -520,7 +520,7 @@ async function sampleGroundFast(page, { park, target, duration = 900, interval =
     async ({ parkY, targetY, durationMs, stepMs }) => {
       const read = () => {
         const root = document.documentElement;
-        const tano = document.querySelector(".tano");
+        const kaplun = document.querySelector(".ds");
         const atPoint = document.elementFromPoint(window.innerWidth / 2, window.innerHeight * 0.55);
         return {
           t: 0,
@@ -529,7 +529,7 @@ async function sampleGroundFast(page, { park, target, duration = 900, interval =
           inkT: getComputedStyle(root).getPropertyValue("--ink-t").trim(),
           moving: root.hasAttribute("data-ground-moving"),
           bodyBg: getComputedStyle(document.body).backgroundColor,
-          tanoBg: tano ? getComputedStyle(tano).backgroundColor : null,
+          kaplunBg: kaplun ? getComputedStyle(kaplun).backgroundColor : null,
           atLine: atPoint?.closest?.("[data-ground]")?.getAttribute("data-ground") ?? null,
           scrollY: Math.round(window.scrollY),
         };

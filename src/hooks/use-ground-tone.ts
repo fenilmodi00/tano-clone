@@ -20,7 +20,7 @@ interface Band {
   top: number;
 }
 
-interface TanoGroundApi {
+interface GroundToneApi {
   /** Tone currently committed to the page. */
   readonly tone: GroundTone;
   /** Pin a tone, animated like a band crossing. Clears on route change. */
@@ -33,7 +33,7 @@ interface TanoGroundApi {
 
 declare global {
   interface Window {
-    __tanoGround?: TanoGroundApi;
+    __groundTone?: GroundToneApi;
   }
 }
 
@@ -348,7 +348,7 @@ export function useGroundTone(): (() => void) | void {
     };
     reducedQuery.addEventListener("change", onReducedChange);
 
-    const api: TanoGroundApi = {
+    const api: GroundToneApi = {
       get tone() {
         return committed;
       },
@@ -370,7 +370,7 @@ export function useGroundTone(): (() => void) | void {
         remeasure();
       },
     };
-    window.__tanoGround = api;
+    window.__groundTone = api;
 
     return () => {
       stopScroll();
@@ -386,7 +386,7 @@ export function useGroundTone(): (() => void) | void {
       html.removeAttribute(GROUND_SWAP_ATTR);
       clearNear();
       if (createdVeil) veil?.remove();
-      if (window.__tanoGround === api) delete window.__tanoGround;
+      if (window.__groundTone === api) delete window.__groundTone;
     };
   }, [pathname]);
 }

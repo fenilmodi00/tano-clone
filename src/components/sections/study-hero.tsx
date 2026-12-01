@@ -60,13 +60,13 @@ export function StudyHero({
       <HeroGlow variant="study" />
       <div className="wire-study-hero-copy">
         <span aria-label={mark.alt} className="wire-study-hero-mark" role="img" style={markStyle} />
-        <h1 className="wire-study-title tano-display-md">{title}</h1>
-        <p className="wire-study-hero-lede tano-body-para-md wire-ink-soft">{lede}</p>
+        <h1 className="wire-study-title display-md">{title}</h1>
+        <p className="wire-study-hero-lede body-para-md wire-ink-soft">{lede}</p>
         <dl className="wire-study-facts">
           {facts.map((fact) => (
             <div className="wire-study-fact" key={fact.label}>
-              <dt className="tano-body-mono-xs wire-ink-soft">{fact.label}</dt>
-              <dd className="tano-body-mono-xs">{fact.value}</dd>
+              <dt className="body-mono-xs wire-ink-soft">{fact.label}</dt>
+              <dd className="body-mono-xs">{fact.value}</dd>
             </div>
           ))}
         </dl>

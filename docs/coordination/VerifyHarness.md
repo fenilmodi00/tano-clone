@@ -16,9 +16,9 @@ Motion baseline at 1568 (best / median diff; timing divergence local-source): he
 
 ## Exact commands for the orchestrator
 
-```bash
-cd /home/boxd/tano-clone
+Run from the repository root:
 
+```bash
 # Current 1568 baseline (this is what docs/verify/REPORT.md contains)
 node scripts/verify-all.mjs --widths 1568 --concurrency 3
 
@@ -63,8 +63,8 @@ Per-route JSON: `diff.staticPct` (strict deterministic score), `diff.overallPct`
 
 ## Method and semantics
 
-- Source origin `https://www.tano.ai`, local `http://127.0.0.1:3000`, viewport height 900, DPR 1, en-GB/Europe-London, no reduced motion.
-- Consent cookie (`tano_consent=denied`) is set on the source context; announcement/consent overlays are removed on mount before hydration settles, so both sides share the same layout.
+- Source origin `https://www.kaplun.tech`, local `http://127.0.0.1:3000`, viewport height 900, DPR 1, en-GB/Europe-London, no reduced motion.
+- Consent cookie (`consent=denied`, domain `.kaplun.tech`) is set on the source context; announcement/consent overlays are removed on mount before hydration settles, so both sides share the same layout.
 - Fonts awaited; whole page scrolled in viewport steps to trigger lazy images/reveals; then returned to the requested scrollY.
 - Bands are direct `main` children. Classification samples DOM text/styles twice (220 ms apart) and running/infinite animations plus `<video>`: `static`, `motion`, `video`.
 - CSS animations inside **static** bands are paused/rewound via `document.getAnimations()`; motion bands are left alone and excluded from `staticPct`. Videos are paused at their first frame and reported as `videoPct`, never a static failure.

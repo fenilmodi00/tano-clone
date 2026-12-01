@@ -2,7 +2,7 @@
   "route": "/guides/meta-muse-nano-micro-creators",
   "family": "guide",
   "meta": {
-    "title": "Do Follower Counts Matter on Meta Muse? A Guide for DTC Brands | Tano",
+    "title": "Do Follower Counts Matter on Meta Muse? A Guide for DTC Brands | Kaplun",
     "description": "What early evidence says about creator size on Meta Muse, and why DTC brands still gain from a broad base of nano and micro creators."
   },
   "hero": {
@@ -159,12 +159,12 @@
       ]
     },
     {
-      "heading": "How does Tano build always-on programmes with small creators?",
+      "heading": "How does Kaplun build always-on programmes with small creators?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "Tano is the creator advertising platform for consumer brands. We work with small creators, roughly 5k to 100k followers, at a volume no brand team could manage by hand. Our AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and our in-house strategists make the calls that matter. Our monthly loop builds the long tail:"
+          "html": "Kaplun is the creator advertising platform for consumer brands. We work with small creators, roughly 5k to 100k followers, at a volume no brand team could manage by hand. Our AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and our in-house strategists make the calls that matter. Our monthly loop builds the long tail:"
         },
         {
           "type": "list",
@@ -227,7 +227,7 @@
           "text": "AI doesn’t replace the human; it unlocks the human.",
           "name": "Katie McKane",
           "role": "Influencer Executive · Skin+Me",
-          "image": "/sites/tano/extras/d1fa4792f7de69a819a20a52a0503ce2b20b26d2-320x320.jpg"
+          "image": "/sites/kaplun/extras/d1fa4792f7de69a819a20a52a0503ce2b20b26d2-320x320.jpg"
         }
       ]
     }
@@ -247,7 +247,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Plan a programme of nano and micro creators",

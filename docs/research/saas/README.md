@@ -17,7 +17,7 @@ surfaces, and the stack needed to run them for $0 until roughly 10k users.
 4. **Three surfaces, one domain model.** Creator dashboard first, then client
    and admin dashboards over the same API, auth and database.
 5. **Marketing stays as-is.** The existing 44-route static site and its ported
-   Tano CSS are not rewritten to fit the dashboard.
+   design-system CSS is not rewritten to fit the dashboard.
 
 ## Verified facts (checked 2026-11-28)
 
@@ -33,13 +33,13 @@ surfaces, and the stack needed to run them for $0 until roughly 10k users.
 | Cloudflare Queues Free includes 10,000 operations/day | [Queues pricing](https://developers.cloudflare.com/queues/platform/pricing/) |
 | Hyperdrive Free allows 10 configs, ~20 origin connections, 60 s query limit | [Hyperdrive limits](https://developers.cloudflare.com/hyperdrive/platform/limits/) |
 | Neon Free: 100 projects, 100 CU-hrs/project/month, 1 GB storage/project, 5 GB object storage, **5 GB public network transfer/project/month**, no card | [Neon pricing](https://neon.com/pricing) |
-| Tano's display font is **ABC Whyte** (commercial, Dinamo) with local WOFF2 in `public/sites/tano/fonts` | `src/styles/design-system.css:1563`, `:1881` |
-| Tano's motion primitives are `--ground-ms: .6s`, `--ink-ms: .15s`, plus the `--spectrum-*` palette | `src/styles/design-system.css:640`, `:1937` |
+| The reference site's display font is **ABC Whyte** (commercial, Dinamo) with local WOFF2 in `public/sites/kaplun/fonts` | `src/styles/design-system.css:1563`, `:1881` |
+| The reference motion primitives are `--ground-ms: .6s`, `--ink-ms: .15s`, plus the `--spectrum-*` palette | `src/styles/design-system.css:1935`, `:1937` |
 
 ## Non-negotiable legal boundary
 
-The dashboard **and the marketing site at public launch** must not ship Tano's
-logo, copy, photography or ABC Whyte font. Those remain Tano Limited's property
+The dashboard **and the marketing site at public launch** must not ship the reference owner's
+logo, copy, photography or ABC Whyte font. Those remain the original owner's property
 (see `AGENTS.md`). The clone is a development reference; a public paid launch
 requires rebranding `www` too, not only `/app`. Reuse **structural** decisions —
 spacing rhythm, radius scale, the spectrum palette idea, the ground swap timing —

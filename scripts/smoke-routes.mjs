@@ -1,8 +1,8 @@
 import { chromium } from "playwright";
 import fs from "node:fs/promises";
 import path from "node:path";
+import { ROUTES } from "../src/content/routes.ts";
 
-const routes = JSON.parse(await fs.readFile("docs/research/tano/routes.json", "utf8"));
 const outDir = "docs/verify/smoke";
 await fs.mkdir(outDir, { recursive: true });
 
@@ -10,7 +10,7 @@ const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1568, height: 900 } });
 const results = [];
 
-for (const { route } of routes) {
+for (const { path: route } of ROUTES) {
   const errors = [];
   const bad = [];
   const onConsole = (m) => {

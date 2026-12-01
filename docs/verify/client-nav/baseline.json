@@ -108,7 +108,7 @@
           "opacity": 1,
           "words": 3,
           "maxWordOpacity": 1,
-          "text": "Careers at Tano"
+          "text": "Careers at Kaplun"
         },
         "rvIn": 5,
         "scrollY": 0,
@@ -606,7 +606,7 @@
           "opacity": 1,
           "words": 5,
           "maxWordOpacity": 1,
-          "text": "Compare Tano with the alternatives"
+          "text": "Compare Kaplun with the alternatives"
         },
         "rvIn": 9,
         "scrollY": 0,
@@ -628,20 +628,20 @@
     },
     {
       "index": 12,
-      "route": "/compare/agentio-vs-tano",
-      "slug": "compare-agentio-vs-tano",
-      "expectedPath": "/compare/agentio-vs-tano",
+      "route": "/compare/agentio-vs-kaplun",
+      "slug": "compare-agentio-vs-kaplun",
+      "expectedPath": "/compare/agentio-vs-kaplun",
       "ok": true,
       "via": "anchor",
       "note": null,
       "nav": {
         "ok": true,
         "ms": 419,
-        "actual": "/compare/agentio-vs-tano"
+        "actual": "/compare/agentio-vs-kaplun"
       },
       "anchor": {
-        "text": "Agentio vs Tano",
-        "href": "/compare/agentio-vs-tano",
+        "text": "Agentio vs Kaplun",
+        "href": "/compare/agentio-vs-kaplun",
         "visible": true,
         "inMain": false,
         "inFooter": true
@@ -657,14 +657,14 @@
         "scrollTop": true
       },
       "metrics": {
-        "pathname": "/compare/agentio-vs-tano",
+        "pathname": "/compare/agentio-vs-kaplun",
         "textLength": 11324,
         "heading": {
           "tag": "h1",
           "opacity": 1,
           "words": 11,
           "maxWordOpacity": 1,
-          "text": "Agentio vs Tano:buy creator placements, or build a creator programme?"
+          "text": "Agentio vs Kaplun:buy creator placements, or build a creator programme?"
         },
         "rvIn": 6,
         "scrollY": 0,
@@ -686,20 +686,20 @@
     },
     {
       "index": 13,
-      "route": "/compare/grin-vs-tano",
-      "slug": "compare-grin-vs-tano",
-      "expectedPath": "/compare/grin-vs-tano",
+      "route": "/compare/grin-vs-kaplun",
+      "slug": "compare-grin-vs-kaplun",
+      "expectedPath": "/compare/grin-vs-kaplun",
       "ok": true,
       "via": "anchor",
       "note": null,
       "nav": {
         "ok": true,
         "ms": 311,
-        "actual": "/compare/grin-vs-tano"
+        "actual": "/compare/grin-vs-kaplun"
       },
       "anchor": {
-        "text": "GRIN vs Tano",
-        "href": "/compare/grin-vs-tano",
+        "text": "GRIN vs Kaplun",
+        "href": "/compare/grin-vs-kaplun",
         "visible": true,
         "inMain": false,
         "inFooter": true
@@ -715,14 +715,14 @@
         "scrollTop": true
       },
       "metrics": {
-        "pathname": "/compare/grin-vs-tano",
+        "pathname": "/compare/grin-vs-kaplun",
         "textLength": 13158,
         "heading": {
           "tag": "h1",
           "opacity": 1,
           "words": 12,
           "maxWordOpacity": 1,
-          "text": "GRIN vs Tano:software you run, or a programme run for you?"
+          "text": "GRIN vs Kaplun:software you run, or a programme run for you?"
         },
         "rvIn": 8,
         "scrollY": 0,
@@ -744,20 +744,20 @@
     },
     {
       "index": 14,
-      "route": "/compare/ltk-vs-tano",
-      "slug": "compare-ltk-vs-tano",
-      "expectedPath": "/compare/ltk-vs-tano",
+      "route": "/compare/ltk-vs-kaplun",
+      "slug": "compare-ltk-vs-kaplun",
+      "expectedPath": "/compare/ltk-vs-kaplun",
       "ok": true,
       "via": "anchor",
       "note": null,
       "nav": {
         "ok": true,
         "ms": 380,
-        "actual": "/compare/ltk-vs-tano"
+        "actual": "/compare/ltk-vs-kaplun"
       },
       "anchor": {
-        "text": "LTK vs Tano",
-        "href": "/compare/ltk-vs-tano",
+        "text": "LTK vs Kaplun",
+        "href": "/compare/ltk-vs-kaplun",
         "visible": true,
         "inMain": false,
         "inFooter": true
@@ -773,14 +773,14 @@
         "scrollTop": true
       },
       "metrics": {
-        "pathname": "/compare/ltk-vs-tano",
+        "pathname": "/compare/ltk-vs-kaplun",
         "textLength": 16541,
         "heading": {
           "tag": "h1",
           "opacity": 1,
           "words": 14,
           "maxWordOpacity": 1,
-          "text": "LTK vs Tano:marketplace reach, or a creator programme that compounds on your site?"
+          "text": "LTK vs Kaplun:marketplace reach, or a creator programme that compounds on your site?"
         },
         "rvIn": 9,
         "scrollY": 0,
@@ -802,20 +802,20 @@
     },
     {
       "index": 15,
-      "route": "/compare/shopmy-vs-tano",
-      "slug": "compare-shopmy-vs-tano",
-      "expectedPath": "/compare/shopmy-vs-tano",
+      "route": "/compare/shopmy-vs-kaplun",
+      "slug": "compare-shopmy-vs-kaplun",
+      "expectedPath": "/compare/shopmy-vs-kaplun",
       "ok": true,
       "via": "anchor",
       "note": null,
       "nav": {
         "ok": true,
         "ms": 369,
-        "actual": "/compare/shopmy-vs-tano"
+        "actual": "/compare/shopmy-vs-kaplun"
       },
       "anchor": {
-        "text": "ShopMy vs Tano",
-        "href": "/compare/shopmy-vs-tano",
+        "text": "ShopMy vs Kaplun",
+        "href": "/compare/shopmy-vs-kaplun",
         "visible": true,
         "inMain": false,
         "inFooter": true
@@ -831,14 +831,14 @@
         "scrollTop": true
       },
       "metrics": {
-        "pathname": "/compare/shopmy-vs-tano",
+        "pathname": "/compare/shopmy-vs-kaplun",
         "textLength": 17547,
         "heading": {
           "tag": "h1",
           "opacity": 1,
           "words": 14,
           "maxWordOpacity": 1,
-          "text": "ShopMy vs Tano:creator discovery for today, or a programme that compounds over time?"
+          "text": "ShopMy vs Kaplun:creator discovery for today, or a programme that compounds over time?"
         },
         "rvIn": 9,
         "scrollY": 0,
@@ -1846,20 +1846,20 @@
     },
     {
       "index": 33,
-      "route": "/news/tano-raises-4m-seed-round",
-      "slug": "news-tano-raises-4m-seed-round",
-      "expectedPath": "/news/tano-raises-4m-seed-round",
+      "route": "/news/kaplun-raises-4m-seed-round",
+      "slug": "news-kaplun-raises-4m-seed-round",
+      "expectedPath": "/news/kaplun-raises-4m-seed-round",
       "ok": true,
       "via": "anchor-dom",
       "note": null,
       "nav": {
         "ok": true,
         "ms": 342,
-        "actual": "/news/tano-raises-4m-seed-round"
+        "actual": "/news/kaplun-raises-4m-seed-round"
       },
       "anchor": {
-        "text": "AnnouncementRead hereTano has raised $5m in funding to make creators a true perf",
-        "href": "/news/tano-raises-4m-seed-round",
+        "text": "AnnouncementRead hereKaplun has raised $5m in funding to make creators a true perf",
+        "href": "/news/kaplun-raises-4m-seed-round",
         "visible": false,
         "inMain": false,
         "inFooter": false
@@ -1875,14 +1875,14 @@
         "scrollTop": true
       },
       "metrics": {
-        "pathname": "/news/tano-raises-4m-seed-round",
+        "pathname": "/news/kaplun-raises-4m-seed-round",
         "textLength": 6522,
         "heading": {
           "tag": "h1",
           "opacity": 1,
           "words": 11,
           "maxWordOpacity": 1,
-          "text": "Tano has raised $5m to make creators a true advertising channel."
+          "text": "Kaplun has raised $5m to make creators a true advertising channel."
         },
         "rvIn": 6,
         "scrollY": 0,

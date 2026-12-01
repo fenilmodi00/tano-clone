@@ -10,6 +10,7 @@
 @import "../styles/drawer.css";
 @import "../styles/consent.css";
 @import "../styles/process-deck.css";
+@import "../styles/partners.css";
 
 /* Template-level corrections kept outside the ported source stylesheet. */
 
@@ -71,11 +72,11 @@ body:has(.wire-contact) .wire-footer {
   padding-block: 160px;
 }
 
-.wire-status-page .tano-display-md {
+.wire-status-page .display-md {
   max-width: 18ch;
 }
 
-.wire-status-page .tano-body-para-md {
+.wire-status-page .body-para-md {
   max-width: 56ch;
 }
 

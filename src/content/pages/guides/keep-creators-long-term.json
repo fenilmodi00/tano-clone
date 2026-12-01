@@ -2,7 +2,7 @@
   "route": "/guides/keep-creators-long-term",
   "family": "guide",
   "meta": {
-    "title": "How to Keep Creators for the Long Term | Tano",
+    "title": "How to Keep Creators for the Long Term | Kaplun",
     "description": "Why creators drift away from brand programmes, why long-running creators are worth more than new ones, and how to keep more of them posting."
   },
   "hero": {
@@ -35,7 +35,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "There are <a href=\"/compare/agentio-vs-tano\">roughly 250 million creators</a> out there, so it's tempting to treat any one of them as replaceable. But you should resist this temptation. A creator you've worked with for a year gives you things a new one can't:"
+          "html": "There are <a href=\"/compare/agentio-vs-kaplun\">roughly 250 million creators</a> out there, so it's tempting to treat any one of them as replaceable. But you should resist this temptation. A creator you've worked with for a year gives you things a new one can't:"
         },
         {
           "type": "list",
@@ -135,11 +135,11 @@
         },
         {
           "type": "prose",
-          "html": "<a href=\"/\">Tano</a> is one such partner: a creator advertising platform for consumer brands, run by its own team. It builds performance-powered creator communities, a programme of your genuine customers that works as an always-on content engine, built around creative volume for Meta and TikTok, and new customer acquisition and revenue. Its in-house strategists lead the programme, your creators get coaching after a post based on what's working for similar creators, and your team approves the key decisions. At <a href=\"/case-studies/skin-and-me\">Skin+Me</a>, 4 of 5 top creators in Sept 2025 were onboarded through Tano."
+          "html": "<a href=\"/\">Kaplun</a> is one such partner: a creator advertising platform for consumer brands, run by its own team. It builds performance-powered creator communities, a programme of your genuine customers that works as an always-on content engine, built around creative volume for Meta and TikTok, and new customer acquisition and revenue. Its in-house strategists lead the programme, your creators get coaching after a post based on what's working for similar creators, and your team approves the key decisions. At <a href=\"/case-studies/skin-and-me\">Skin+Me</a>, 4 of 5 top creators in Sept 2025 were onboarded through Kaplun."
         },
         {
           "type": "prose",
-          "html": "If you already use <a href=\"https://shopmy.us/brands\" target=\"_blank\" rel=\"noreferrer noopener\">ShopMy</a> or <a href=\"https://company.shopltk.com/en/brands\" target=\"_blank\" rel=\"noreferrer noopener\">LTK</a>, they can run alongside a direct programme: see <a href=\"/compare/shopmy-vs-tano\">ShopMy vs Tano</a> and <a href=\"/compare/ltk-vs-tano\">LTK vs Tano</a>. Our guide on <a href=\"/guides/influencer-agency-or-platform\">choosing an influencer agency or platform</a> compares the wider options."
+          "html": "If you already use <a href=\"https://shopmy.us/brands\" target=\"_blank\" rel=\"noreferrer noopener\">ShopMy</a> or <a href=\"https://company.shopltk.com/en/brands\" target=\"_blank\" rel=\"noreferrer noopener\">LTK</a>, they can run alongside a direct programme: see <a href=\"/compare/shopmy-vs-kaplun\">ShopMy vs Kaplun</a> and <a href=\"/compare/ltk-vs-kaplun\">LTK vs Kaplun</a>. Our guide on <a href=\"/guides/influencer-agency-or-platform\">choosing an influencer agency or platform</a> compares the wider options."
         }
       ]
     },
@@ -199,7 +199,7 @@
           "text": "AI doesn’t replace the human; it unlocks the human.",
           "name": "Katie McKane",
           "role": "Influencer Executive · Skin+Me",
-          "image": "/sites/tano/extras/d1fa4792f7de69a819a20a52a0503ce2b20b26d2-320x320.jpg"
+          "image": "/sites/kaplun/extras/d1fa4792f7de69a819a20a52a0503ce2b20b26d2-320x320.jpg"
         }
       ]
     }
@@ -219,7 +219,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Plan how to keep your best creators posting",

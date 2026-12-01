@@ -15,7 +15,7 @@ const CASE_DECK = [
   { ...PAPIER, hue: "lime" },
 ];
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -24,7 +24,7 @@ export function CapturedBody() {
           __html: ".wire-spectrum-rule::before{background:#f2c200;animation:none}",
         }}
       />
-      <StudyHero accent="#f2c200" mark={{ alt: "Skin+Me logo", src: "/sites/tano/images/tano-3.png", aspect: "5.430948419301164" }} title="How Skin+Me unlocked acquisition with overlooked creators" lede="Tano finds creators beyond Skin+Me’s usual profile, giving Katie more time to build ambassador relationships." facts={[{ label: "Client", value: "Skin+Me" }, { label: "Sector", value: "Skincare" }]} backdropSrc="/sites/tano/extras/6cf37868d2534de40a0dd86a8700678e540ede63-2400x1543.jpg" figures={<><StatDefs /><ul className="wire-study-stats" data-count={1}><StatItem value="4 / 5" caption="Top performers discovered and onboarded by Tano in a single month" delayMs={0}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem></ul></>} />
+      <StudyHero accent="#f2c200" mark={{ alt: "Skin+Me logo", src: "/sites/kaplun/images/kaplun-3.png", aspect: "5.430948419301164" }} title="How Skin+Me unlocked acquisition with overlooked creators" lede="Kaplun finds creators beyond Skin+Me’s usual profile, giving Katie more time to build ambassador relationships." facts={[{ label: "Client", value: "Skin+Me" }, { label: "Sector", value: "Skincare" }]} backdropSrc="/sites/kaplun/extras/6cf37868d2534de40a0dd86a8700678e540ede63-2400x1543.jpg" figures={<><StatDefs /><ul className="wire-study-stats" data-count={1}><StatItem value="4 / 5" caption="Top performers discovered and onboarded by Kaplun in a single month" delayMs={0}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem></ul></>} />
       <LegalLayout
         study
         rail={
@@ -42,7 +42,7 @@ export function CapturedBody() {
         }
       >
             <section className="wire-legal-section wire-study-section">
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 Skin+Me provides personalised skincare on subscription. Its ambassador programme
                 connects the business with creators who introduce customers to its products. Growing
                 that channel means finding more suitable partners while maintaining the personal
@@ -50,30 +50,30 @@ export function CapturedBody() {
               </p>
             </section>
             <section className="wire-legal-section wire-study-section" id="the-problem">
-              <h2 className="tano-display-xs">The Problem</h2>
-              <p className="tano-body-para-lg">
+              <h2 className="display-xs">The Problem</h2>
+              <p className="body-para-lg">
                 Skin+Me wanted creator partnerships to drive customer acquisition, but manual work
                 limited both discovery and the time available to develop promising relationships.
               </p>
               <div className="wire-legal-clauses">
                 <div className="wire-legal-clause">
-                  <h3 className="tano-heading-sm">Looking beyond the usual creator profile</h3>
-                  <p className="tano-body-para-md wire-ink-soft">
+                  <h3 className="heading-sm">Looking beyond the usual creator profile</h3>
+                  <p className="body-para-md wire-ink-soft">
                     Potential performers were easy to pass over when the team had limited time to
                     assess creators outside its usual profile of partners.
                   </p>
                 </div>
                 <div className="wire-legal-clause">
-                  <h3 className="tano-heading-sm">Manual work competing with growth</h3>
-                  <p className="tano-body-para-md wire-ink-soft">
+                  <h3 className="heading-sm">Manual work competing with growth</h3>
+                  <p className="body-para-md wire-ink-soft">
                     Sourcing profiles was only the start. Outreach, follow-ups, programme questions,
                     tracking links and codes all needed attention before a creator could become an
                     active ambassador.
                   </p>
                 </div>
                 <div className="wire-legal-clause">
-                  <h3 className="tano-heading-sm">Too little time for relationships</h3>
-                  <p className="tano-body-para-md wire-ink-soft">
+                  <h3 className="heading-sm">Too little time for relationships</h3>
+                  <p className="body-para-md wire-ink-soft">
                     Katie was balancing discovery and onboarding with managing the programme.
                     Repetitive administration left less time to engage ambassadors, recognise strong
                     performers and develop new ideas.
@@ -82,46 +82,46 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="wire-legal-section wire-study-section" id="the-solution">
-              <h2 className="tano-display-xs">The Solution</h2>
-              <p className="tano-body-para-lg">
-                Tano combines broader creator discovery with managed sourcing, outreach and
+              <h2 className="display-xs">The Solution</h2>
+              <p className="body-para-lg">
+                Kaplun combines broader creator discovery with managed sourcing, outreach and
                 onboarding. Katie keeps the judgement and personal relationships that turn promising
                 creators into productive ambassadors.
               </p>
               <ol className="wire-study-steps">
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     01
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Discover overlooked creators</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
-                      Tano brings creators beyond the usual profile into consideration. Katie can
+                    <h3 className="heading-sm">Discover overlooked creators</h3>
+                    <p className="body-para-md wire-ink-soft">
+                      Kaplun brings creators beyond the usual profile into consideration. Katie can
                       assess promising candidates without first investing her time in every sourcing
                       and outreach conversation.
                     </p>
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     02
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Turn interest into active partnerships</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
-                      Tano handles sourcing, outreach, follow-ups and routine programme questions,
+                    <h3 className="heading-sm">Turn interest into active partnerships</h3>
+                    <p className="body-para-md wire-ink-soft">
+                      Kaplun handles sourcing, outreach, follow-ups and routine programme questions,
                       with support for links, codes and onboarding. The focus is getting suitable
                       creators into the acquisition programme.
                     </p>
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     03
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Give relationships dedicated attention</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <h3 className="heading-sm">Give relationships dedicated attention</h3>
+                    <p className="body-para-md wire-ink-soft">
                       Katie can focus on VIP relationships, personalised gifts, handwritten notes
                       and direct engagement—making ambassadors feel valued and giving them reasons
                       to stay involved.
@@ -129,14 +129,14 @@ export function CapturedBody() {
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     04
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Combine AI scale with human judgement</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <h3 className="heading-sm">Combine AI scale with human judgement</h3>
+                    <p className="body-para-md wire-ink-soft">
                       Katie was initially sceptical about AI in a relationship-led channel. Working
-                      with Tano changed her mind: automation supports her judgement and personal
+                      with Kaplun changed her mind: automation supports her judgement and personal
                       touch rather than replacing them.
                     </p>
                   </div>
@@ -144,11 +144,11 @@ export function CapturedBody() {
               </ol>
             </section>
             <section className="wire-legal-section wire-study-section" id="the-results">
-              <h2 className="tano-display-xs">The Results</h2>
-              <p className="tano-body-para-lg">
+              <h2 className="display-xs">The Results</h2>
+              <p className="body-para-lg">
                 Skin+Me has unlocked a source of customer acquisition through creators the team
                 might otherwise have overlooked. In a single month, four of Skin+Me’s five
-                top-performing creators were discovered and onboarded by Tano.
+                top-performing creators were discovered and onboarded by Kaplun.
               </p>
               <div className="wire-study-results" data-layout="collage">
                 <img
@@ -165,13 +165,13 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/extras/1d4a291f069d01e6a24ee406d9519401d998dea3-1720x1720.jpg"
+                  src="/sites/kaplun/extras/1d4a291f069d01e6a24ee406d9519401d998dea3-1720x1720.jpg"
                   aria-hidden="true"
                   className="wire-study-results-backdrop hp-behind"
                   data-rv-skip
                 />
                 <ul className="wire-study-stats" data-count={3}>
-                  <StatItem value="4 / 5" caption="Top-performing creators discovered and onboarded by Tano in a single month" delayMs={0}>
+                  <StatItem value="4 / 5" caption="Top-performing creators discovered and onboarded by Kaplun in a single month" delayMs={0}>
                       <svg
                         aria-hidden="true"
                         className="hp-stat-graphic"
@@ -534,23 +534,23 @@ export function CapturedBody() {
                   </StatItem>
                 </ul>
               </div>
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 Broader discovery brought productive ambassadors into the programme, including
                 creators Katie might not have prioritised if she had needed to source and manage
                 every conversation herself.
               </p>
-              <p className="tano-body-para-md wire-ink-soft">
-                With Tano handling sourcing, outreach and onboarding, Katie has more time to develop
+              <p className="body-para-md wire-ink-soft">
+                With Kaplun handling sourcing, outreach and onboarding, Katie has more time to develop
                 relationships and engage the ambassadors already in the programme.
               </p>
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 Personalised gifting, handwritten notes and a dedicated VIP group give the programme
                 a human touch. AI supports that relationship work by taking repetitive tasks off
                 Katie’s plate.
               </p>
               <StudyQuote
                 name="Katie McKane"
-                portrait={{ src: "/sites/tano/images/tano-110.jpg", alt: "" }}
+                portrait={{ src: "/sites/kaplun/images/kaplun-110.jpg", alt: "" }}
                 quote="AI doesn’t replace the human; it unlocks the human."
                 role="Influencer Executive · Skin+Me"
               />
@@ -559,39 +559,39 @@ export function CapturedBody() {
               className="wire-legal-section wire-study-section"
               id="grow-your-ambassador-programme-without-losing-the-personal-touch"
             >
-              <h2 className="tano-display-xs">
+              <h2 className="display-xs">
                 Grow your ambassador programme without losing the personal touch
               </h2>
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 Find more suitable creators and give your team more time to build the relationships
                 that turn partnerships into customer acquisition.
               </p>
-              <p className="tano-body-para-md wire-ink-soft">
-                <a className="wire-contact-link" href="https://www.tano.ai/talk-to-us">
-                  Talk to Tano
+              <p className="body-para-md wire-ink-soft">
+                <a className="wire-contact-link" href="https://www.kaplun.tech/talk-to-us">
+                  Talk to Kaplun
                 </a>
               </p>
             </section>
       </LegalLayout>
       <StudyFilms
-              backdropSrc="/sites/tano/extras/6cf37868d2534de40a0dd86a8700678e540ede63-2400x1543.jpg"
+              backdropSrc="/sites/kaplun/extras/6cf37868d2534de40a0dd86a8700678e540ede63-2400x1543.jpg"
               films={[
-        { poster: "/sites/tano/images/tano-61.jpg", filmLabel: "@noturbasicmama’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-100.jpg", handle: "@noturbasicmama", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
-        { poster: "/sites/tano/images/tano-97.jpg", filmLabel: "@getgorgeouswithme_ugc’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-104.jpg", handle: "@getgorgeouswithme_ugc", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
-        { poster: "/sites/tano/images/tano-33.jpg", filmLabel: "@elliegeorginateague’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-66.jpg", handle: "@elliegeorginateague", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
-        { poster: "/sites/tano/images/tano-48.jpg", filmLabel: "@pietra.pilao’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-129.jpg", handle: "@pietra.pilao", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
-        { poster: "/sites/tano/images/tano-120.jpg", filmLabel: "@amycatriona’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-101.jpg", handle: "@amycatriona", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
-        { poster: "/sites/tano/images/tano-49.jpg", filmLabel: "@demileebuchanan’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-34.jpg", handle: "@demileebuchanan", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
-        { poster: "/sites/tano/images/tano-106.jpg", filmLabel: "@the.tradie.wife’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-70.jpg", handle: "@the.tradie.wife", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
-        { poster: "/sites/tano/images/tano-137.jpg", filmLabel: "@imjustimmy’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-42.jpg", handle: "@imjustimmy", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
-        { poster: "/sites/tano/images/tano-36.jpg", filmLabel: "@thecraftedstudio_soma’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-75.jpg", handle: "@thecraftedstudio_soma", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
-        { poster: "/sites/tano/images/tano-29.jpg", filmLabel: "@chaneljamesx’s film for Skin+Me", logo: "/sites/tano/images/tano-3.png", logoLabel: "Skin+Me", avatar: "/sites/tano/images/tano-113.jpg", handle: "@chaneljamesx", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-61.jpg", filmLabel: "@noturbasicmama’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-100.jpg", handle: "@noturbasicmama", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-97.jpg", filmLabel: "@getgorgeouswithme_ugc’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-104.jpg", handle: "@getgorgeouswithme_ugc", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-33.jpg", filmLabel: "@elliegeorginateague’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-66.jpg", handle: "@elliegeorginateague", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-48.jpg", filmLabel: "@pietra.pilao’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-129.jpg", handle: "@pietra.pilao", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-120.jpg", filmLabel: "@amycatriona’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-101.jpg", handle: "@amycatriona", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-49.jpg", filmLabel: "@demileebuchanan’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-34.jpg", handle: "@demileebuchanan", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-106.jpg", filmLabel: "@the.tradie.wife’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-70.jpg", handle: "@the.tradie.wife", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-137.jpg", filmLabel: "@imjustimmy’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-42.jpg", handle: "@imjustimmy", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-36.jpg", filmLabel: "@thecraftedstudio_soma’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-75.jpg", handle: "@thecraftedstudio_soma", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
+        { poster: "/sites/kaplun/images/kaplun-29.jpg", filmLabel: "@chaneljamesx’s film for Skin+Me", logo: "/sites/kaplun/images/kaplun-3.png", logoLabel: "Skin+Me", avatar: "/sites/kaplun/images/kaplun-113.jpg", handle: "@chaneljamesx", brand: "Skin+Me", glow: "orange", filmGlow: "#f2c200" },
               ]}
             />
       <section className="wire-study-others" data-ground="light">
         <div className="wire-study-others-head">
-          <h2 className="tano-display-sm">Read our other case studies</h2>
-          <p className="tano-body-para-lg wire-ink-soft">
+          <h2 className="display-sm">Read our other case studies</h2>
+          <p className="body-para-lg wire-ink-soft">
             More brands that turned creators into a channel that compounds.
           </p>
         </div>

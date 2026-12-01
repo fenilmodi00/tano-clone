@@ -2,7 +2,7 @@
   "route": "/guides/influencer-agency-or-platform",
   "family": "guide",
   "meta": {
-    "title": "Influencer Agency or Platform: Which Model Fits Your Brand? | Tano",
+    "title": "Influencer Agency or Platform: Which Model Fits Your Brand? | Kaplun",
     "description": "Growing a creator programme past what your team can run by hand? Compare platforms, agencies and creator programme partners on workload and cost."
   },
   "hero": {
@@ -122,7 +122,7 @@
         },
         {
           "type": "prose",
-          "html": "Creator programme partners mostly price on request, often as a monthly fee plus a share of the sales the programme drives. Tano, for example, is paid on results: a fee for each post that goes live and 20% of the sales creators drive. Its programmes start at 100 seeded products a month, typically about $3,000, the bottom of Favikon's agency range. Because its systems carry most of the volume, the cost does not rise in step with the number of creators."
+          "html": "Creator programme partners mostly price on request, often as a monthly fee plus a share of the sales the programme drives. Kaplun, for example, is paid on results: a fee for each post that goes live and 20% of the sales creators drive. Its programmes start at 100 seeded products a month, typically about $3,000, the bottom of Favikon's agency range. Because its systems carry most of the volume, the cost does not rise in step with the number of creators."
         }
       ]
     },
@@ -219,7 +219,7 @@
             ],
             [
               "Creator programme partner",
-              "Tano, Later (Platform + Services), Aspire (platform plus in-house team), Upfluence (managed service), impact.com Studio",
+              "Kaplun, Later (Platform + Services), Aspire (platform plus in-house team), Upfluence (managed service), impact.com Studio",
               "The partner's systems, run by the partner's team"
             ]
           ]
@@ -270,8 +270,8 @@
               "body": "In a survey reported by Influencer Marketing Hub in September 2026, 66% of respondents ran their programmes entirely in-house, 11% used a mix of in-house and agency support, and 11% worked through an agency."
             },
             {
-              "title": "Is Tano an agency or a platform?",
-              "body": "Tano is a creator advertising platform with its own team. Unlike software your team runs, it pairs specialist AI agents with a senior in-house team to run an always-on creator programme for a brand, so it takes on the work an agency would, on its own systems."
+              "title": "Is Kaplun an agency or a platform?",
+              "body": "Kaplun is a creator advertising platform with its own team. Unlike software your team runs, it pairs specialist AI agents with a senior in-house team to run an always-on creator programme for a brand, so it takes on the work an agency would, on its own systems."
             }
           ]
         }
@@ -295,7 +295,7 @@
           "text": "We were trying to use a traditional affiliate platform to onboard influencers, and I think we got two in a month. […] I think we got like 130 something like that in a month, which is amazing.",
           "name": "Yasmin MacDonnell",
           "role": "Marketing Manager · Bloom & Wild",
-          "image": "/sites/tano/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
+          "image": "/sites/kaplun/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
         }
       ]
     }
@@ -322,15 +322,15 @@
       "a": "In a survey reported by Influencer Marketing Hub in September 2026, 66% of respondents ran their programmes entirely in-house, 11% used a mix of in-house and agency support, and 11% worked through an agency."
     },
     {
-      "q": "Is Tano an agency or a platform?",
-      "a": "Tano is a creator advertising platform with its own team. Unlike software your team runs, it pairs specialist AI agents with a senior in-house team to run an always-on creator programme for a brand, so it takes on the work an agency would, on its own systems."
+      "q": "Is Kaplun an agency or a platform?",
+      "a": "Kaplun is a creator advertising platform with its own team. Unlike software your team runs, it pairs specialist AI agents with a senior in-house team to run an always-on creator programme for a brand, so it takes on the work an agency would, on its own systems."
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
-      "label": "See if Tano fits your programme",
+      "label": "See if Kaplun fits your programme",
       "href": "/talk-to-us"
     }
   }

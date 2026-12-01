@@ -96,7 +96,7 @@ context than the codebase and none of them know Astryx or this repo's schema.
 ## 3. Repo-local skills to author (9)
 
 Off-the-shelf coverage is thin exactly where this project is specific: Next 16 caching semantics, Astryx's template-first
-workflow, Drizzle migration discipline, `org_id` tenancy, Stripe idempotency, and the frozen Tano CSS. Write these locally;
+workflow, Drizzle migration discipline, `org_id` tenancy, Stripe idempotency, and the frozen design-system CSS. Write these locally;
 they are cheap, reviewable, and versioned with the code.
 
 **Location:** `.agents/skills/<name>/SKILL.md` (canonical — this repo already uses it, and `playwright-cli install
@@ -112,7 +112,7 @@ and make `description` name both the trigger and the file globs.
 | `multi-tenant-authz` | Deny-by-default: every query filtered by `org_id` from the session, never from the request body; cross-tenant tests required for each new table | auth, queries, oRPC procedures |
 | `paddle-webhooks` | Verify `Paddle-Signature` over `{ts}:{raw body}` (5-min tolerance) before parsing; claim `processed_events` `received→processing→done` with a lease, use provider state (not deltas), replay-safe | `apps/api/**/webhooks/**` |
 | `playwright-verify` | Acceptance checks in a real browser: start the app, drive the flow, capture a screenshot + console errors as evidence; no "looks right" claims | before claiming UI work done |
-| `design-tokens` | Frozen surfaces: never edit `src/styles/**` (Tano CSS) or generated Astryx theme modules; use Astryx `--color-*`/`--radius-*`/`--duration-*` tokens; add tokens via `defineTheme`, not literals | any style change |
+| `design-tokens` | Frozen surfaces: never edit `src/styles/**` (design-system CSS) or generated Astryx theme modules; use Astryx `--color-*`/`--radius-*`/`--duration-*` tokens; add tokens via `defineTheme`, not literals | any style change |
 | `content-schema-guard` | The marketing site's Zod page schema and `src/content/routes.ts` manifest are generated: edit JSON + rerun `npm run content:check`, never hand-edit the manifest | `src/content/**` |
 | `security-diff-review` | Diff-scoped OWASP pass: authz on every new route, injection, SSRF, secret handling, unsafe HTML, dependency additions | review agent, pre-merge |
 

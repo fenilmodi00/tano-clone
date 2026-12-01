@@ -40,7 +40,7 @@ export function UseCaseHero({
       <HeroGlow />
       <div className="hp-container hp-uc-hero-field">
         <div className="hp-uc-hero-copy">
-          <h1 className="hp-title tano-display-md" id={id}>
+          <h1 className="hp-title display-md" id={id}>
             {titleLines.map((line) => (
               <span className="hp-title-words" key={line}>
                 {line}
@@ -48,7 +48,7 @@ export function UseCaseHero({
             ))}
           </h1>
           {paragraphs.map((paragraph) => (
-            <p className="hp-uc-hero-sub tano-body-para-md" key={paragraph}>
+            <p className="hp-uc-hero-sub body-para-md" key={paragraph}>
               {paragraph}
             </p>
           ))}

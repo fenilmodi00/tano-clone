@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link";
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main className="wire-contact" id="main">
@@ -22,7 +22,7 @@ export function CapturedBody() {
               bottom: 0,
               color: "transparent",
             }}
-            src="/sites/tano/images/talk-to-us-glass.jpg"
+            src="/sites/kaplun/images/talk-to-us-glass.jpg"
             className="wire-contact-photo"
           />
         </picture>
@@ -34,24 +34,24 @@ export function CapturedBody() {
         <div className="wire-drawer-scroll">
           <div className="wire-contact-card" data-current-step={1}>
             <div className="wire-contact-head">
-              <h1 className="tano-heading-md">
+              <h1 className="heading-md">
                 Tell us about your brand, and we’ll tell you how we can help.
               </h1>
-              <p className="tano-body-md wire-ink-soft">
+              <p className="body-md wire-ink-soft">
                 Want to reach out by email? Find us at{" "}
-                <a className="wire-contact-link" href="mailto:team@tano.ai">
-                  team@tano.ai
+                <a className="wire-contact-link" href="mailto:team@kaplun.tech">
+                  team@kaplun.tech
                 </a>
               </p>
             </div>
             <form className="wire-contact-form" id="_R_2klubpcnjb_-form" noValidate>
               <div className="wire-contact-fields">
                 <p
-                  className="wire-contact-group tano-heading-xs"
+                  className="wire-contact-group heading-xs"
                   data-field="group-you"
                   data-step={1}
                 >
-                  <span className="wire-contact-step tano-body-sm">Step 1 of 2</span>About you
+                  <span className="wire-contact-step body-sm">Step 1 of 2</span>About you
                 </p>
                 <div
                   className="wire-contact-field"
@@ -88,11 +88,11 @@ export function CapturedBody() {
                   </div>
                 </div>
                 <p
-                  className="wire-contact-group tano-heading-xs"
+                  className="wire-contact-group heading-xs"
                   data-field="group-brand"
                   data-step={2}
                 >
-                  <span className="wire-contact-step tano-body-sm">Step 2 of 2</span>About your
+                  <span className="wire-contact-step body-sm">Step 2 of 2</span>About your
                   brand
                 </p>
                 <div
@@ -415,7 +415,7 @@ export function CapturedBody() {
                 <label className="wire-contact-consent" htmlFor="_R_2klubpcnjb_-consent">
                   <input id="_R_2klubpcnjb_-consent" required type="checkbox" name="consent" />
                   <span>
-                    I agree to Tano storing and processing these details in order to respond to this
+                    I agree to Kaplun storing and processing these details in order to respond to this
                     request, as described in the{" "}
                     <Link className="wire-contact-link" href="/privacy-policy">
                       privacy policy

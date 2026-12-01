@@ -42,7 +42,7 @@ const ABSOLUTE_IMAGE_STYLE: CSSProperties = {
 function QuoteWords({ text }: { text: string }) {
   const words = text.split(" ");
   return (
-    <blockquote className="hp-brand-quote hp-brand-quote-live tano-heading-md" data-reduced="false">
+    <blockquote className="hp-brand-quote hp-brand-quote-live heading-md" data-reduced="false">
       <span aria-hidden="true" className="hp-brand-word hp-brand-quote-mark">
         “
       </span>
@@ -110,7 +110,7 @@ export function BrandQuoteBand({
         <div>
           <div className="hp-band-heading" data-align="centre">
             <div className="hp-band-heading-copy">
-              <h2 className="hp-title tano-display-xs" id="brands-title">
+              <h2 className="hp-title display-xs" id="brands-title">
                 <span className="hp-title-words">{heading}</span>
               </h2>
             </div>
@@ -186,19 +186,19 @@ export function BrandQuoteBand({
                 <div className="hp-brand-stat-row">
                   <span aria-hidden="true" className="hp-brand-stat-rule" />
                   <p className="hp-brand-figure">
-                    <span className="hp-brand-stat tano-display-xs">
+                    <span className="hp-brand-stat display-xs">
                       {stat.prefix}
                       <span className="hp-brand-stat-digits">0</span>
                       {stat.suffix}
                     </span>
-                    <span className="hp-brand-caption tano-heading-mono-xs">{stat.caption}</span>
+                    <span className="hp-brand-caption heading-mono-xs">{stat.caption}</span>
                   </p>
                 </div>
                 <div className="hp-brand-quote-slot">
                   {ghosts.map((ghost, index) => (
                     <p
                       aria-hidden="true"
-                      className="hp-brand-quote hp-brand-quote-ghost tano-heading-md"
+                      className="hp-brand-quote hp-brand-quote-ghost heading-md"
                       key={`${index}-${ghost}`}
                     >
                       “{ghost}”
@@ -227,8 +227,8 @@ export function BrandQuoteBand({
                     </span>
                   ) : null}
                   <span className="hp-brand-who-name">
-                    <span className="tano-body-md">{quote.name ?? ""}</span>
-                    <span className="hp-sub tano-body-sm">{quote.role ?? ""}</span>
+                    <span className="body-md">{quote.name ?? ""}</span>
+                    <span className="hp-sub body-sm">{quote.role ?? ""}</span>
                   </span>
                 </span>
                 <ButtonLink href={quote.caseStudy} label="Read the case study" />

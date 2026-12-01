@@ -2,51 +2,51 @@
 
 Scope: restore the client-only cookie consent banner and the site-wide Get started drawer. Owned files only:
 
-- `src/components/sites/tano/shell/consent.tsx` — `SiteConsent`
-- `src/components/sites/tano/shell/site-drawer.tsx` — `SiteDrawer` + source form markup
-- `src/styles/tano/consent.css` — exit state only (rest is in `source.css`)
-- `src/styles/tano/drawer.css` — integration states only (rest is in `source.css`)
+- `src/components/layout/consent-banner.tsx` — `ConsentBanner`
+- `src/components/layout/mobile-nav.tsx` — `MobileNav` + the site-wide drawer form markup
+- `src/styles/consent.css` — exit state only (the rest is in the ported design system)
+- `src/styles/drawer.css` — integration states only (the rest is in the ported design system)
 - this doc
 
 ## Integration lines (orchestrator)
 
-Layout mounts `<SiteConsent />` and `<SiteDrawer />`. `src/app/globals.css` now imports both stylesheets after `forms.css` (verified lines 12–13):
+`src/app/layout.tsx` renders `<ConsentBanner />` and `<MobileNav />`. `src/app/globals.css` imports both stylesheets after `forms.css` (verified lines 10–11):
 
 ```css
-@import "../styles/tano/drawer.css";
-@import "../styles/tano/consent.css";
+@import "../styles/drawer.css";
+@import "../styles/consent.css";
 ```
 
 ## Source evidence
 
-- Live DOM captured at 1568×900 and 390×844 from `https://www.tano.ai/` (Playwright, 2026-11-27):
-  - consent outer HTML: `<div aria-label="Cookie consent" class="wire-consent" role="region" tabindex="-1">…` with copy and Reject/Accept `tano-button` markup.
+- Live DOM captured at 1568×900 and 390×844 from `https://www.kaplun.tech/` (Playwright, 2026-11-27):
+  - consent outer HTML: `<div aria-label="Cookie consent" class="wire-consent" role="region" tabindex="-1">…` with copy and Reject/Accept `button` markup.
   - open drawer outer HTML: `<dialog aria-label="Get started" class="wire-drawer" data-phase="open">` → `.wire-drawer-sheet` → `.wire-drawer-rule > .wire-spectrum-rule` → `.wire-drawer-close` → `.wire-drawer-scroll` → `.wire-contact-card[data-current-step="1"]` → `.wire-contact-form`.
   - form fields/options captured from live drawer HTML: name, email, brandWebsite, companyType, monthlyAdSpendBand, sellsPhysicalProducts, creatorActivity, role, countryCode, phoneNumber, hearAboutUs, message, consent.
-- Client implementation: `js/42y6g8l4st9_s.js` / `3odhfznqaqz-h.js` (`TalkToUsDrawer`) and `js/0ef8lriq_goox.js` / `2ar8d4imj4yf_.js` (`ConsentBanner`).
-- CSS: `site/css/all.css` + ported `src/styles/tano/source.css`. Every drawer/consent/form selector, keyframe, mobile rule and reduced-motion rule is already present in `source.css`; verified via selector diff. Our two CSS files only add:
+- Client implementation: frozen source bundles `42y6g8l4st9_s.js` / `3odhfznqaqz-h.js` (`TalkToUsDrawer`) and `0ef8lriq_goox.js` / `2ar8d4imj4yf_.js` (`ConsentBanner`), recorded in `docs/research/source/motion/js-orchestration.md`.
+- CSS: the captured source stylesheet is ported to `src/styles/design-system.css`. Every drawer/consent/form selector, keyframe, mobile rule and reduced-motion rule is already present there; verified via selector diff. Our two CSS files only add:
   - consent close state (`wire-consent-close`, 220ms) and reduced-motion fade-out;
   - `[open]` display guarantee and `pointer-events:none` while closing.
 
 ## Behaviour / contracts
 
 Consent:
-- Renders after hydration only when `localStorage["tano-consent"]` is absent; values `accepted` / `rejected` (assignment contract; source used cookie `tano_consent=granted|denied`).
+- Renders after hydration only when `localStorage["consent"]` is absent; values `accepted` / `rejected` (assignment contract; source used cookie `consent=granted|denied`).
 - Reject/Accept write immediately, set `data-phase="closing"`, then unmount after 220ms (0ms under reduced motion). Source entrance animation is preserved.
-- Footer `.wire-footer-button` where text is `Cookie settings` reopens and focuses the region. Also listens for `window` event `tano-consent-open` (source parity).
+- Footer `.wire-footer-button` where text is `Cookie settings` reopens and focuses the region. Also listens for `window` event `consent-open` (source parity).
 - `role="region"`, `aria-label="Cookie consent"`, `tabIndex={-1}`. Initial display does not steal focus (source behaviour); reopen focuses the region.
 
 Drawer:
 - One `<dialog>` always in the layout; content mounts on first open. `data-phase` sequence: `closed → opening → open → closing → closed` (measured 15ms opening→open).
 - Captures same-origin unmodified left clicks on `a[href="/talk-to-us"]` (trailing slash accepted), prevents navigation, opens drawer, URL unchanged. Skips modified/middle clicks, `target` other than `_self`, `download`, `data-no-drawer`, links already inside `.wire-drawer`, and all interception on `/talk-to-us` (source behaviour; direct page stays fully usable).
 - Close: close button, Escape (`cancel` + keydown), backdrop click, same-origin link inside the sheet. Exit uses source 220ms animation with 400ms timeout fallback. Focus restored to the trigger; body overflow restored.
-- Focus trap cycles only visible dialog focusables; initial focus close button. Focus trace at 1568: Close → team@tano.ai → name → email → countryCode → phoneNumber → Continue → Close (never outside).
+- Focus trap cycles only visible dialog focusables; initial focus close button. Focus trace at 1568: Close → team@kaplun.tech → name → email → countryCode → phoneNumber → Continue → Close (never outside).
 - Body scroll locked while open; `ShowModal` handles top layer.
-- Form ownership to Forms via `motion/use-forms.ts`. I render `.wire-contact-card[data-current-step="1"]`, `.wire-contact-form#tano-drawer-form` with exact field names/classes/`data-field`/`data-step` and ids `tano-drawer-*`; no submit handler, no step logic, no fetch. After `showModal()` I dispatch `tano:drawer-open` with `{ detail: { dialog } }`; the dialog/open/data-phase mutations remain observable. Forms confirmed path 2 and owns step/validation/success.
+- Form ownership to Forms via `src/app/_runtime/forms-runtime.ts`. I render `.wire-contact-card[data-current-step="1"]`, `.wire-contact-form#drawer-form` with exact field names/classes/`data-field`/`data-step` and ids `drawer-*`; no submit handler, no step logic, no fetch. After `showModal()` I dispatch `app:drawer-open` with `{ detail: { dialog } }`; the dialog/open/data-phase mutations remain observable. Forms confirmed path 2 and owns step/validation/success.
 
 ## Verification
 
-Harness: components bundled with the real React 19 + full ported `source.css` served locally; integrated run against `http://127.0.0.1:3000`.
+Harness: components bundled with the real React 19 + full ported `design-system.css` served locally; integrated run against `http://127.0.0.1:3000`.
 
 Desktop 1568:
 - Consent rect `x=64, y=744.40625, w=400, h=139.59375`, radius 32, fixed/left/bottom 16, dark surface token, source opening animation. Exact match to live source. Dismiss computes `0.22s cubic-bezier(0.4,0,1,1) forwards wire-consent-close`; `closing` → removed after 220ms.
@@ -64,8 +64,8 @@ Reduced motion:
 Network/console:
 - Integrated run: `remoteRequests=[]`, `consoleErrors=[]`, `warnings=[]`, `pageErrors=[]` (335 local requests, all 127.0.0.1:3000).
 - `/talk-to-us`: 200, page form present (`_R_2klubpcnjb_-form`), drawer closed, no console errors.
-- Screenshots/evidence: `/tmp/harness/integrated-consent-1568.png`, `integrated-drawer-1568.png`, `retest-drawer-390.png`, `consent-mobile.png`, plus `results.json`, `integrated.json`, `retest-final.out` in the same throwaway harness (not committed).
+- Screenshots/evidence live in a throwaway harness (not committed): `integrated-consent-1568.png`, `integrated-drawer-1568.png`, `retest-drawer-390.png`, `consent-mobile.png`, plus `results.json`, `integrated.json`, `retest-final.out`.
 
 ## Status
 
-Closed. Both integration gaps found during verification are fixed and re-tested: the two stylesheet imports are in `globals.css`, and the mobile menu now treats `#tano-mobile-menu` as inside so its Get started tap opens the drawer. Remaining differences: none observed against the captured source states.
+Closed. Both integration gaps found during verification are fixed and re-tested: the two stylesheet imports are in `globals.css`, and the mobile menu now treats `#mobile-menu` as inside so its Get started tap opens the drawer. Remaining differences: none observed against the captured source states.

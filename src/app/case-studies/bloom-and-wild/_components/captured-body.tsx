@@ -15,7 +15,7 @@ const CASE_DECK = [
   { ...PAPIER, hue: "lime" },
 ];
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -24,7 +24,7 @@ export function CapturedBody() {
           __html: ".wire-spectrum-rule::before{background:#661932;animation:none}",
         }}
       />
-      <StudyHero accent="#661932" mark={{ alt: "Bloom & Wild logo", src: "/sites/tano/extras/4157105a5b600dfe1d7e18c844f2d3fe79c63264-1560x725.png", aspect: "2.1517241379310343" }} title="How Bloom & Wild made creators a revenue channel" lede="Creator partnerships drive monthly revenue across brands and markets." facts={[{ label: "Client", value: "Bloom & Wild" }, { label: "Sector", value: "Flowers and gifting" }]} backdropSrc="/sites/tano/extras/04c5a225549515a22c055892d4303e3d32d05276-2400x1400.jpg" figures={<><StatDefs /><ul className="wire-study-stats" data-count={2}><StatItem value="+125%" caption="Higher CTR" delayMs={0}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem><StatItem value="−10%" caption="Lower CPA" delayMs={90}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem></ul></>} />
+      <StudyHero accent="#661932" mark={{ alt: "Bloom & Wild logo", src: "/sites/kaplun/extras/4157105a5b600dfe1d7e18c844f2d3fe79c63264-1560x725.png", aspect: "2.1517241379310343" }} title="How Bloom & Wild made creators a revenue channel" lede="Creator partnerships drive monthly revenue across brands and markets." facts={[{ label: "Client", value: "Bloom & Wild" }, { label: "Sector", value: "Flowers and gifting" }]} backdropSrc="/sites/kaplun/extras/04c5a225549515a22c055892d4303e3d32d05276-2400x1400.jpg" figures={<><StatDefs /><ul className="wire-study-stats" data-count={2}><StatItem value="+125%" caption="Higher CTR" delayMs={0}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem><StatItem value="−10%" caption="Lower CPA" delayMs={90}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem></ul></>} />
       <LegalLayout
         study
         rail={
@@ -42,7 +42,7 @@ export function CapturedBody() {
         }
       >
             <section className="wire-legal-section wire-study-section">
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 Bloom &amp; Wild’s seasonal products create a constant need to reach customers with
                 fresh, relevant creative. Its brand team worked with creators through monthly
                 gifting, while performance marketers wanted creator partnerships that could drive
@@ -65,29 +65,29 @@ export function CapturedBody() {
               </figure>
             </section>
             <section className="wire-legal-section wire-study-section" id="the-problem">
-              <h2 className="tano-display-xs">The Problem</h2>
-              <p className="tano-body-para-lg">
+              <h2 className="display-xs">The Problem</h2>
+              <p className="body-para-lg">
                 The team wanted creator partnerships to drive orders, but slow onboarding,
                 overlapping relationships and manual administration limited growth.
               </p>
               <div className="wire-legal-clauses">
                 <div className="wire-legal-clause">
-                  <h3 className="tano-heading-sm">Growing the affiliate programme</h3>
-                  <p className="tano-body-para-md wire-ink-soft">
+                  <h3 className="heading-sm">Growing the affiliate programme</h3>
+                  <p className="body-para-md wire-ink-soft">
                     Traditional affiliate onboarding was slow. The team wanted to bring more
                     creators into performance activity without adding more manual work.
                   </p>
                 </div>
                 <div className="wire-legal-clause">
-                  <h3 className="tano-heading-sm">Bringing brand and performance together</h3>
-                  <p className="tano-body-para-md wire-ink-soft">
+                  <h3 className="heading-sm">Bringing brand and performance together</h3>
+                  <p className="body-para-md wire-ink-soft">
                     Brand and performance teams approached creators from different angles. They
                     needed to collaborate without competing for the same relationships.
                   </p>
                 </div>
                 <div className="wire-legal-clause">
-                  <h3 className="tano-heading-sm">Removing work that limited growth</h3>
-                  <p className="tano-body-para-md wire-ink-soft">
+                  <h3 className="heading-sm">Removing work that limited growth</h3>
+                  <p className="body-para-md wire-ink-soft">
                     Outreach, fee negotiations, contracts, unique codes and commission calculations
                     were manual. Seasonal products also required fresh creative every month.
                   </p>
@@ -95,56 +95,56 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="wire-legal-section wire-study-section" id="the-solution">
-              <h2 className="tano-display-xs">The Solution</h2>
-              <p className="tano-body-para-lg">
-                Tano connected creator sourcing, content capture and affiliate activity around Bloom
+              <h2 className="display-xs">The Solution</h2>
+              <p className="body-para-lg">
+                Kaplun connected creator sourcing, content capture and affiliate activity around Bloom
                 &amp; Wild’s existing teams. Automation removed repetitive work without making
                 creator relationships feel impersonal.
               </p>
               <ol className="wire-study-steps">
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     01
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Creator affiliate onboarding</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
-                      Tano gave the team a route to onboard creators for performance activity and
+                    <h3 className="heading-sm">Creator affiliate onboarding</h3>
+                    <p className="body-para-md wire-ink-soft">
+                      Kaplun gave the team a route to onboard creators for performance activity and
                       grow the affiliate programme.
                     </p>
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     02
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">A continuing supply of creators</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <h3 className="heading-sm">A continuing supply of creators</h3>
+                    <p className="body-para-md wire-ink-soft">
                       Fresh creators supported monthly gifting and seasonal content needs, giving
                       brand and performance teams more room to collaborate.
                     </p>
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     03
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Choose content before buying rights</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <h3 className="heading-sm">Choose content before buying rights</h3>
+                    <p className="body-para-md wire-ink-soft">
                       The team could review what creators produced, identify suitable content and
                       request advertising rights, instead of committing upfront to unseen creative.
                     </p>
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     04
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Captured content for paid media</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <h3 className="heading-sm">Captured content for paid media</h3>
+                    <p className="body-para-md wire-ink-soft">
                       Captured posts created a content library the team could return to when
                       planning paid-media campaigns, rather than relying on screenshots and manual
                       filing.
@@ -152,24 +152,24 @@ export function CapturedBody() {
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     05
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Reporting built around the business</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <h3 className="heading-sm">Reporting built around the business</h3>
+                    <p className="body-para-md wire-ink-soft">
                       Campaign structures and reporting reflected Bloom &amp; Wild’s brands,
                       markets, teams and terminology.
                     </p>
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     06
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Less administration, familiar workflow</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <h3 className="heading-sm">Less administration, familiar workflow</h3>
+                    <p className="body-para-md wire-ink-soft">
                       Less repetitive administration freed up the team’s time. Slack kept
                       communication within its existing workflow, supported by responsive people who
                       understood the account.
@@ -179,10 +179,10 @@ export function CapturedBody() {
               </ol>
             </section>
             <section className="wire-legal-section wire-study-section" id="the-results">
-              <h2 className="tano-display-xs">The Results</h2>
-              <p className="tano-body-para-lg">
+              <h2 className="display-xs">The Results</h2>
+              <p className="body-para-lg">
                 Bloom &amp; Wild has established creators as a revenue-driving acquisition channel
-                with Tano, generating revenue every month and achieving 125% higher click-through
+                with Kaplun, generating revenue every month and achieving 125% higher click-through
                 rates and 10% lower cost per acquisition.
               </p>
               <div className="wire-study-results" data-layout="collage">
@@ -200,7 +200,7 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/extras/818d7cd48e800a9a72fde5b4ff77692ba33fafbc-1720x1720.jpg"
+                  src="/sites/kaplun/extras/818d7cd48e800a9a72fde5b4ff77692ba33fafbc-1720x1720.jpg"
                   aria-hidden="true"
                   className="wire-study-results-backdrop hp-behind"
                   data-rv-skip
@@ -320,19 +320,19 @@ export function CapturedBody() {
                   </StatItem>
                 </ul>
               </div>
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 The programme has expanded across brands and markets, bringing brand and performance
                 teams together to drive acquisition through creator partnerships. Less time spent
                 sourcing creators, managing communications and coordinating product sends means more
                 capacity to grow the channel.
               </p>
-              <p className="tano-body-para-md wire-ink-soft">
-                Tano enables the team to operate at a scale that would otherwise require at least
+              <p className="body-para-md wire-ink-soft">
+                Kaplun enables the team to operate at a scale that would otherwise require at least
                 one additional hire.
               </p>
               <StudyQuote
                 name="Yasmin MacDonnell"
-                portrait={{ src: "/sites/tano/images/tano-30.jpg", alt: "" }}
+                portrait={{ src: "/sites/kaplun/images/kaplun-30.jpg", alt: "" }}
                 quote="We were trying to use a traditional affiliate platform to onboard influencers, and I think we got two in a month. […] I think we got like 130 something like that in a month, which is amazing."
                 role="Marketing Manager · Bloom & Wild"
               />
@@ -341,23 +341,23 @@ export function CapturedBody() {
               className="wire-legal-section wire-study-section"
               id="make-creators-part-of-your-acquisition-strategy"
             >
-              <h2 className="tano-display-xs">Make creators part of your acquisition strategy</h2>
-              <p className="tano-body-para-md wire-ink-soft">
+              <h2 className="display-xs">Make creators part of your acquisition strategy</h2>
+              <p className="body-para-md wire-ink-soft">
                 Build a creator programme that supports affiliate revenue and paid-media
                 performance—not just a folder of content.
               </p>
-              <p className="tano-body-para-md wire-ink-soft">
-                <a className="wire-contact-link" href="https://www.tano.ai/talk-to-us">
-                  Talk to Tano
+              <p className="body-para-md wire-ink-soft">
+                <a className="wire-contact-link" href="https://www.kaplun.tech/talk-to-us">
+                  Talk to Kaplun
                 </a>
               </p>
             </section>
       </LegalLayout>
-      <StudyFilms backdropSrc="/sites/tano/extras/04c5a225549515a22c055892d4303e3d32d05276-2400x1400.jpg" films={[{"poster":"/sites/tano/images/tano-138.jpg","filmLabel":"@helenxkarim’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-107.jpg","handle":"@helenxkarim","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/tano/images/tano-77.jpg","filmLabel":"@jadecrawfordtravels’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-74.jpg","handle":"@jadecrawfordtravels","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/tano/images/tano-68.jpg","filmLabel":"@katieannwilson’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-98.jpg","handle":"@katieannwilson","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/tano/images/tano-46.jpg","filmLabel":"@hanna__salem’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-121.jpg","handle":"@hanna__salem","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/tano/images/tano-76.jpg","filmLabel":"@niamhamelia1’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-109.jpg","handle":"@niamhamelia1","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/tano/images/tano-103.jpg","filmLabel":"@nicoleinlondon’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-92.jpg","handle":"@nicoleinlondon","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/tano/images/tano-132.jpg","filmLabel":"@annabellegiselle’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-58.jpg","handle":"@annabellegiselle","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/tano/images/tano-27.jpg","filmLabel":"@tilleeez’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-102.jpg","handle":"@tilleeez","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/tano/images/tano-135.jpg","filmLabel":"@charhbooks’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-111.jpg","handle":"@charhbooks","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/tano/images/tano-47.jpg","filmLabel":"@madelinejd’s film for Bloom & Wild","logo":"/sites/tano/images/tano-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/tano/images/tano-60.jpg","handle":"@madelinejd","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"}]} />
+      <StudyFilms backdropSrc="/sites/kaplun/extras/04c5a225549515a22c055892d4303e3d32d05276-2400x1400.jpg" films={[{"poster":"/sites/kaplun/images/kaplun-138.jpg","filmLabel":"@helenxkarim’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-107.jpg","handle":"@helenxkarim","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/kaplun/images/kaplun-77.jpg","filmLabel":"@jadecrawfordtravels’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-74.jpg","handle":"@jadecrawfordtravels","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/kaplun/images/kaplun-68.jpg","filmLabel":"@katieannwilson’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-98.jpg","handle":"@katieannwilson","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/kaplun/images/kaplun-46.jpg","filmLabel":"@hanna__salem’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-121.jpg","handle":"@hanna__salem","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/kaplun/images/kaplun-76.jpg","filmLabel":"@niamhamelia1’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-109.jpg","handle":"@niamhamelia1","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/kaplun/images/kaplun-103.jpg","filmLabel":"@nicoleinlondon’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-92.jpg","handle":"@nicoleinlondon","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/kaplun/images/kaplun-132.jpg","filmLabel":"@annabellegiselle’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-58.jpg","handle":"@annabellegiselle","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/kaplun/images/kaplun-27.jpg","filmLabel":"@tilleeez’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-102.jpg","handle":"@tilleeez","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/kaplun/images/kaplun-135.jpg","filmLabel":"@charhbooks’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-111.jpg","handle":"@charhbooks","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"},{"poster":"/sites/kaplun/images/kaplun-47.jpg","filmLabel":"@madelinejd’s film for Bloom & Wild","logo":"/sites/kaplun/images/kaplun-2.png","logoLabel":"Bloom & Wild","avatar":"/sites/kaplun/images/kaplun-60.jpg","handle":"@madelinejd","brand":"Bloom & Wild","glow":"rose","filmGlow":"#661932"}]} />
       <section className="wire-study-others" data-ground="light">
         <div className="wire-study-others-head">
-          <h2 className="tano-display-sm">Read our other case studies</h2>
-          <p className="tano-body-para-lg wire-ink-soft">
+          <h2 className="display-sm">Read our other case studies</h2>
+          <p className="body-para-lg wire-ink-soft">
             More brands that turned creators into a channel that compounds.
           </p>
         </div>

@@ -99,11 +99,11 @@ export function StatItem({ value, caption, delayMs = 0, children }: StatItemProp
       style={{ "--hp-reveal-delay": `${delayMs}ms` } as CSSProperties}
     >
       <div className="hp-stat-head">{children}</div>
-      <span className="hp-stat-value tano-heading-lg">
+      <span className="hp-stat-value heading-lg">
         <span aria-hidden="true">{value}</span>
         <span className="wire-visually-hidden">{value}</span>
       </span>
-      <p className="hp-stat-caption hp-sub tano-body-md">{caption}</p>
+      <p className="hp-stat-caption hp-sub body-md">{caption}</p>
     </li>
   );
 }
@@ -112,7 +112,7 @@ export function StatItem({ value, caption, delayMs = 0, children }: StatItemProp
 export function StatGroup({ label, children }: StatGroupProps) {
   return (
     <div className="hp-stat-group">
-      <p className="hp-stat-group-label tano-body-mono-sm">{label}</p>
+      <p className="hp-stat-group-label body-mono-sm">{label}</p>
       <ul className="hp-stat-row">{children}</ul>
     </div>
   );

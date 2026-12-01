@@ -1,9 +1,9 @@
 # ConvoExperiments status
 
 Scope: home conversation figure strings and the `.hp-xl` experiment loop.
-Owner files only: `home/conversations.tsx`, `home/experiments.tsx`,
-`motion/use-conversations.ts`, `motion/use-experiments.ts`,
-`styles/conversations.css`, `styles/experiments.css`, this note.
+Owner files only: `src/app/_home/conversations.ts`, `src/app/_home/experiments.ts`,
+`src/app/_home/hooks/use-conversations.ts`, `src/app/_home/hooks/use-experiments.ts`,
+`src/styles/design-system.css`, this note.
 
 ## What ships
 
@@ -17,8 +17,8 @@ Owner files only: `home/conversations.tsx`, `home/experiments.tsx`,
   Rounds advance every **4200 ms**, displayed rates/CAC re-jitter every
   **1000 ms**, round + tick reset when the play zone leaves, SMIL pauses
   offscreen, reduced motion renders round 0 with no dots.
-- Typed source data lives in `home/conversations.tsx` (`CONVERSATION_FIGURE`,
-  chip/fact order, route geometry) and `home/experiments.tsx` (six rounds,
+- Typed source data lives in `src/app/_home/conversations.ts` (`CONVERSATION_FIGURE`,
+  chip/fact order, route geometry) and `src/app/_home/experiments.ts` (six rounds,
   personas, headers, jitter/rate/CAC math, CAC sparkline, wire geometry).
 - Hooks key their effect on `usePathname()` so client-side route re-entry
   re-mounts the behaviour; cleanup removes every injected node and timer.
@@ -36,9 +36,9 @@ Owner files only: `home/conversations.tsx`, `home/experiments.tsx`,
 | `.hp-convo` textContent | 562 chars | 562 chars, equal |
 | `.hp-xl` textContent | 598 chars | 598 chars, equal |
 
-The live SVG captures are `/tmp/source-convo-svg.txt` and
-`/tmp/source-xl-svg.txt` from `https://www.tano.ai/` at 1568×900 (captured
-during this task); the replica SVG was re-captured after each change.
+The live SVG captures (`source-convo-svg.txt`, `source-xl-svg.txt`) were taken from
+`https://www.kaplun.tech/` at 1568×900 (captured during this task) into a
+throwaway harness (not committed); the replica SVG was re-captured after each change.
 Gradient ids are the same except the source's React `useId` suffix, which was
 normalized only for the diff. Round-1 wire geometry was also captured from
 both pages while both showed “Trying this round: New parents” and compared
@@ -73,7 +73,7 @@ The ticket's chat-turn/metric/bar cadences are the `.hp-camp` card loops, not
 `--camp-metric-loop: 9s`, `--camp-field-loop: 6.4s`. The source conversation
 thread is static after its one-shot reveal (handbook §5, home-frame evidence:
 all six turns share one fade, no per-turn timer). This workstream therefore
-leaves the camp cadence to `source.css` and owns its pause contract, publishing
+leaves the camp cadence to `design-system.css` and owns its pause contract, publishing
 `data-inview` on `.hp-camp` with the source's 200 px observer alongside the
 agent glow. Verified: camp turn opacities change on the 7.2 s loop, metric
 opacities cross-fade on 9 s, bar fill transforms on 6.4 s, and all report
@@ -88,5 +88,5 @@ self-contained `.hp-xl` timer. No peer messages required.
 
 None found in scope. No extra CSS was needed: `.hp-convo-strings` and
 `.hp-xl-wires` already receive geometry from measured SVG attributes, and
-`source.css` owns stroke/fill/pointer-events/transitions. The two owned CSS
-files only document that split.
+`design-system.css` owns stroke/fill/pointer-events/transitions; no separate
+stylesheet is required.

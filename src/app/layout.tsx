@@ -9,6 +9,7 @@ import { SiteRuntime } from "./_runtime/site-runtime";
 import { GlobalInteractions } from "./_runtime/global-interactions";
 import { glyphSvg, wordSvg } from "@/components/layout/logo-svg";
 import { site } from "@/lib/site";
+import { SCROLL_KEY } from "@/lib/scroll";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -45,12 +46,12 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  preload("/sites/tano/fonts/ABCWhyte-Book.woff2", {
+  preload("/sites/kaplun/fonts/ABCWhyte-Book.woff2", {
     as: "font",
     type: "font/woff2",
     crossOrigin: "anonymous",
   });
-  preload("/sites/tano/fonts/ABCWhyte-Medium.woff2", {
+  preload("/sites/kaplun/fonts/ABCWhyte-Medium.woff2", {
     as: "font",
     type: "font/woff2",
     crossOrigin: "anonymous",
@@ -72,13 +73,13 @@ export default function RootLayout({
       <body>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var n=performance.getEntriesByType("navigation")[0];var target=0;if(n&&n.type==="reload"){history.scrollRestoration="manual";var saved=sessionStorage.getItem("tano:scroll:"+location.pathname);if(saved)target=Number(saved)||0}window.__tanoRestoreY=target;var started=Date.now();function ready(){document.documentElement.setAttribute("data-page-ready","")}function settle(){if(target>0){if(document.documentElement.scrollHeight<target+innerHeight){if(Date.now()-started<6000)return setTimeout(settle,50)}window.scrollTo(0,target);if(Date.now()-started<700)return setTimeout(settle,50)}ready()}if(target>0){if(document.readyState==="complete")settle();else addEventListener("load",settle,{once:true})}else if(document.readyState!=="loading")ready();else addEventListener("DOMContentLoaded",ready,{once:true})}catch(e){document.documentElement.setAttribute("data-page-ready","")}})()`,
+            __html: `(function(){try{var n=performance.getEntriesByType("navigation")[0];var target=0;if(n&&n.type==="reload"){history.scrollRestoration="manual";var saved=sessionStorage.getItem("${SCROLL_KEY}"+location.pathname);if(saved)target=Number(saved)||0}window.__restoreY=target;var started=Date.now();function ready(){document.documentElement.setAttribute("data-page-ready","")}function settle(){if(target>0){if(document.documentElement.scrollHeight<target+innerHeight){if(Date.now()-started<6000)return setTimeout(settle,50)}window.scrollTo(0,target);if(Date.now()-started<700)return setTimeout(settle,50)}ready()}if(target>0){if(document.readyState==="complete")settle();else addEventListener("load",settle,{once:true})}else if(document.readyState!=="loading")ready();else addEventListener("DOMContentLoaded",ready,{once:true})}catch(e){document.documentElement.setAttribute("data-page-ready","")}})()`,
           }}
         />
         <div className="wire-boot-mask" aria-hidden="true">
           <span className="wire-boot-bar" />
         </div>
-        <div className="tano tano-light-ground wire brand wire-veiled rv-scope">
+        <div className="page-scope light-ground wire brand wire-veiled rv-scope">
           <div className="wire-chrome-sentinel" aria-hidden="true" />
           <div className="wire-spectrum-rule" data-inview="true" />
           <Header glyphSvg={glyphSvg} wordSvg={wordSvg} />

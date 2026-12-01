@@ -72,8 +72,8 @@ docs/coordination/**/*.webp
 
 # Evidence JSON that is regenerable; keep the small regeneration/baseline set.
 docs/research/**/*.json
-!docs/research/tano/routes.json
-!docs/research/tano/asset-map.json
+!docs/research/source/routes.json
+!docs/research/source/asset-map.json
 !docs/research/**/page.json
 docs/verify/**/*.json
 !docs/verify/client-nav/baseline.json
@@ -87,3 +87,6 @@ agent/
 .agents/skills/*
 .vinext/
 .cloudflare/
+
+# Separate repository: the creator dashboard (fenilmodi00/creator-dashboard)
+creator-dashboard/

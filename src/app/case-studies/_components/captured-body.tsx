@@ -2,13 +2,13 @@ import { ReelCard } from "@/components/media/reel-card"
 import { ClosingBand } from "@/components/sections/closing-band"
 import Link from "next/link";
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
       <section className="wire-cases-hero" data-films="none" data-ground="dark" data-ground-dark>
         <div className="wire-cases-hero-copy">
-          <h1 className="wire-cases-title tano-display-md">
+          <h1 className="wire-cases-title display-md">
             <span className="wire-cases-title-group">
               <span className="wire-cases-title-word">Read</span>
               <span className="wire-cases-title-word">about</span>
@@ -19,9 +19,9 @@ export function CapturedBody() {
               <span className="wire-cases-title-word">studies</span>
             </span>
           </h1>
-          <p className="wire-cases-hero-standfirst tano-body-para-md">
+          <p className="wire-cases-hero-standfirst body-para-md">
             Hear from brands that turned creator partnerships into a growth channel. Consumer brands
-            across the US, the UK and EMEA build their creator communities with Tano, with the
+            across the US, the UK and EMEA build their creator communities with Kaplun, with the
             numbers to show for it.
           </p>
         </div>
@@ -65,12 +65,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">+93%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">+93%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       CVR vs running the programme internally
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -111,12 +111,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">3.5×</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">3.5×</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Growth in sign-ups and revenue
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -155,12 +155,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">22%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">22%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Lower CPA (£19.66 vs £25.09)
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -199,10 +199,10 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">+125%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">Higher CTR</span>
+                    <span className="wire-fig-value display-xs">+125%</span>
+                    <span className="wire-fig-caption hp-sub body-md">Higher CTR</span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -241,8 +241,8 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">+175%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">+175%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Increase in revenue in two months
                     </span>
                   </span>
@@ -278,12 +278,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">5×</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
-                      New customer acquisition since starting with Tano
+                    <span className="wire-fig-value display-xs">5×</span>
+                    <span className="wire-fig-caption hp-sub body-md">
+                      New customer acquisition since starting with Kaplun
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -324,10 +324,10 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">3×</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">Lower CAC</span>
+                    <span className="wire-fig-value display-xs">3×</span>
+                    <span className="wire-fig-caption hp-sub body-md">Lower CAC</span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -366,12 +366,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">34%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">34%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Higher ROAS (2.46 vs 1.84)
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -410,10 +410,10 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">−10%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">CPA</span>
+                    <span className="wire-fig-value display-xs">−10%</span>
+                    <span className="wire-fig-caption hp-sub body-md">CPA</span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -464,12 +464,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">−62%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
-                      CAC since starting with Tano
+                    <span className="wire-fig-value display-xs">−62%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
+                      CAC since starting with Kaplun
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -508,10 +508,10 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">~60%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">New customers</span>
+                    <span className="wire-fig-value display-xs">~60%</span>
+                    <span className="wire-fig-caption hp-sub body-md">New customers</span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -552,12 +552,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">4 of 5</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
-                      Top-performing creators found and onboarded by Tano in a single month
+                    <span className="wire-fig-value display-xs">4 of 5</span>
+                    <span className="wire-fig-caption hp-sub body-md">
+                      Top-performing creators found and onboarded by Kaplun in a single month
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -596,12 +596,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">138+</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">138+</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Team hours saved a month
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -652,12 +652,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">73%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">73%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Of creators posting frequently
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -696,12 +696,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">~130</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">~130</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Creators onboarded in a month, vs 2 on the old platform
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -740,12 +740,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">~20%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">~20%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Of Meta spend on Partnership Ads, up from about 9%
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -798,12 +798,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">+93%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">+93%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       CVR vs running the programme internally
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -844,12 +844,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">3.5×</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">3.5×</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Growth in sign-ups and revenue
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -888,12 +888,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">22%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">22%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Lower CPA (£19.66 vs £25.09)
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -932,10 +932,10 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">+125%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">Higher CTR</span>
+                    <span className="wire-fig-value display-xs">+125%</span>
+                    <span className="wire-fig-caption hp-sub body-md">Higher CTR</span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -974,8 +974,8 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">+175%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">+175%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Increase in revenue in two months
                     </span>
                   </span>
@@ -1011,12 +1011,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">5×</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
-                      New customer acquisition since starting with Tano
+                    <span className="wire-fig-value display-xs">5×</span>
+                    <span className="wire-fig-caption hp-sub body-md">
+                      New customer acquisition since starting with Kaplun
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1057,10 +1057,10 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">3×</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">Lower CAC</span>
+                    <span className="wire-fig-value display-xs">3×</span>
+                    <span className="wire-fig-caption hp-sub body-md">Lower CAC</span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1099,12 +1099,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">34%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">34%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Higher ROAS (2.46 vs 1.84)
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1143,10 +1143,10 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">−10%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">CPA</span>
+                    <span className="wire-fig-value display-xs">−10%</span>
+                    <span className="wire-fig-caption hp-sub body-md">CPA</span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1197,12 +1197,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">−62%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
-                      CAC since starting with Tano
+                    <span className="wire-fig-value display-xs">−62%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
+                      CAC since starting with Kaplun
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1241,10 +1241,10 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">~60%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">New customers</span>
+                    <span className="wire-fig-value display-xs">~60%</span>
+                    <span className="wire-fig-caption hp-sub body-md">New customers</span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1285,12 +1285,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">4 of 5</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
-                      Top-performing creators found and onboarded by Tano in a single month
+                    <span className="wire-fig-value display-xs">4 of 5</span>
+                    <span className="wire-fig-caption hp-sub body-md">
+                      Top-performing creators found and onboarded by Kaplun in a single month
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1329,12 +1329,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">138+</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">138+</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Team hours saved a month
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1385,12 +1385,12 @@ export function CapturedBody() {
                     </span>
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">73%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">73%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Of creators posting frequently
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1429,12 +1429,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">~130</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">~130</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Creators onboarded in a month, vs 2 on the old platform
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1473,12 +1473,12 @@ export function CapturedBody() {
                     />
                   </span>
                   <span className="wire-fig-copy">
-                    <span className="wire-fig-value tano-display-xs">~20%</span>
-                    <span className="wire-fig-caption hp-sub tano-body-md">
+                    <span className="wire-fig-value display-xs">~20%</span>
+                    <span className="wire-fig-caption hp-sub body-md">
                       Of Meta spend on Partnership Ads, up from about 9%
                     </span>
                     <span className="wire-fig-reveal">
-                      <span className="wire-fig-read tano-body-sm">
+                      <span className="wire-fig-read body-sm">
                         Read the case study
                         <span className="wire-nav-icon" data-direction="right">
                           <svg
@@ -1524,7 +1524,7 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/extras/2450c8c48710183ec7dedfe886db57bb75b8c583-1240x1240.jpg"
+                      src="/sites/kaplun/extras/2450c8c48710183ec7dedfe886db57bb75b8c583-1240x1240.jpg"
                      loading="lazy"/>
                     <span aria-hidden="true" className="wire-cg-shade" />
                     <span
@@ -1532,36 +1532,36 @@ export function CapturedBody() {
                       className="wire-cg-mark"
                       role="img"
                       style={{
-                        maskImage: 'url("/sites/tano/images/tano-3.png")',
-                        WebkitMaskImage: 'url("/sites/tano/images/tano-3.png")',
+                        maskImage: 'url("/sites/kaplun/images/kaplun-3.png")',
+                        WebkitMaskImage: 'url("/sites/kaplun/images/kaplun-3.png")',
                         "--mark-aspect": "5.430948419301164",
                         "--mark-optical": "0.743",
                       }}
                     />
                   </div>
                   <div className="wire-cg-body">
-                    <h2 className="tano-heading-md wire-cg-title">
+                    <h2 className="heading-md wire-cg-title">
                       <Link className="wire-case-link" href="/case-studies/skin-and-me">
                         How Skin+Me unlocked acquisition with overlooked creators
                       </Link>
                     </h2>
-                    <p className="hp-sub tano-body-md wire-cg-intro">
-                      Tano finds creators beyond Skin+Me’s usual profile, giving Katie more time to
+                    <p className="hp-sub body-md wire-cg-intro">
+                      Kaplun finds creators beyond Skin+Me’s usual profile, giving Katie more time to
                       build ambassador relationships.
                     </p>
                     <span
-                      className="tano-button wire-cg-action"
+                      className="button wire-cg-action"
                       data-variant="secondary"
                       data-size="md"
                       data-material="surface"
                     >
-                      <span className="tano-button__glow" aria-hidden="true" />
-                      <span className="tano-button__edge" aria-hidden="true" />
-                      <span className="tano-button__fill" aria-hidden="true" />
-                      <span className="tano-button__label">
+                      <span className="button__glow" aria-hidden="true" />
+                      <span className="button__edge" aria-hidden="true" />
+                      <span className="button__fill" aria-hidden="true" />
+                      <span className="button__label">
                         Read the case study
                         <span
-                          className="tano-button__icon tano-button__icon--chevron"
+                          className="button__icon button__icon--chevron"
                           aria-hidden="true"
                         >
                           <svg
@@ -1599,7 +1599,7 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/extras/9599a6222987cf7e9a8ab1a02cf7c1b5a7b97314-1240x1240.jpg"
+                      src="/sites/kaplun/extras/9599a6222987cf7e9a8ab1a02cf7c1b5a7b97314-1240x1240.jpg"
                      loading="lazy"/>
                     <span aria-hidden="true" className="wire-cg-shade" />
                     <span
@@ -1607,36 +1607,36 @@ export function CapturedBody() {
                       className="wire-cg-mark"
                       role="img"
                       style={{
-                        maskImage: 'url("/sites/tano/images/tano-9.png")',
-                        WebkitMaskImage: 'url("/sites/tano/images/tano-9.png")',
+                        maskImage: 'url("/sites/kaplun/images/kaplun-9.png")',
+                        WebkitMaskImage: 'url("/sites/kaplun/images/kaplun-9.png")',
                         "--mark-aspect": "3.076923076923077",
                         "--mark-optical": "0.987",
                       }}
                     />
                   </div>
                   <div className="wire-cg-body">
-                    <h2 className="tano-heading-md wire-cg-title">
+                    <h2 className="heading-md wire-cg-title">
                       <Link className="wire-case-link" href="/case-studies/hellofresh">
                         How HelloFresh lifted CVR 93% with a hybrid creator model
                       </Link>
                     </h2>
-                    <p className="hp-sub tano-body-md wire-cg-intro">
+                    <p className="hp-sub body-md wire-cg-intro">
                       Recipe boxes at national scale. HelloFresh needed more creator outreach
                       without more manual work.
                     </p>
                     <span
-                      className="tano-button wire-cg-action"
+                      className="button wire-cg-action"
                       data-variant="secondary"
                       data-size="md"
                       data-material="surface"
                     >
-                      <span className="tano-button__glow" aria-hidden="true" />
-                      <span className="tano-button__edge" aria-hidden="true" />
-                      <span className="tano-button__fill" aria-hidden="true" />
-                      <span className="tano-button__label">
+                      <span className="button__glow" aria-hidden="true" />
+                      <span className="button__edge" aria-hidden="true" />
+                      <span className="button__fill" aria-hidden="true" />
+                      <span className="button__label">
                         Read the case study
                         <span
-                          className="tano-button__icon tano-button__icon--chevron"
+                          className="button__icon button__icon--chevron"
                           aria-hidden="true"
                         >
                           <svg
@@ -1674,7 +1674,7 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/extras/c1cd2ee5d91ca6b52ed6360a47d27429ac6a3cdf-1240x1240.jpg"
+                      src="/sites/kaplun/extras/c1cd2ee5d91ca6b52ed6360a47d27429ac6a3cdf-1240x1240.jpg"
                      loading="lazy"/>
                     <span aria-hidden="true" className="wire-cg-shade" />
                     <span
@@ -1682,35 +1682,35 @@ export function CapturedBody() {
                       className="wire-cg-mark"
                       role="img"
                       style={{
-                        maskImage: 'url("/sites/tano/images/tano-2.png")',
-                        WebkitMaskImage: 'url("/sites/tano/images/tano-2.png")',
+                        maskImage: 'url("/sites/kaplun/images/kaplun-2.png")',
+                        WebkitMaskImage: 'url("/sites/kaplun/images/kaplun-2.png")',
                         "--mark-aspect": "2.1517241379310343",
                         "--mark-optical": "1.181",
                       }}
                     />
                   </div>
                   <div className="wire-cg-body">
-                    <h2 className="tano-heading-md wire-cg-title">
+                    <h2 className="heading-md wire-cg-title">
                       <Link className="wire-case-link" href="/case-studies/bloom-and-wild">
                         How Bloom &amp; Wild made creators a revenue channel
                       </Link>
                     </h2>
-                    <p className="hp-sub tano-body-md wire-cg-intro">
+                    <p className="hp-sub body-md wire-cg-intro">
                       Creator partnerships drive monthly revenue across brands and markets.
                     </p>
                     <span
-                      className="tano-button wire-cg-action"
+                      className="button wire-cg-action"
                       data-variant="secondary"
                       data-size="md"
                       data-material="surface"
                     >
-                      <span className="tano-button__glow" aria-hidden="true" />
-                      <span className="tano-button__edge" aria-hidden="true" />
-                      <span className="tano-button__fill" aria-hidden="true" />
-                      <span className="tano-button__label">
+                      <span className="button__glow" aria-hidden="true" />
+                      <span className="button__edge" aria-hidden="true" />
+                      <span className="button__fill" aria-hidden="true" />
+                      <span className="button__label">
                         Read the case study
                         <span
-                          className="tano-button__icon tano-button__icon--chevron"
+                          className="button__icon button__icon--chevron"
                           aria-hidden="true"
                         >
                           <svg
@@ -1748,7 +1748,7 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/extras/4775a71fa05fd8ff0180b0d9e256e7723ef0d8d7-1240x1240.jpg"
+                      src="/sites/kaplun/extras/4775a71fa05fd8ff0180b0d9e256e7723ef0d8d7-1240x1240.jpg"
                      loading="lazy"/>
                     <span aria-hidden="true" className="wire-cg-shade" />
                     <span
@@ -1756,35 +1756,35 @@ export function CapturedBody() {
                       className="wire-cg-mark"
                       role="img"
                       style={{
-                        maskImage: 'url("/sites/tano/images/tano-8.png")',
-                        WebkitMaskImage: 'url("/sites/tano/images/tano-8.png")',
+                        maskImage: 'url("/sites/kaplun/images/kaplun-8.png")',
+                        WebkitMaskImage: 'url("/sites/kaplun/images/kaplun-8.png")',
                         "--mark-aspect": "4.775",
                         "--mark-optical": "0.793",
                       }}
                     />
                   </div>
                   <div className="wire-cg-body">
-                    <h2 className="tano-heading-md wire-cg-title">
+                    <h2 className="heading-md wire-cg-title">
                       <Link className="wire-case-link" href="/case-studies/papier">
                         How Papier cut CPA by 22%
                       </Link>
                     </h2>
-                    <p className="hp-sub tano-body-md wire-cg-intro">
+                    <p className="hp-sub body-md wire-cg-intro">
                       Seeded creator content outperformed Papier’s other Meta Partnership Ads.
                     </p>
                     <span
-                      className="tano-button wire-cg-action"
+                      className="button wire-cg-action"
                       data-variant="secondary"
                       data-size="md"
                       data-material="surface"
                     >
-                      <span className="tano-button__glow" aria-hidden="true" />
-                      <span className="tano-button__edge" aria-hidden="true" />
-                      <span className="tano-button__fill" aria-hidden="true" />
-                      <span className="tano-button__label">
+                      <span className="button__glow" aria-hidden="true" />
+                      <span className="button__edge" aria-hidden="true" />
+                      <span className="button__fill" aria-hidden="true" />
+                      <span className="button__label">
                         Read the case study
                         <span
-                          className="tano-button__icon tano-button__icon--chevron"
+                          className="button__icon button__icon--chevron"
                           aria-hidden="true"
                         >
                           <svg
@@ -1819,46 +1819,46 @@ export function CapturedBody() {
         <div className="wire-films-rail">
           <div className="wire-reel" data-rv-skip>
             <div className="wire-reel-track">
-              <ReelCard poster={"/sites/tano/images/tano-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} front hidden={false} />
-              <ReelCard poster={"/sites/tano/images/tano-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
-              <ReelCard poster={"/sites/tano/images/tano-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/tano/images/tano-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/tano/images/tano-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
-              <ReelCard poster={"/sites/tano/images/tano-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/tano/images/tano-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/tano/images/tano-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} front hidden={false} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-116.jpg"} filmLabel={"@lucindachapmanofficial’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-81.jpg"} handle={"@lucindachapmanofficial"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-64.jpg"} filmLabel={"@reginafoster.us’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-94.jpg"} handle={"@reginafoster.us"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-88.jpg"} filmLabel={"@jessebuck_’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-112.jpg"} handle={"@jessebuck_"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-52.jpg"} filmLabel={"@cherrrymyint’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-96.jpg"} handle={"@cherrrymyint"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-134.jpg"} filmLabel={"@daria_outfit’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-139.jpg"} handle={"@daria_outfit"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-127.jpg"} filmLabel={"@its.mini.made’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-85.jpg"} handle={"@its.mini.made"} brand={"Papier"} glow={"cyan"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-130.jpg"} filmLabel={"@joannas.momlife’s film for Bloom & Wild"} logo={"/sites/kaplun/images/kaplun-4.png"} logoLabel={"Bloom & Wild"} href={"/case-studies/bloom-and-wild"} avatar={"/sites/kaplun/images/kaplun-95.jpg"} handle={"@joannas.momlife"} brand={"Bloom & Wild"} glow={"rose"} />
+              <ReelCard poster={"/sites/kaplun/images/kaplun-37.jpg"} filmLabel={"@livingwithtish’s film for Papier"} logo={"/sites/kaplun/images/kaplun-8.png"} logoLabel={"Papier"} href={"/case-studies/papier"} avatar={"/sites/kaplun/images/kaplun-89.jpg"} handle={"@livingwithtish"} brand={"Papier"} glow={"cyan"} />
             </div>
           </div>
           <div className="wire-reel-controls">

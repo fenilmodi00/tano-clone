@@ -12,7 +12,7 @@ Owner: one developer supervising AI agents.
 | --- | --- | --- | --- | --- |
 | Marketing site | Existing Next.js static build, unchanged | 16.4.6 | Already green, 44 static routes, zero request CPU | Unlimited static assets |
 | Dashboard app | **Vite + React 19 + React Router SPA** | React 19.3.1 | Next static export cannot do dynamic routes and Workers Free cannot SSR; a dashboard needs neither SEO nor RSC | Static assets are free |
-| Components | **Astryx** `core` + `theme-neutral` + local `tano` theme | 0.7.17 (exact) | 150+ accessible components incl. Table, Command Palette, Toast, Rich Text, File Input; CSS-variable themes; MIT | Free forever |
+| Components | **Astryx** `core` + `theme-neutral` + local `kaplun` theme | 0.7.17 (exact) | 150+ accessible components incl. Table, Command Palette, Toast, Rich Text, File Input; CSS-variable themes; MIT | Free forever |
 | Dashboard CSS | **Plain CSS in one `@layer dashboard`** | — | Astryx owns components/tokens; bespoke CSS is layout only. No Tailwind, no CSS Modules (unlayered) | Free |
 | Client state | **TanStack Query** | 5.108.4 | Cache, invalidation, retries; RSC is not in play | Free |
 | Forms | **React Hook Form + Zod** | 7.92.0 / 4.6.7 | One schema on client and API; highest AI corpus | Free |
@@ -109,24 +109,24 @@ that; only real traffic or an upgrade does. Plan the migration at ~1k MAU, not a
 Neon-scale egress, and unlimited transactional email. Design the product around links, previews and
 in-app notifications rather than pretending those budgets do not exist.
 
-## 5. Design continuity — Tano language in a productivity UI
+## 5. Design continuity — the reference design language in a productivity UI
 
-Astryx is the component/token authority; Tano is an **input** to a local `tano` theme, never a
+Astryx is the component/token authority; The reference design system is an **input** to a local `kaplun` theme, never a
 stylesheet the dashboard loads. The marketing CSS (370 KB of `.wire-*`/`.hp-*` rules, `html`
 veils, Lenis) must not ship on `/app`.
 
-> **Commercial-launch gate (applies to marketing too).** This repo is a Tano reference rebuild:
-> its logo, copy, photography, films and ABC Whyte font are Tano Limited's property. Keeping the
+> **Commercial-launch gate (applies to marketing too).** This repo is a reference rebuild of a third-party site:
+> its logo, copy, photography, films and ABC Whyte font remain the original owner's property. Keeping the
 > marketing app “unchanged” is fine for development, but a public paid launch must replace those
 > assets and the font on `www` as well — not only in `/app`. Until that rebrand lands, keep the
 > marketing deployment `noindex`/private. Do not ship the clone as your company's site.
 
-| Carry from Tano | Astryx target | Rule |
+| Carry from the reference | Astryx target | Rule |
 | --- | --- | --- |
 | `--page-primary`, `--surface-primary-default`, `--page-secondary` | `--color-background-body/card/surface` | Ground and panels |
 | `--text-primary/secondary`, `--border-primary/strong` | `--color-text-*`, `--color-border*` | Contrast checked per mode |
-| `--tano-button-radius` 12/16/24 px | `--radius-element/container/page` | `--radius-inner` 8 px |
-| `--typeface-*` | `typography.heading/body` | **ABC Whyte is commercially licensed; ship Figtree (OFL)**. Never import `public/sites/tano/fonts` into the app |
+| `--button-radius` 12/16/24 px | `--radius-element/container/page` | `--radius-inner` 8 px |
+| `--typeface-*` | `typography.heading/body` | **ABC Whyte is commercially licensed; ship Figtree (OFL)**. Never import `public/sites/kaplun/fonts` into the app |
 | `--spectrum-*` / `--chart-*` | `--color-data-categorical-*` | Charts and small accents, never body text |
 | `--ease`, `--ground-ms: .6s`, `--ink-ms: .15s` | `motion: {tempo: 0.85, character: 'crisp'}`, `--ease-entrance/move` | Theme switch cross-fade only; no scroll reveals, no spectrum drift, no Lenis |
 
@@ -162,7 +162,7 @@ Rules that prevent the expensive classes of bug:
 
 - **Authorization is one module.** `packages/auth/src/policy.ts` exports `can(actor, action,
   resource)`; procedures declare a permission; repositories take `orgId` first. Dashboard code
-  cannot import `@tano/db` (lint rule), so there is no second query path.
+  cannot import `@kaplun/db` (lint rule), so there is no second query path.
 - **No RLS at v1.** The API is the only DB client; RLS would duplicate authz and the HTTP driver
   has no session for `SET LOCAL`. The schema is RLS-ready: enable it when a second DB client
   (Metabase, an LLM SQL tool, a data API) appears.
@@ -190,14 +190,14 @@ Rules that prevent the expensive classes of bug:
 ## 7. Backend, contracts, and repo shape
 
 ```
-tano-clone/                 # root = marketing app, unchanged
+kaplun/                 # root = marketing app, unchanged
   apps/dashboard/           # Vite + React Router + Astryx
   apps/api/                 # Hono + oRPC + Better Auth Worker
   packages/contracts/       # oRPC contracts + Zod schemas (browser-safe)
   packages/db/              # Drizzle schema, migrations, repositories
   packages/auth/            # Better Auth factory, actor resolver, policy
-  packages/theme/           # @tano/theme: Tano tokens + Astryx tano theme
-  packages/ui/              # @tano/ui: Astryx wrappers + dashboard primitives
+  packages/theme/           # @kaplun/theme: reference tokens + Astryx kaplun theme
+  packages/ui/              # @kaplun/ui: Astryx wrappers + dashboard primitives
   packages/config/          # tsconfig, ESLint, env schemas
 ```
 
@@ -243,7 +243,7 @@ tano-clone/                 # root = marketing app, unchanged
 | 1 | Workspace | `apps/`, `packages/`, `packageManager`, catalog; marketing build still green; one lockfile |
 | 2 | Data | Neon project, Drizzle schema + first migration, seed, CI drift gate; cross-tenant denial tests |
 | 3 | API + auth | Hono/oRPC health, Better Auth passkey + Google + org create/invite, OpenAPI snapshot, sign-up→org→invite e2e |
-| 4 | Dashboard shell | Vite app, Astryx `tano` theme, AppShell/nav, `/api` proxy, `RequireRole`, Playwright foundation test (button padding ≠ 0) |
+| 4 | Dashboard shell | Vite app, Astryx `kaplun` theme, AppShell/nav, `/api` proxy, `RequireRole`, Playwright foundation test (button padding ≠ 0) |
 | 5 | Vertical slice | Campaigns list/detail, deliverables, approval with optimistic concurrency; TanStack Query invalidation |
 | 6 | Assets | Presigned R2 upload with bucket CORS, checksum/size verification, **client-side derivatives stored in R2 (no Cloudflare Images dependency)**, preview quota 50 MB/org |
 | 7 | Client dashboard | Client org invite, approvals, comments, invoices read-only; denial tests |
@@ -288,7 +288,7 @@ they are non-commercial or ineligible. Details: `07-student-benefits.md`.
 | R2 10 GB | previews + backups exceed 10 GB | Previews-only quota (≤2 MB/asset, ≤50 MB/org, ~160 orgs with backups); no Neon Object Storage fallback (shares the 5 GB egress); Oracle MinIO only if media is the product |
 | Payout onboarding | Paddle category/KYC rejection | Apply early, test a live $1 charge/payout; Razorpay India fallback; manual invoices first |
 | Payout tax | creators cross TDS/GST thresholds | PAN/GSTIN fields, monthly manual run, CA-reviewed policy, creator statements, provider-agnostic ledger |
-| ABC Whyte / Tano IP | marketing or dashboard ships clone assets | Figtree in the app; **replace Tano logo/copy/photography/font on marketing before a paid public launch**, or keep it private/noindex |
+| ABC Whyte / upstream IP | marketing or dashboard ships clone assets | Figtree in the app; **replace the reference logo/copy/photography/font on marketing before a paid public launch**, or keep it private/noindex |
 | vinext maturity | build breaks on upgrade | Pin vinext; marketing stays static; Docker/Node exit path |
 | One free VM (fallback) | idle reclamation / no SLA | Oracle reclaims when p95 CPU/network/memory <20% for 7 days; health checks do not prevent it; accept the risk or pay at this point |
 
@@ -317,5 +317,5 @@ they are non-commercial or ineligible. Details: `07-student-benefits.md`.
    promising payouts.
 6. Measure Astryx's real CSS payload and the dashboard's first-load JS after the theme is built.
 7. Re-check Neon egress/storage/CU-h on the account's usage page at 100 users, not at launch.
-8. Before any public launch, confirm the marketing site no longer ships Tano's logo, copy,
+8. Before any public launch, confirm the marketing site no longer ships the reference owner's logo, copy,
    photography or ABC Whyte font.

@@ -1,6 +1,6 @@
 import { RoleClosing, RoleHero } from "@/components/sections/role-hero";
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -20,9 +20,9 @@ export function CapturedBody() {
         <div className="hp-container">
           <article className="hp-rp-body">
             <div className="hp-rp-intro">
-              <p className="tano-body-para-lg">
+              <p className="body-para-lg">
                 <span>
-                  Tano builds agents that run influencer marketing the way a great person would:
+                  Kaplun builds agents that run influencer marketing the way a great person would:
                   sourcing creators, briefing them, negotiating, and rewarding the ones who
                   perform.{" "}
                 </span>
@@ -46,12 +46,12 @@ export function CapturedBody() {
               <span aria-hidden="true" className="hp-rp-callout-mark">
                 💡
               </span>
-              <p className="tano-body-para-lg">
+              <p className="body-para-lg">
                 <span>We don't compete with software. We compete with humans.</span>
               </p>
             </div>
             <div className="hp-rp-prose">
-              <p className="tano-body-para-md">
+              <p className="body-para-md">
                 <span />
                 <strong>Live for:</strong>
                 <span>
@@ -70,7 +70,7 @@ export function CapturedBody() {
               <span aria-hidden="true" className="hp-rp-callout-mark">
                 🔥
               </span>
-              <p className="tano-body-para-lg">
+              <p className="body-para-lg">
                 <span>
                   Why this is different: this is not a demo. Our agents run the full creator
                   lifecycle on autopilot, around the clock: briefing, negotiating, reviewing
@@ -90,9 +90,9 @@ export function CapturedBody() {
               </p>
             </div>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">What you would own</h2>
+              <h2 className="heading-md">What you would own</h2>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     You would own the influencer affiliate management agent: the system that turns a
                     single successful post into a months-long relationship, and a one-off affiliate
@@ -106,7 +106,7 @@ export function CapturedBody() {
                     grows it becomes the foundation others build on.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span />
                   <strong>
                     If you want to point at a system in production and say you designed it, this is
@@ -117,16 +117,16 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">What we are looking for</h2>
+              <h2 className="heading-md">What we are looking for</h2>
               <div className="hp-rp-prose" />
               <ul className="hp-rp-bullets">
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You ship across the whole stack, backend and frontend, without waiting to be
                     told what to build.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>
                     You have built and shipped real AI agents or application-layer AI in production
@@ -136,19 +136,19 @@ export function CapturedBody() {
                     (not demos or prompt wrappers), and you know where these systems break.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>Product taste: you make good calls on scope and UX without a PM.</span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>At your best in ambiguity, on a team that ships continuously.</span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Roughly 5 to 7 years in, and ideally someone who wants to be a technical founder
                     themselves within a few years.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>Bonus:</strong>
                   <span>
@@ -160,9 +160,9 @@ export function CapturedBody() {
               </ul>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">The stack</h2>
+              <h2 className="heading-md">The stack</h2>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     TypeScript (NestJS, Next.js) and Go, with Postgres, LangGraph, Google Gemini,
                     Supabase, Fly.io and Vercel. Early enough that you will shape it.
@@ -171,38 +171,38 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section">
-              <h2 className="tano-heading-md">The team you would join</h2>
+              <h2 className="heading-md">The team you would join</h2>
               <ul className="hp-rp-team">
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Will Caplan, CEO</p>
-                  <p className="tano-body-sm hp-rp-soft">
+                  <p className="heading-xs">Will Caplan, CEO</p>
+                  <p className="body-sm hp-rp-soft">
                     GTM lead at Encord (YC AI scale-up), and Sandhurst.
                   </p>
                 </li>
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Sagar, CTO</p>
-                  <p className="tano-body-sm hp-rp-soft">
+                  <p className="heading-xs">Sagar, CTO</p>
+                  <p className="body-sm hp-rp-soft">
                     Three years building AI agents, early before it was a category.
                   </p>
                 </li>
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Nathan, Founding Engineer</p>
-                  <p className="tano-body-sm hp-rp-soft">
+                  <p className="heading-xs">Nathan, Founding Engineer</p>
+                  <p className="body-sm hp-rp-soft">
                     Fastest-promoted engineer at a London YC scale-up.
                   </p>
                 </li>
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Jake, Founding Engineer</p>
-                  <p className="tano-body-sm hp-rp-soft">
+                  <p className="heading-xs">Jake, Founding Engineer</p>
+                  <p className="body-sm hp-rp-soft">
                     Previously a founding engineer. Has grown a personal YouTube channel.
                   </p>
                 </li>
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Eddie, Product Engineer</p>
-                  <p className="tano-body-sm hp-rp-soft">Previously did research at Stanford.</p>
+                  <p className="heading-xs">Eddie, Product Engineer</p>
+                  <p className="body-sm hp-rp-soft">Previously did research at Stanford.</p>
                 </li>
               </ul>
-              <p className="tano-body-para-sm hp-rp-soft">
+              <p className="body-para-sm hp-rp-soft">
                 <span>
                   Alongside a tight team across influencer and customer ops who do, by hand, the
                   work the agents are learning to do. We own the outcomes, so we know exactly what a
@@ -211,9 +211,9 @@ export function CapturedBody() {
               </p>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">How we work</h2>
+              <h2 className="heading-md">How we work</h2>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     Whoever has the context decides, by writing it down and shipping it, not by
                     waiting for a meeting. We ship to live brands continuously and let real usage
@@ -223,25 +223,25 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section">
-              <h2 className="tano-heading-md">Process</h2>
+              <h2 className="heading-md">Process</h2>
               <ol className="hp-rp-steps">
                 <li>
-                  <span className="hp-rp-step-number tano-body-mono-sm">01</span>
-                  <span className="tano-body-para-md">
+                  <span className="hp-rp-step-number body-mono-sm">01</span>
+                  <span className="body-para-md">
                     <span>Intro call.</span>
                   </span>
                 </li>
                 <li>
-                  <span className="hp-rp-step-number tano-body-mono-sm">02</span>
-                  <span className="tano-body-para-md">
+                  <span className="hp-rp-step-number body-mono-sm">02</span>
+                  <span className="body-para-md">
                     <span>
                       Two 30-minute calls with Sagar and Will: motivation and technical depth.
                     </span>
                   </span>
                 </li>
                 <li>
-                  <span className="hp-rp-step-number tano-body-mono-sm">03</span>
-                  <span className="tano-body-para-md">
+                  <span className="hp-rp-step-number body-mono-sm">03</span>
+                  <span className="body-para-md">
                     <span>
                       Onsite, mostly with Sagar: a system design task and sometimes a product build,
                       plus time with the team and lunch.
@@ -249,15 +249,15 @@ export function CapturedBody() {
                   </span>
                 </li>
               </ol>
-              <p className="tano-body-para-sm hp-rp-soft">
+              <p className="body-para-sm hp-rp-soft">
                 <span>Roughly two weeks end to end.</span>
               </p>
             </section>
             <section className="hp-rp-section">
-              <h2 className="tano-heading-md">What is on offer</h2>
+              <h2 className="heading-md">What is on offer</h2>
               <dl className="hp-rp-table">
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -277,10 +277,10 @@ export function CapturedBody() {
                     </span>
                     Base
                   </dt>
-                  <dd className="tano-body-para-md">Up to £150k, depending on experience</dd>
+                  <dd className="body-para-md">Up to £150k, depending on experience</dd>
                 </div>
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -300,10 +300,10 @@ export function CapturedBody() {
                     </span>
                     Equity
                   </dt>
-                  <dd className="tano-body-para-md">Up to 0.5%</dd>
+                  <dd className="body-para-md">Up to 0.5%</dd>
                 </div>
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -323,10 +323,10 @@ export function CapturedBody() {
                     </span>
                     Location
                   </dt>
-                  <dd className="tano-body-para-md">Full-time, in person, central London</dd>
+                  <dd className="body-para-md">Full-time, in person, central London</dd>
                 </div>
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -346,7 +346,7 @@ export function CapturedBody() {
                     </span>
                     Benefits
                   </dt>
-                  <dd className="tano-body-para-md">
+                  <dd className="body-para-md">
                     Health insurance, onsite gym, in-person culture, real startup work-life
                   </dd>
                 </div>

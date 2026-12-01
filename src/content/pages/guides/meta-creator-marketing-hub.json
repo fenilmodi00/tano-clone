@@ -2,7 +2,7 @@
   "route": "/guides/meta-creator-marketing-hub",
   "family": "guide",
   "meta": {
-    "title": "Meta Creator Marketing Hub: Do You Still Need an Influencer Platform? | Tano",
+    "title": "Meta Creator Marketing Hub: Do You Still Need an Influencer Platform? | Kaplun",
     "description": "What Meta's free Creator Marketing Hub does, the two gaps it leaves (TikTok and YouTube, and running the programme), and when you still need a platform."
   },
   "hero": {
@@ -162,12 +162,12 @@
       ]
     },
     {
-      "heading": "Where does Tano fit?",
+      "heading": "Where does Kaplun fit?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "<a href=\"/\">Tano</a>, the creator advertising platform for consumer brands, runs the parts of a creator programme the Hub leaves out, and uses Meta's own tools for the rest. It works across Instagram, Facebook, TikTok and YouTube. Tano's AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and in-house strategists make the calls that matter. Tano searches 230 million creators and scores them on how likely they are to post and sell, and clears usage rights before anything runs. It also handles creator payouts for you, paying commission and milestone rewards correctly and on time from your programme budget. Through Tano's Meta integration, creator ads run in your own ad account, tracked per creator, with licence end dates enforced. In Tano's <a href=\"/case-studies/papier\">Papier programme</a>, Partnership Ads grew from about 9% to about 20% of Meta spend, with 22% lower cost per acquisition (£19.66 vs £25.09) and 34% higher return on ad spend."
+          "html": "<a href=\"/\">Kaplun</a>, the creator advertising platform for consumer brands, runs the parts of a creator programme the Hub leaves out, and uses Meta's own tools for the rest. It works across Instagram, Facebook, TikTok and YouTube. Kaplun's AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and in-house strategists make the calls that matter. Kaplun searches 230 million creators and scores them on how likely they are to post and sell, and clears usage rights before anything runs. It also handles creator payouts for you, paying commission and milestone rewards correctly and on time from your programme budget. Through Kaplun's Meta integration, creator ads run in your own ad account, tracked per creator, with licence end dates enforced. In Kaplun's <a href=\"/case-studies/papier\">Papier programme</a>, Partnership Ads grew from about 9% to about 20% of Meta spend, with 22% lower cost per acquisition (£19.66 vs £25.09) and 34% higher return on ad spend."
         }
       ]
     },
@@ -250,7 +250,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Talk to us about your creator programme",

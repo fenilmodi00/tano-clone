@@ -1,20 +1,20 @@
 /**
- * Download the assets used by the captured Tano pages into public/sites/tano.
- * Writes docs/research/tano/asset-map.json (source URL -> local public path).
+ * Download the assets used by the captured Kaplun pages into public/sites/kaplun.
+ * Writes docs/research/source/asset-map.json (source URL -> local public path).
  */
 import fs from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
 
-const RESEARCH = path.resolve("docs/research/tano");
-const PUBLIC = path.resolve("public/sites/tano");
-const ORIGIN = "https://www.tano.ai";
+const RESEARCH = path.resolve("docs/research/source");
+const PUBLIC = path.resolve("public/sites/kaplun");
+const ORIGIN = "https://www.kaplun.tech";
 const LIMIT_BYTES = 30 * 1024 * 1024;
 
 const extra = [
   `${ORIGIN}/textures/hp-fold-a.webp`,
   `${ORIGIN}/textures/hp-fold-b.webp`,
-  `${ORIGIN}/brand/hero/tano-app-icon.png`,
+  `${ORIGIN}/brand/hero/kaplun-app-icon.png`,
   `${ORIGIN}/brand/hero/cursor.svg`,
   `${ORIGIN}/brand/shoots/footer-daylight.glass.jpg`,
   `${ORIGIN}/brand/shoots/footer-daylight.sm.glass.jpg`,
@@ -72,7 +72,7 @@ async function main() {
     const parts = u.pathname.split("/").filter(Boolean);
     let hint = parts.at(-1)?.replace(ext, "") ?? "asset";
     if (/^[0-9a-f]{20,}/i.test(hint)) hint = parts.at(-2) ?? "asset";
-    if (hint === "production" || hint === "images" || hint === "files") hint = "tano";
+    if (hint === "production" || hint === "images" || hint === "files") hint = "kaplun";
     const base = `${slug(hint) || "asset"}${ext}`;
     let name = base;
     let n = 2;
@@ -101,7 +101,7 @@ async function main() {
       }
       await fs.writeFile(dest, buf);
       const hash = crypto.createHash("sha1").update(buf).digest("hex").slice(0, 8);
-      map[url] = `/sites/tano/${path.relative(PUBLIC, dest)}`.replace(/\\/g, "/");
+      map[url] = `/sites/kaplun/${path.relative(PUBLIC, dest)}`.replace(/\\/g, "/");
       console.log(`${(buf.length / 1024).toFixed(0)}K ${map[url]}`);
       index++;
     } catch (err) {

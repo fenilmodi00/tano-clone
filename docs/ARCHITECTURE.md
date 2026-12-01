@@ -5,15 +5,15 @@ removed or restructured, and the remaining route-migration path.
 
 ## 1. Current stack
 
-| Layer        | Choice                                                                 | Notes                                                                                             |
-| ------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Framework    | Next.js 16.4 App Router, React 19.3, TypeScript strict                 | All 44 routes are static server components.                                                       |
-| Styling      | Ported Tano design-system CSS, cascade layers, 129 keyframes           | Tailwind is not used by the clone; see the decision below.                                        |
-| Motion       | Small DOM-query hooks + CSS keyframes                                  | Lenis for smooth scroll; no GSAP.                                                                 |
-| Components   | Server components + small client islands                               | Shell, drawer, consent, forms and behaviours are the client surface.                              |
-| Content      | Typed JSON per route with a Zod page schema; generated route manifest  | Metadata and 23 route bodies render from JSON; 21 captured bodies remain.                         |
-| Verification | Vitest/Testing Library, Playwright, pixelmatch, Zod content validation | Unit/contract tests plus static build assertion, runtime audits and live-source pixels.           |
-| Deploy       | Cloudflare Workers via vinext; Docker standalone opt-in                | `NEXT_OUTPUT=standalone` for Docker; build args carry `NEXT_PUBLIC_SITE_URL` and indexing policy. |
+| Layer        | Choice                                                                      | Notes                                                                                             |
+| ------------ | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| Framework    | Next.js 16.4 App Router, React 19.3, TypeScript strict                      | All 45 routes are static server components.                                                       |
+| Styling      | Ported design-system CSS, cascade layers, 129 keyframes                     | Tailwind is not used by the clone; see the decision below.                                        |
+| Motion       | Small DOM-query hooks + CSS keyframes                                       | Lenis for smooth scroll; no GSAP.                                                                 |
+| Components   | Server components + small client islands                                    | Shell, drawer, consent, forms and behaviours are the client surface.                              |
+| Content      | Typed JSON per route with a Zod page schema; generated route manifest       | Metadata and 23 route bodies render from JSON; 21 captured bodies remain.                         |
+| Verification | Vitest/Testing Library, Playwright, pixelmatch, Zod content validation      | Unit/contract tests plus static build assertion, runtime audits and live-source pixels.           |
+| Deploy       | Vercel for the marketing site; Cloudflare Workers for the creator dashboard | `NEXT_OUTPUT=standalone` for Docker; build args carry `NEXT_PUBLIC_SITE_URL` and indexing policy. |
 
 ## 2. What changed in this pass
 
@@ -33,7 +33,7 @@ removed or restructured, and the remaining route-migration path.
 ### Added or restructured
 
 - `src/content/routes.ts` generated route/SEO manifest; `sitemap.ts` uses it.
-- `src/lib/metadata.ts` + per-route JSON metadata; 44/44 pages now have a correct canonical,
+- `src/lib/metadata.ts` + per-route JSON metadata; 45/45 pages now have a correct canonical,
   Open Graph, Twitter and robots block.
 - `src/app/`: `sitemap.ts`, `robots.ts`, `manifest.ts`, `opengraph-image.tsx`,
   `not-found.tsx`, `error.tsx`, `global-error.tsx`, `loading.tsx`.
@@ -155,7 +155,7 @@ would break the delegated runtime rather than remove duplication.
    (Lenis, JS-built markup, inline SVG strings), put it in `src/styles/runtime.css` so a
    future purge cannot drop it.
 6. `npm run check` is the merge gate; it runs the Zod content validation and Vitest suites, and
-   `npm run assert:static` must report 44 routes and zero dynamic routes.
+   `npm run assert:static` must report 45 routes and zero dynamic routes.
 7. Keep the no-JS reveal fallback when touching `reveal.css` or the reveal hooks.
 8. Client navigation owns the scroll position: `useRouteScrollReset` commits every pathname
    change at the top (Lenis-aware, hash links excepted). Do not remove it or re-add a
@@ -172,9 +172,9 @@ would break the delegated runtime rather than remove duplication.
     `<!--email_off-->` markers is not a safe workaround: Cloudflare strips the markers from
     React-managed HTML, which itself produces a hydration attribute mismatch. Keep the zone
     rewriters off; React hydration must receive the bytes the server rendered.
-12. Cloudflare builds go through vinext; do not set `NEXT_OUTPUT=standalone` for them.
-    `output: "standalone"` is Docker-only because vinext's standalone emitter looks for `dist/`
-    while the Cloudflare plugin writes `.cloudflare/output/`. See `docs/CLOUDFLARE.md`.
+12. Vercel runs the standard Next.js build. Do not set `NEXT_OUTPUT=standalone` there; standalone
+    output is Docker-only. The Cloudflare marketing Worker and its vinext build path are retired;
+    Cloudflare hosts only the creator dashboard. See `docs/DEPLOYMENT.md`.
 13. Page effects stay inside the page subtree (`PageEffects`). Do not move them back to the root
     layout: they must run after the page's server markup hydrates, not against DOM React owns.
 14. A route's first paint uses its first declared ground band (`resolveTopTone` in

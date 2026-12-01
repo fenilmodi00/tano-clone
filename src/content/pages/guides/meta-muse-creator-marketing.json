@@ -2,7 +2,7 @@
   "route": "/guides/meta-muse-creator-marketing",
   "family": "guide",
   "meta": {
-    "title": "What Is Meta Muse, and What Does It Mean for DTC Creator Marketing? | Tano",
+    "title": "What Is Meta Muse, and What Does It Mean for DTC Creator Marketing? | Kaplun",
     "description": "Meta Muse, Meta's personal AI agent, is now live in the UK. What it changes about shopping, and what it means for DTC brands and their creator programmes."
   },
   "hero": {
@@ -197,12 +197,12 @@
       ]
     },
     {
-      "heading": "How does Tano build always-on creator programmes?",
+      "heading": "How does Kaplun build always-on creator programmes?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "Tano is the creator advertising platform for consumer brands. Our AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and our in-house strategists make the calls that matter. We run the loop every month, so saveable posts keep arriving:"
+          "html": "Kaplun is the creator advertising platform for consumer brands. Our AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and our in-house strategists make the calls that matter. We run the loop every month, so saveable posts keep arriving:"
         },
         {
           "type": "list",
@@ -263,10 +263,10 @@
         },
         {
           "type": "quote",
-          "text": "Partnering with Tano on a hybrid model completely transformed our micro-influencer strategy.",
+          "text": "Partnering with Kaplun on a hybrid model completely transformed our micro-influencer strategy.",
           "name": "Stephanie Terziyski",
           "role": "Growth Influencer Marketing Manager · HelloFresh",
-          "image": "/sites/tano/extras/4b3629a7ba68267054fddc88cc3c919272b61bbe-320x320.jpg"
+          "image": "/sites/kaplun/extras/4b3629a7ba68267054fddc88cc3c919272b61bbe-320x320.jpg"
         }
       ]
     }
@@ -286,7 +286,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Plan your always-on creator programme",

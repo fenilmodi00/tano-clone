@@ -89,7 +89,7 @@ export function useExperiments(): (() => void) | void {
         runner,
         fields: Array.from(runner.children).filter(
           (child): child is HTMLElement =>
-            child instanceof HTMLElement && child.classList.contains("tano-body-sm"),
+            child instanceof HTMLElement && child.classList.contains("body-sm"),
         ),
         rate: runner.querySelector<HTMLElement>(".hp-xl-rate"),
         bar: runner.querySelector<HTMLElement>(".hp-xl-bar"),

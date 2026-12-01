@@ -37,10 +37,10 @@ import { chromium } from "playwright";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { ROUTES } from "../src/content/routes.ts";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..");
-const ROUTES_FILE = path.join(ROOT, "docs/research/tano/routes.json");
 const VIEWPORTS = [
   { name: "1568x829", width: 1568, height: 829 },
   { name: "390x844", width: 390, height: 844 },
@@ -49,10 +49,10 @@ const HASH_ROUTE = "/guides#link-cards-gh-muse";
 const PRIORITY_GROUPS = {
   compare: [
     "/compare",
-    "/compare/agentio-vs-tano",
-    "/compare/grin-vs-tano",
-    "/compare/ltk-vs-tano",
-    "/compare/shopmy-vs-tano",
+    "/compare/agentio-vs-kaplun",
+    "/compare/grin-vs-kaplun",
+    "/compare/ltk-vs-kaplun",
+    "/compare/shopmy-vs-kaplun",
   ],
   guides: ["/guides"],
   useCases: ["/use-cases/creative-velocity", "/use-cases/drive-revenue"],
@@ -68,7 +68,7 @@ const HISTORY_STEPS = [
   { kind: "back", route: "/compare", name: "back-compare" },
   { kind: "back", route: "/guides", name: "back-guides" },
   { kind: "forward", route: "/compare", name: "forward-compare" },
-  { kind: "direct", route: "/compare/grin-vs-tano", name: "direct-compare-grin" },
+  { kind: "direct", route: "/compare/grin-vs-kaplun", name: "direct-compare-grin" },
   { kind: "direct", route: "/talk-to-us", name: "direct-talk-to-us" },
   { kind: "direct", route: "/privacy-policy", name: "direct-privacy-policy" },
 ];
@@ -210,10 +210,7 @@ async function waitForServer(base, timeoutMs) {
 }
 
 async function loadRoutes() {
-  const raw = JSON.parse(await fs.readFile(ROUTES_FILE, "utf8"));
-  const routes = raw.map((entry) =>
-    typeof entry === "string" ? { route: entry, slug: slugify(entry) } : entry,
-  );
+  const routes = ROUTES.map((entry) => ({ route: entry.path, slug: entry.slug }));
   if (!opts.only) return routes;
   return routes.filter((entry) => opts.only.some((needle) => entry.route.includes(needle)));
 }
@@ -236,14 +233,14 @@ function measurePage(args) {
   const main = document.querySelector("main");
 
   // ---- colour parsing through a canvas resolves oklab()/color(srgb ...) ----
-  const canvas = (window.__tanoAuditCanvas ||= (() => {
+  const canvas = (window.__kaplunAuditCanvas ||= (() => {
     const element = document.createElement("canvas");
     element.width = 1;
     element.height = 1;
     return element;
   })());
   const ctx = canvas.getContext("2d", { willReadFrequently: true });
-  const colourCache = (window.__tanoAuditColourCache ||= new Map());
+  const colourCache = (window.__kaplunAuditColourCache ||= new Map());
   const parseColour = (value) => {
     if (colourCache.has(value)) return colourCache.get(value);
     ctx.clearRect(0, 0, 1, 1);
@@ -1967,7 +1964,7 @@ function buildReport(payload) {
   );
   lines.push("");
   lines.push("```sh");
-  lines.push(`cd /home/boxd/tano-clone`);
+  lines.push(`cd "$(git rev-parse --show-toplevel)"`);
   lines.push(
     `node scripts/audit-visibility-theme.mjs --base ${payload.base}` +
       (payload.label ? ` --label ${payload.label}` : ""),
@@ -2200,7 +2197,7 @@ function buildReport(payload) {
   lines.push("## Method and exact selectors");
   lines.push("");
   lines.push(
-    "- **Route set**: all 44 entries in `docs/research/tano/routes.json`, at 1568×829 and 390×844. Every route is loaded fresh and navigated to from `/` through a real internal anchor when present; routes with no in-page anchor are recorded as skipped for the SPA pass and remain covered by their direct-load job.",
+    "- **Route set**: all 44 entries in `src/content/routes.ts`, at 1568×829 and 390×844. Every route is loaded fresh and navigated to from `/` through a real internal anchor when present; routes with no in-page anchor are recorded as skipped for the SPA pass and remain covered by their direct-load job.",
   );
   lines.push(
     "- **Scroll states**: `scrollY = 0`, `0.25`, `0.5`, `0.75` and `1.0` of `document.documentElement.scrollHeight - innerHeight`, applied with `window.scrollTo({behavior:'instant'})`.",

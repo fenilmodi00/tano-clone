@@ -4,8 +4,8 @@ import Link from "next/link";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
-export const CONSENT_STORAGE_KEY = "tano-consent";
-export const CONSENT_OPEN_EVENT = "tano-consent-open";
+export const CONSENT_STORAGE_KEY = "consent";
+export const CONSENT_OPEN_EVENT = "consent-open";
 
 type ConsentChoice = "accepted" | "rejected";
 type Phase = "open" | "closing";
@@ -30,7 +30,7 @@ function writeConsent(choice: ConsentChoice) {
 /**
  * Cookie consent banner, ported from the source `.wire-consent` client
  * component. It only renders after hydration, and only while no choice has
- * been stored. "Cookie settings" in the footer (or a `tano-consent-open`
+ * been stored. "Cookie settings" in the footer (or a `consent-open`
  * window event) brings it back.
  */
 export function ConsentBanner() {
@@ -121,7 +121,7 @@ export function ConsentBanner() {
       role="region"
       tabIndex={-1}
     >
-      <p className="wire-consent-copy tano-body-sm">
+      <p className="wire-consent-copy body-sm">
         We use cookies to understand how our site is used and to improve our marketing. Read our{" "}
         <Link className="wire-contact-link" href="/privacy-policy">
           privacy policy
@@ -130,30 +130,30 @@ export function ConsentBanner() {
       </p>
       <div className="wire-consent-actions">
         <button
-          className="tano-button"
+          className="button"
           data-material="surface"
           data-size="md"
           data-variant="secondary"
           onClick={() => decide("rejected")}
           type="button"
         >
-          <span aria-hidden="true" className="tano-button__glow" />
-          <span aria-hidden="true" className="tano-button__edge" />
-          <span aria-hidden="true" className="tano-button__fill" />
-          <span className="tano-button__label">Reject</span>
+          <span aria-hidden="true" className="button__glow" />
+          <span aria-hidden="true" className="button__edge" />
+          <span aria-hidden="true" className="button__fill" />
+          <span className="button__label">Reject</span>
         </button>
         <button
-          className="tano-button"
+          className="button"
           data-material="surface"
           data-size="md"
           data-variant="secondary"
           onClick={() => decide("accepted")}
           type="button"
         >
-          <span aria-hidden="true" className="tano-button__glow" />
-          <span aria-hidden="true" className="tano-button__edge" />
-          <span aria-hidden="true" className="tano-button__fill" />
-          <span className="tano-button__label">Accept</span>
+          <span aria-hidden="true" className="button__glow" />
+          <span aria-hidden="true" className="button__edge" />
+          <span aria-hidden="true" className="button__fill" />
+          <span className="button__label">Accept</span>
         </button>
       </div>
     </div>

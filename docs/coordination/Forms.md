@@ -4,18 +4,18 @@ Status: **complete** (validation, local success, drawer-form attachment, mobile 
 
 ## Files
 
-- `src/components/sites/tano/forms/forms.tsx` — shared validation (source rules, work-email/public-domain list, URL normaliser, error order), success copy, `TANO_DRAWER_OPEN_EVENT`.
-- `src/components/sites/tano/motion/use-forms.ts` — DOM enhancement for every `.wire-contact-form` and `.hp-cl-form`; two-step talk flow; Back button; inline errors/focus; submitting/sent states; creator signup; mobile menu trap/inert/Escape/stagger; `tano:drawer-open` listener + MutationObserver.
-- `src/styles/tano/forms.css` — local success panels, error/focus polish, menu layering/focus.
+- `src/lib/forms.ts` — shared validation (source rules, work-email/public-domain list, URL normaliser, error order), success copy, `DRAWER_OPEN_EVENT`.
+- `src/app/_runtime/forms-runtime.ts` — DOM enhancement for every `.wire-contact-form` and `.hp-cl-form`; two-step talk flow; Back button; inline errors/focus; submitting/sent states; creator signup; mobile menu trap/inert/Escape/stagger; `app:drawer-open` listener + MutationObserver.
+- `src/styles/forms.css` — local success panels, error/focus polish, menu layering/focus.
 - `docs/coordination/Forms/` — screenshots (01–11).
 
-Source evidence: `docs/research/tano/interactions/shots/forms*`, `mobile-nav/`, `docs/research/tano/{talk-to-us,for-creators}/page.html`, bundle validation strings (`js/0xfhbjw8jumf0.js`, `js/3wa99p2ledxp-.js`), `/api/contact` + `/api/creator-signup` schemas in `~/tano/openapi.json`, and `docs/research/tano/motion/inventory.md` (§ drawer/menu timings).
+Source evidence: `docs/research/source/interactions/shots/forms/`, `docs/research/source/interactions/shots/forms-mobile/`, `docs/research/source/interactions/shots/mobile-nav/`, `docs/research/source/{talk-to-us,for-creators}/page.html`, validation strings and `PATCH /api/contact-update` + `/api/creator-signup` request schemas recorded in `docs/research/source/interactions/report.md` and `docs/research/source/interactions/states.json`, and `docs/research/source/motion/inventory.md` (§ drawer/menu timings).
 
 ## Contract exposed
 
-- Custom event: **`tano:drawer-open`**, dispatched on `document` with `{ detail: { dialog } }`. My runtime also watches dialog insertion, `open`, and `data-phase` via MutationObserver, so the event is a fast path, not a requirement.
+- Custom event: **`app:drawer-open`**, dispatched on `document` with `{ detail: { dialog } }`. My runtime also watches dialog insertion, `open`, and `data-phase` via MutationObserver, so the event is a fast path, not a requirement.
 - Any `<form class="wire-contact-form">` is enhanced in place (11 fields + consent); any `<form class="hp-cl-form">` gets creator validation. Already-bound forms are skipped (WeakMap).
-- Drawer shell/open-close/focus trap/scroll lock/400 ms close remain **ConsentDrawer’s** (`shell/site-drawer.tsx`); Forms only enhances `#tano-drawer-form` when its content mounts. No second dialog or navigation interception here.
+- Drawer shell/open-close/focus trap/scroll lock/400 ms close remain **ConsentDrawer’s** (`src/components/layout/mobile-nav.tsx`); Forms only enhances `#drawer-form` when its content mounts. No second dialog or navigation interception here.
 - Success is local only. Talk success panel: `.wire-contact-success` inside the form’s card; creator status: `.hp-cl-status` + `.wire-forms-demo-note`.
 
 ## Behaviour
@@ -38,7 +38,7 @@ Source evidence: `docs/research/tano/interactions/shots/forms*`, `mobile-nav/`, 
 | Menu 390 closed | panel inert/aria-hidden/visibility hidden; body overflow `""`; page width 390 |
 | Menu 390 open | panel `0,0,390,844`; body `hidden`; `main` inert; first focus “Drive Revenue”; delays `.09s`/`.405s`; z 55 chrome 60 |
 | Menu trap | Tab from last link → toggle (“Close menu”); Escape → closed, focus toggle, body overflow restored |
-| Drawer form | `data-phase=open`, `#tano-drawer-form` bound, focus Close; empty step 2 lists 8 errors; Escape → `closing` (open still true at 150 ms) → `closed` after 400 ms, focus back on “Get started”; no requests |
+| Drawer form | `data-phase=open`, `#drawer-form` bound, focus Close; empty step 2 lists 8 errors; Escape → `closing` (open still true at 150 ms) → `closed` after 400 ms, focus back on “Get started”; no requests |
 | Console | no Forms-related console/page errors in the above runs |
 
 Screenshots: `Forms/01-talk-default.png`, `02-talk-errors.png`, `03-talk-step2.png`, `04-talk-success.png`, `05-creator-error.png`, `06-creator-success.png`, `07-drawer-success.png`, `08-menu-closed-390.png`, `09-menu-open-390.png`, `10-menu-closed-after-escape-390.png`, `11-talk-errors-390.png`.

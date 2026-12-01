@@ -2,7 +2,7 @@ import { BandHeading } from "@/components/sections/band-heading"
 import { LegalHero, LegalLayout, LegalRail } from "@/components/sections/legal-shell"
 import { ButtonLink } from "@/components/ui/button"
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -32,31 +32,31 @@ export function CapturedBody() {
               className="wire-legal-section"
               id="turning-influencer-ambassadors-into-a-revenue-machine-lessons-from-runna"
             >
-              <h2 className="tano-display-xs">
+              <h2 className="display-xs">
                 Turning influencer ambassadors into a revenue machine — lessons from Runna.
               </h2>
               <div className="wire-article-prose">
-                <p className="tano-body-para-md wire-ink-soft">
+                <p className="body-para-md wire-ink-soft">
                   <strong>Webinar complete</strong> · Wed, Aug 13 · 3pm BST
                 </p>
-                <ul className="wire-legal-list tano-body-para-md wire-ink-soft">
+                <ul className="wire-legal-list body-para-md wire-ink-soft">
                   <li>
                     <strong>Caitlin Buckley</strong>, Head of Ambassadors, Runna
                   </li>
                   <li>
-                    <strong>Will Caplan</strong>, CEO &amp; Co-founder, Tano
+                    <strong>Will Caplan</strong>, CEO &amp; Co-founder, Kaplun
                   </li>
                 </ul>
-                <h3 className="tano-heading-sm">
+                <h3 className="heading-sm">
                   How Runna's ambassador team scaled to a 9-figure exit.
                 </h3>
-                <p className="tano-body-para-md wire-ink-soft">
+                <p className="body-para-md wire-ink-soft">
                   Runna was acquired by Strava in June 2025 for a nine-figure sum. Caitlin's
                   ambassador team played a pivotal role — scaling to hundreds of active ambassadors
                   generating significant, directly attributable revenue.
                 </p>
-                <h3 className="tano-heading-sm">What we covered</h3>
-                <ul className="wire-legal-list tano-body-para-md wire-ink-soft">
+                <h3 className="heading-sm">What we covered</h3>
+                <ul className="wire-legal-list body-para-md wire-ink-soft">
                   <li>How to recruit top ambassadors</li>
                   <li>How to incentivise them</li>
                   <li>The best tech stack to use</li>
@@ -65,7 +65,7 @@ export function CapturedBody() {
               </div>
             </section>
       </LegalLayout>
-      <section className="hp-band tano" data-ground="dark" data-padding="xl">
+      <section className="hp-band page-scope" data-ground="dark" data-padding="xl">
         <div className="hp-container">
           <BandHeading
             actions={

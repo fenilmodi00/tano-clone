@@ -1,7 +1,7 @@
 # UseCaseProcess — use-case pitch-deck scene animation
 
-Owner: PageFamilies/UseCaseProcess. Files: `src/components/sites/tano/pages/behaviours.tsx`,
-`src/components/sites/tano/motion/use-page-family.ts`, `src/styles/tano/pages.css`,
+Owner: PageFamilies/UseCaseProcess. Files: `src/app/_runtime/page-behaviours.tsx`,
+`src/app/_runtime/use-page-behaviours.ts`, `src/styles/design-system.css`,
 `docs/coordination/UseCaseProcess.md`. Dev server for verification: `http://127.0.0.1:3000`
 (the 3100 instance was replaced; 3000 serves the current dev build).
 
@@ -10,7 +10,7 @@ Owner: PageFamilies/UseCaseProcess. Files: `src/components/sites/tano/pages/beha
 On `/use-cases/drive-revenue` the `.hp-uc-process` deck matched source step state
 (`data-state=live/idle`, `--hp-steps-active`, active `.hp-pp-slide`) but the scene was frozen:
 source rendered `.hp-pp-scene[data-running="true"]`, local had no `data-running`. Source CSS
-`src/styles/tano/source.css`:
+`src/styles/design-system.css`:
 
 ```css
 .hp-pp-scene:not([data-running]) * { animation-play-state: paused !important }
@@ -18,7 +18,7 @@ source rendered `.hp-pp-scene[data-running="true"]`, local had no `data-running`
 
 Same player on `/use-cases/creative-velocity`; both were inert.
 
-## Source contract (frozen bundle `/home/boxd/tano/js/3wa99p2ledxp-.js`, module 20541)
+## Source contract (frozen source bundle recorded in `docs/research/source/motion/js-orchestration.md`, module 20541)
 
 `ProcessPlayer` renders `ProcessScene` with `running: !!current && running` and
 `reduced`, and `ProcessScene` maps them to attributes:
@@ -35,7 +35,7 @@ jsx("div", { className: "hp-pp-scene", "data-reduced": reduced || void 0,
 - Frame carries `data-room` on desktop (window/print room-making animation). Not reproduced
   locally; pre-existing replica gap, noted below.
 
-## Patch (`pages/behaviours.tsx`, `setupPitchDeck`)
+## Patch (`src/app/_runtime/page-behaviours.tsx`, `setupPitchDeck`)
 
 Kept the existing minimal attr sync and closed three gaps:
 
@@ -71,13 +71,14 @@ Source vs local, both routes, no console errors or page errors in any run.
 | both | offscreen | no `data-running`, fill `data-paused=true`, play label stays Pause | same at scroll 4000 and 0 |
 | both | reduced motion | `data-reduced="true"`, no `data-running`, step stays 0 after 12 s, score animation `none`, fill `animation:none` full width, label Play | identical attributes/state on both routes |
 
-JSON captures: `/tmp/cap-{drive-revenue,creative-velocity}-{source,local}-final.json` (normal
-run); the reduced-motion run wrote `/tmp/cap-*-local.json`.
+JSON captures live in a throwaway harness (not committed):
+`cap-{drive-revenue,creative-velocity}-{source,local}-final.json` (normal run);
+the reduced-motion run wrote `cap-*-local.json`.
 
 Route change: clicking `a[href="/use-cases/creative-velocity"]` then back remounted
-`PageRuntime` (`runtime.tsx` keys page hooks by `usePathname`), so `usePageFamily` re-runs
-`mountPageFamilies` against the new DOM; no extra route listener was needed in
-`use-page-family.ts` (left unchanged). Each new deck entered at frame 0 with
+`PageEffects` (`page-effects.tsx` keys page hooks by `usePathname`), so `usePageBehaviours`
+re-runs `mountPageBehaviours` against the new DOM; no extra route listener was needed in
+`use-page-behaviours.ts` (left unchanged). Each new deck entered at frame 0 with
 `data-running=true`, and the 11.6 s timer advanced to step 1 after navigation (measured
 `step: 1` at +12 s). No console errors.
 

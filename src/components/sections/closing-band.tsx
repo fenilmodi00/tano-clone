@@ -25,8 +25,8 @@ const cacTrendPath =
  */
 export function ClosingBand({ lines, body, cta }: ClosingBandProps) {
   const uid = useId().replaceAll(":", "");
-  const glyphIdA = `tano-glyph-spectrum-${uid}-a`;
-  const glyphIdB = `tano-glyph-spectrum-${uid}-b`;
+  const glyphIdA = `glyph-spectrum-${uid}-a`;
+  const glyphIdB = `glyph-spectrum-${uid}-b`;
   const metricId = `hp-camp-metric-${uid}`;
 
   return (
@@ -65,7 +65,7 @@ export function ClosingBand({ lines, body, cta }: ClosingBandProps) {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-123.jpg"
+                    src="/sites/kaplun/images/kaplun-123.jpg"
                     loading="lazy"
                   />
                 </span>
@@ -147,7 +147,7 @@ export function ClosingBand({ lines, body, cta }: ClosingBandProps) {
                       height={72}
                       decoding="async"
                       style={{ color: "transparent" }}
-                      src="/sites/tano/images/tano-94.jpg"
+                      src="/sites/kaplun/images/kaplun-94.jpg"
                       loading="lazy"
                     />
                   </span>
@@ -205,7 +205,7 @@ export function ClosingBand({ lines, body, cta }: ClosingBandProps) {
                         height={48}
                         decoding="async"
                         style={{ color: "transparent" }}
-                        src="/sites/tano/images/tano-94.jpg"
+                        src="/sites/kaplun/images/kaplun-94.jpg"
                         loading="lazy"
                       />
                     </span>
@@ -307,12 +307,12 @@ export function ClosingBand({ lines, body, cta }: ClosingBandProps) {
           </div>
         </ClosingCardDeck>
         <div className="hp-closing-copy">
-          <h2 className="hp-closing-title tano-display-sm" id="closing-title">
+          <h2 className="hp-closing-title display-sm" id="closing-title">
             {lines.map((line) => (
               <span key={line}>{line}</span>
             ))}
           </h2>
-          <p className="hp-sub tano-body-para-md">{body}</p>
+          <p className="hp-sub body-para-md">{body}</p>
           <div className="hp-band-actions">
             <ButtonLink href={cta.href} label={cta.label} />
           </div>

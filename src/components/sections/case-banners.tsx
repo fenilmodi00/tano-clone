@@ -62,7 +62,7 @@ export function CaseBannerDeck({ items, startIndex = 0 }: CaseBannerDeckProps) {
                 </span>
                 <div className="wire-case-copy">
                   {item.meta ? (
-                    <p className="wire-resource-meta tano-body-mono-xs">{item.meta}</p>
+                    <p className="wire-resource-meta body-mono-xs">{item.meta}</p>
                   ) : null}
                   {item.mark ? (
                     <span
@@ -80,7 +80,7 @@ export function CaseBannerDeck({ items, startIndex = 0 }: CaseBannerDeckProps) {
                       }
                     />
                   ) : null}
-                  <Heading className="tano-heading-lg wire-case-title">
+                  <Heading className="heading-lg wire-case-title">
                     <Link className="wire-case-link" href={item.href}>
                       {item.title}
                     </Link>
@@ -103,35 +103,32 @@ export function CaseBannerDeck({ items, startIndex = 0 }: CaseBannerDeckProps) {
                         >
                           <span aria-hidden="true" className="wire-case-stat-rule" />
                           <div className="wire-case-stat-figure">
-                            <p className="tano-heading-md">
+                            <p className="heading-md">
                               <span>
                                 <span aria-hidden="true">{stat.value}</span>
                                 <span className="wire-visually-hidden">{stat.value}</span>
                               </span>
                             </p>
-                            <p className="tano-body-sm wire-ink-soft">{stat.caption}</p>
+                            <p className="body-sm wire-ink-soft">{stat.caption}</p>
                           </div>
                         </div>
                       ))}
                     </div>
                   ) : null}
                   <div className="wire-case-foot">
-                    <p className="tano-body-md wire-ink-soft">{item.foot}</p>
+                    <p className="body-md wire-ink-soft">{item.foot}</p>
                     <span
-                      className="tano-button wire-case-action"
+                      className="button wire-case-action"
                       data-variant="primary"
                       data-size="md"
                       data-material="surface"
                     >
-                      <span className="tano-button__glow" aria-hidden="true" />
-                      <span className="tano-button__edge" aria-hidden="true" />
-                      <span className="tano-button__fill" aria-hidden="true" />
-                      <span className="tano-button__label">
+                      <span className="button__glow" aria-hidden="true" />
+                      <span className="button__edge" aria-hidden="true" />
+                      <span className="button__fill" aria-hidden="true" />
+                      <span className="button__label">
                         {item.actionLabel ?? "Read the case study"}
-                        <span
-                          className="tano-button__icon tano-button__icon--chevron"
-                          aria-hidden="true"
-                        >
+                        <span className="button__icon button__icon--chevron" aria-hidden="true">
                           <svg
                             aria-hidden="true"
                             fill="none"

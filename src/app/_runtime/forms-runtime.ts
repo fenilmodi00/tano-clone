@@ -10,6 +10,7 @@ import {
   TALK_SENT_HEADING,
   TALK_SENT_NOTE,
   DRAWER_OPEN_EVENT,
+  MOBILE_MENU_ID,
   errorsForStep,
   firstErrorField,
   isEmail,
@@ -97,16 +98,16 @@ function clearAllTalkErrors(form: HTMLFormElement) {
 function makeBackButton(onBack: () => void): HTMLButtonElement {
   const button = document.createElement("button");
   button.type = "button";
-  button.className = "tano-button rv-in";
+  button.className = "button rv-in";
   button.dataset.variant = "secondary";
   button.dataset.size = "md";
   button.dataset.material = "surface";
   button.dataset.formsBack = "";
   button.innerHTML = [
-    '<span class="tano-button__glow" aria-hidden="true"></span>',
-    '<span class="tano-button__edge" aria-hidden="true"></span>',
-    '<span class="tano-button__fill" aria-hidden="true"></span>',
-    '<span class="tano-button__label">Back</span>',
+    '<span class="button__glow" aria-hidden="true"></span>',
+    '<span class="button__edge" aria-hidden="true"></span>',
+    '<span class="button__fill" aria-hidden="true"></span>',
+    '<span class="button__label">Back</span>',
   ].join("");
   button.addEventListener("click", onBack);
   return button;
@@ -131,13 +132,13 @@ function showTalkSuccess(
   panel.style.outline = "none";
   panel.setAttribute("role", "status");
   const heading = document.createElement("h2");
-  heading.className = "tano-heading-sm rv-in";
+  heading.className = "heading-sm rv-in";
   heading.textContent = TALK_SENT_HEADING;
   const body = document.createElement("p");
-  body.className = "tano-body-md rv-in";
+  body.className = "body-md rv-in";
   body.textContent = TALK_SENT_BODY;
   const note = document.createElement("p");
-  note.className = "tano-body-sm wire-ink-soft rv-in";
+  note.className = "body-sm wire-ink-soft rv-in";
   note.textContent = TALK_SENT_NOTE;
   panel.append(heading, body, note);
   (card ?? form.parentElement)?.append(panel);
@@ -169,7 +170,7 @@ function enhanceTalkForm(form: HTMLFormElement): Cleanup {
   const submit = (): HTMLButtonElement | null =>
     form.querySelector<HTMLButtonElement>('.wire-contact-submit button[type="submit"]');
   const labelTextNode = (): Text | null => {
-    const label = form.querySelector<HTMLElement>(".wire-contact-submit .tano-button__label");
+    const label = form.querySelector<HTMLElement>(".wire-contact-submit .button__label");
     if (!label) return null;
     return (
       [...label.childNodes].find((node): node is Text => node.nodeType === Node.TEXT_NODE) ?? null
@@ -485,9 +486,9 @@ function scanForms(root: ParentNode, track?: (cleanup: Cleanup) => void) {
 }
 
 function setupMobileMenu(): Cleanup {
-  const panel = document.querySelector<HTMLElement>("#tano-mobile-menu");
+  const panel = document.querySelector<HTMLElement>(`#${MOBILE_MENU_ID}`);
   const toggle = document.querySelector<HTMLButtonElement>(
-    'button[aria-controls="tano-mobile-menu"]',
+    `button[aria-controls="${MOBILE_MENU_ID}"]`,
   );
   if (!panel) return () => {};
 
@@ -561,7 +562,7 @@ function setupMobileMenu(): Cleanup {
   };
 
   const inertOutside = () => {
-    const root = document.querySelector<HTMLElement>(".tano") ?? document.body;
+    const root = document.querySelector<HTMLElement>(".page-scope") ?? document.body;
     const chrome =
       panel.closest<HTMLElement>(".wire-chrome") ??
       document.querySelector<HTMLElement>(".wire-chrome");

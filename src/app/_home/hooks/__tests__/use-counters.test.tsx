@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { useCounters } from "../use-counters";
 
-const STORAGE_KEY = "tano:hero-counters";
+const STORAGE_KEY = "hero-counters";
 const COPIES = 3;
 
 type StatPair = readonly [value: string, label: string];
@@ -73,8 +73,8 @@ function createStorage(): Storage {
 function mountStrip() {
   const stat = ([value, label]: StatPair) =>
     `<span class="hp-hero-stat">` +
-    `<span class="hp-loop-stat-chip hp-hero-stat-chip tano-body-xs">${value}</span>` +
-    `<span class="hp-loop-stat-label tano-body-mono-xs">${label}</span>` +
+    `<span class="hp-loop-stat-chip hp-hero-stat-chip body-xs">${value}</span>` +
+    `<span class="hp-loop-stat-label body-mono-xs">${label}</span>` +
     `</span>`;
   const run = `<div class="hp-hero-strip-run">${STATS.map((pair) => stat(pair)).join("")}</div>`;
   document.body.innerHTML = `<div class="hp-hero-strip" role="group">${run.repeat(COPIES)}</div>`;

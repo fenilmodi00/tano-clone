@@ -1,7 +1,7 @@
 /**
- * Nav cartwheel, ported from the live Tano bundle.
+ * Nav cartwheel, ported from the live Kaplun bundle.
  *
- * While the bar seeds and expands, the hidden square holds a cartwheel Tano
+ * While the bar seeds and expands, the hidden square holds a cartwheel Kaplun
  * mark instead of the flat glyph. The mark is rebuilt each frame from the
  * glyph outline: roll physics drive a drive/turn state, `flexMark` bends the
  * outline, and the resulting path is rotated with the bar's travel easing.

@@ -14,6 +14,7 @@ export type RouteFamily =
   | "legal"
   | "news-article"
   | "news-index"
+  | "partners"
   | "playbook"
   | "playbooks-index"
   | "use-case"
@@ -32,39 +33,39 @@ export const ROUTES = [
     path: "/",
     slug: "home",
     family: "home",
-    title: "Tano — The Creator Advertising Platform",
+    title: "Kaplun — The Creator Advertising Platform",
     description:
-      "Tano runs creator programmes for consumer brands like a performance channel: sourcing, outreach, gifting, payment and reporting, all handled for you.",
+      "Kaplun runs creator programmes for consumer brands like a performance channel: sourcing, outreach, gifting, payment and reporting, all handled for you.",
   },
   {
     path: "/careers",
     slug: "careers",
     family: "careers-index",
-    title: "Careers at Tano: engineering and creator growth roles | Tano",
+    title: "Careers at Kaplun: engineering and creator growth roles | Kaplun",
     description:
-      "Join Tano. We build AI agents that run influencer marketing end-to-end for global consumer brands. See open engineering and creator roles in London.",
+      "Join Kaplun. We build AI agents that run influencer marketing end-to-end for global consumer brands. See open engineering and creator roles in London.",
   },
   {
     path: "/careers/product-engineer",
     slug: "careers-product-engineer",
     family: "career-role",
-    title: "Product Engineer | Tano Careers | Tano",
+    title: "Product Engineer | Kaplun Careers | Kaplun",
     description:
-      "Product Engineer at Tano, in person in central London: own the agent that runs influencer marketing end-to-end, in production, for paying brands.",
+      "Product Engineer at Kaplun, in person in central London: own the agent that runs influencer marketing end-to-end, in production, for paying brands.",
   },
   {
     path: "/careers/product-security-engineer",
     slug: "careers-product-security-engineer",
     family: "career-role",
-    title: "Product Security Engineer | Tano Careers | Tano",
+    title: "Product Security Engineer | Kaplun Careers | Kaplun",
     description:
-      "Product Security Engineer at Tano, in person in central London: own security for agents that talk to tens of thousands of people and spend live brand budgets.",
+      "Product Security Engineer at Kaplun, in person in central London: own security for agents that talk to tens of thousands of people and spend live brand budgets.",
   },
   {
     path: "/careers/senior-account-manager",
     slug: "careers-senior-account-manager",
     family: "career-role",
-    title: "Senior Account Manager, Creator Growth | Tano Careers | Tano",
+    title: "Senior Account Manager, Creator Growth | Kaplun Careers | Kaplun",
     description:
       "Own a portfolio of creator programmes as growth channels in their own right: part strategist, part operator, part account manager, with agentic AI doing the work that used to need a team.",
   },
@@ -72,31 +73,31 @@ export const ROUTES = [
     path: "/case-studies",
     slug: "case-studies",
     family: "case-studies-index",
-    title: "Case Studies | Tano",
+    title: "Case Studies | Kaplun",
     description:
-      "Consumer brands across the US, the UK and EMEA run their creator programmes with Tano, and have the numbers to show for it.",
+      "Consumer brands across the US, the UK and EMEA run their creator programmes with Kaplun, and have the numbers to show for it.",
   },
   {
     path: "/case-studies/bloom-and-wild",
     slug: "case-studies-bloom-and-wild",
     family: "case-study",
-    title: "Bloom & Wild: Creator Acquisition Case Study | Tano",
+    title: "Bloom & Wild: Creator Acquisition Case Study | Kaplun",
     description:
-      "How Bloom & Wild drives monthly revenue through creator partnerships across brands and markets with Tano.",
+      "How Bloom & Wild drives monthly revenue through creator partnerships across brands and markets with Kaplun.",
   },
   {
     path: "/case-studies/hellofresh",
     slug: "case-studies-hellofresh",
     family: "case-study",
-    title: "HelloFresh Case Study | Tano",
+    title: "HelloFresh Case Study | Kaplun",
     description:
-      "How HelloFresh lifted conversion rate by 93% with a hybrid creator model run by Tano, without adding manual work.",
+      "How HelloFresh lifted conversion rate by 93% with a hybrid creator model run by Kaplun, without adding manual work.",
   },
   {
     path: "/case-studies/papier",
     slug: "case-studies-papier",
     family: "case-study",
-    title: "Papier: 22% Lower CPA, 34% Higher ROAS With Creators | Tano",
+    title: "Papier: 22% Lower CPA, 34% Higher ROAS With Creators | Kaplun",
     description:
       "How Papier cut CPA by 22% and lifted ROAS by 34% with seeded creator Partnership Ads, while affiliate revenue covers platform costs.",
   },
@@ -104,63 +105,63 @@ export const ROUTES = [
     path: "/case-studies/skin-and-me",
     slug: "case-studies-skin-and-me",
     family: "case-study",
-    title: "Skin+Me: Creator-Led Customer Acquisition | Tano",
+    title: "Skin+Me: Creator-Led Customer Acquisition | Kaplun",
     description:
-      "How Skin+Me finds overlooked creators and turns partnerships into customer acquisition with Tano, giving its team more time for personal relationships.",
+      "How Skin+Me finds overlooked creators and turns partnerships into customer acquisition with Kaplun, giving its team more time for personal relationships.",
   },
   {
     path: "/compare",
     slug: "compare",
     family: "compare-index",
-    title: "Compare Tano With Creator Marketing Alternatives | Tano",
+    title: "Compare Kaplun With Creator Marketing Alternatives | Kaplun",
     description:
-      "Compare Tano with ShopMy, LTK, Agentio and GRIN: how each one runs creator marketing, for brands weighing up how to run their own creator programme.",
+      "Compare Kaplun with ShopMy, LTK, Agentio and GRIN: how each one runs creator marketing, for brands weighing up how to run their own creator programme.",
   },
   {
-    path: "/compare/agentio-vs-tano",
-    slug: "compare-agentio-vs-tano",
+    path: "/compare/agentio-vs-kaplun",
+    slug: "compare-agentio-vs-kaplun",
     family: "compare",
-    title: "Agentio vs Tano: Buy Creator Placements, or Build a Creator Programme? | Tano",
+    title: "Agentio vs Kaplun: Buy Creator Placements, or Build a Creator Programme? | Kaplun",
     description:
-      "Agentio automates the media buy: creator placements run as ads. Tano runs the programme: creators who stay with your brand. A placement or a relationship?",
+      "Agentio automates the media buy: creator placements run as ads. Kaplun runs the programme: creators who stay with your brand. A placement or a relationship?",
   },
   {
-    path: "/compare/grin-vs-tano",
-    slug: "compare-grin-vs-tano",
+    path: "/compare/grin-vs-kaplun",
+    slug: "compare-grin-vs-kaplun",
     family: "compare",
-    title: "GRIN vs Tano: Software You Run, or a Programme Run for You? | Tano",
+    title: "GRIN vs Kaplun: Software You Run, or a Programme Run for You? | Kaplun",
     description:
-      "GRIN is creator software your own team runs. Tano runs an always-on creator programme for you. Compare the models, pricing, AI agents and fit.",
+      "GRIN is creator software your own team runs. Kaplun runs an always-on creator programme for you. Compare the models, pricing, AI agents and fit.",
   },
   {
-    path: "/compare/ltk-vs-tano",
-    slug: "compare-ltk-vs-tano",
+    path: "/compare/ltk-vs-kaplun",
+    slug: "compare-ltk-vs-kaplun",
     family: "compare",
-    title: "LTK vs Tano: Marketplace Reach, or Your Own Creator Programme? | Tano",
+    title: "LTK vs Kaplun: Marketplace Reach, or Your Own Creator Programme? | Kaplun",
     description:
-      "LTK gives you reach into a creator shopping marketplace. Tano builds a creator programme that compounds on your own site. Plenty of brands run both.",
+      "LTK gives you reach into a creator shopping marketplace. Kaplun builds a creator programme that compounds on your own site. Plenty of brands run both.",
   },
   {
-    path: "/compare/shopmy-vs-tano",
-    slug: "compare-shopmy-vs-tano",
+    path: "/compare/shopmy-vs-kaplun",
+    slug: "compare-shopmy-vs-kaplun",
     family: "compare",
-    title: "ShopMy vs Tano: Creator Discovery or a Compounding Programme? | Tano",
+    title: "ShopMy vs Kaplun: Creator Discovery or a Compounding Programme? | Kaplun",
     description:
-      "ShopMy and Tano both help brands work with creators and drive affiliate sales, but they are built for different creator operating models. Compare the fit.",
+      "ShopMy and Kaplun both help brands work with creators and drive affiliate sales, but they are built for different creator operating models. Compare the fit.",
   },
   {
     path: "/for-creators",
     slug: "for-creators",
     family: "for-creators",
-    title: "For Creators | Tano",
+    title: "For Creators | Kaplun",
     description:
-      "Work with brands that fit your life. Clear briefs, real products, paid on time, and support from Tano’s strategists on every post.",
+      "Work with brands that fit your life. Clear briefs, real products, paid on time, and support from Kaplun’s strategists on every post.",
   },
   {
     path: "/guides",
     slug: "guides",
     family: "guides-index",
-    title: "Guides for Brands Running Creator Programmes | Tano",
+    title: "Guides for Brands Running Creator Programmes | Kaplun",
     description:
       "Practical guides for brands running a creator programme: agency or platform, scaling without hiring, and keeping your best creators posting.",
   },
@@ -168,7 +169,7 @@ export const ROUTES = [
     path: "/guides/creator-ads",
     slug: "guides-creator-ads",
     family: "guide",
-    title: "How to Run Creator Content as Ads | Tano",
+    title: "How to Run Creator Content as Ads | Kaplun",
     description:
       "How to run creator content as paid ads on Meta and TikTok: usage rights, Partnership Ads and Spark Ads codes, briefing creators, and a steady monthly supply.",
   },
@@ -176,7 +177,7 @@ export const ROUTES = [
     path: "/guides/creator-programme-cost",
     slug: "guides-creator-programme-cost",
     family: "guide",
-    title: "What Does a Creator Programme Cost? | Tano",
+    title: "What Does a Creator Programme Cost? | Kaplun",
     description:
       "What a creator programme costs in-house, through an agency or with a managed partner, and why the gap widens as you grow from 100 to 1,000 creators.",
   },
@@ -184,7 +185,7 @@ export const ROUTES = [
     path: "/guides/influencer-agency-or-platform",
     slug: "guides-influencer-agency-or-platform",
     family: "guide",
-    title: "Influencer Agency or Platform: Which Model Fits Your Brand? | Tano",
+    title: "Influencer Agency or Platform: Which Model Fits Your Brand? | Kaplun",
     description:
       "Growing a creator programme past what your team can run by hand? Compare platforms, agencies and creator programme partners on workload and cost.",
   },
@@ -192,7 +193,7 @@ export const ROUTES = [
     path: "/guides/keep-creators-long-term",
     slug: "guides-keep-creators-long-term",
     family: "guide",
-    title: "How to Keep Creators for the Long Term | Tano",
+    title: "How to Keep Creators for the Long Term | Kaplun",
     description:
       "Why creators drift away from brand programmes, why long-running creators are worth more than new ones, and how to keep more of them posting.",
   },
@@ -200,7 +201,7 @@ export const ROUTES = [
     path: "/guides/meta-creator-marketing-hub",
     slug: "guides-meta-creator-marketing-hub",
     family: "guide",
-    title: "Meta Creator Marketing Hub: Do You Still Need an Influencer Platform? | Tano",
+    title: "Meta Creator Marketing Hub: Do You Still Need an Influencer Platform? | Kaplun",
     description:
       "What Meta's free Creator Marketing Hub does, the two gaps it leaves (TikTok and YouTube, and running the programme), and when you still need a platform.",
   },
@@ -208,7 +209,7 @@ export const ROUTES = [
     path: "/guides/meta-muse-creator-marketing",
     slug: "guides-meta-muse-creator-marketing",
     family: "guide",
-    title: "What Is Meta Muse, and What Does It Mean for DTC Creator Marketing? | Tano",
+    title: "What Is Meta Muse, and What Does It Mean for DTC Creator Marketing? | Kaplun",
     description:
       "Meta Muse, Meta's personal AI agent, is now live in the UK. What it changes about shopping, and what it means for DTC brands and their creator programmes.",
   },
@@ -216,7 +217,7 @@ export const ROUTES = [
     path: "/guides/meta-muse-creators-brief",
     slug: "guides-meta-muse-creators-brief",
     family: "guide",
-    title: "What DTC Brands Should Tell Their Creators About Meta Muse | Tano",
+    title: "What DTC Brands Should Tell Their Creators About Meta Muse | Kaplun",
     description:
       "What Meta Muse means for creators, what DTC brands should tell them, how to label posts, and a ready-made brief and creator pack to send today.",
   },
@@ -224,7 +225,7 @@ export const ROUTES = [
     path: "/guides/meta-muse-nano-micro-creators",
     slug: "guides-meta-muse-nano-micro-creators",
     family: "guide",
-    title: "Do Follower Counts Matter on Meta Muse? A Guide for DTC Brands | Tano",
+    title: "Do Follower Counts Matter on Meta Muse? A Guide for DTC Brands | Kaplun",
     description:
       "What early evidence says about creator size on Meta Muse, and why DTC brands still gain from a broad base of nano and micro creators.",
   },
@@ -232,7 +233,7 @@ export const ROUTES = [
     path: "/guides/outgrown-influencer-agency",
     slug: "guides-outgrown-influencer-agency",
     family: "guide",
-    title: "Outgrown Your Influencer Agency? How to Choose Your Next One | Tano",
+    title: "Outgrown Your Influencer Agency? How to Choose Your Next One | Kaplun",
     description:
       "Why an influencer agency that suits you at 100 creators can struggle at 1,000, what to look for in your next one, and how to switch without losing your creators.",
   },
@@ -240,7 +241,7 @@ export const ROUTES = [
     path: "/guides/scale-creator-programme-without-headcount",
     slug: "guides-scale-creator-programme-without-headcount",
     family: "guide",
-    title: "How to Scale a Creator Programme Without Adding Headcount | Tano",
+    title: "How to Scale a Creator Programme Without Adding Headcount | Kaplun",
     description:
       "One person can look after about 100 creators. See where a creator programme's time goes and four ways to scale it past a few hundred without hiring.",
   },
@@ -248,15 +249,15 @@ export const ROUTES = [
     path: "/guides/trybe-alternatives",
     slug: "guides-trybe-alternatives",
     family: "guide",
-    title: "Trybe Alternatives: When DTC Brands Outgrow It and Where They Go | Tano",
+    title: "Trybe Alternatives: When DTC Brands Outgrow It and Where They Go | Kaplun",
     description:
-      "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Tano.",
+      "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Kaplun.",
   },
   {
     path: "/guides/ugc-ai-shopping-agents",
     slug: "guides-ugc-ai-shopping-agents",
     family: "guide",
-    title: "Is Your DTC Brand's UGC Ready for AI Shopping Agents Like Meta Muse? | Tano",
+    title: "Is Your DTC Brand's UGC Ready for AI Shopping Agents Like Meta Muse? | Kaplun",
     description:
       "DTC UGC that only runs as ads misses what Meta Muse works from: posts shoppers save. How to add organic creator posts, then amplify the winners.",
   },
@@ -264,7 +265,7 @@ export const ROUTES = [
     path: "/guides/usage-rights-pricing",
     slug: "guides-usage-rights-pricing",
     family: "guide",
-    title: "How to Price Whitelisting and Usage Rights Fees for Creators | Tano",
+    title: "How to Price Whitelisting and Usage Rights Fees for Creators | Kaplun",
     description:
       "How to price usage rights and whitelisting for a winning creator post: whether to license it, what you pay for, typical rates, product-paid creators and renewals.",
   },
@@ -272,7 +273,7 @@ export const ROUTES = [
     path: "/guides/win-on-meta-muse-with-creators",
     slug: "guides-win-on-meta-muse-with-creators",
     family: "guide",
-    title: "How DTC Brands Should Change Their Creator Programme for Meta Muse | Tano",
+    title: "How DTC Brands Should Change Their Creator Programme for Meta Muse | Kaplun",
     description:
       "Muse is live in the UK after early lessons in North America. Six changes for DTC brands, from always-on seeding to the product facts agents check.",
   },
@@ -280,23 +281,30 @@ export const ROUTES = [
     path: "/news",
     slug: "news",
     family: "news-index",
-    title: "News From Tano | Tano",
+    title: "News From Kaplun | Kaplun",
     description:
-      "Announcements from the Tano team, starting with our seed round led by Cherry Ventures.",
+      "Announcements from the Kaplun team, starting with our seed round led by Cherry Ventures.",
   },
   {
-    path: "/news/tano-raises-4m-seed-round",
-    slug: "news-tano-raises-4m-seed-round",
+    path: "/news/kaplun-raises-4m-seed-round",
+    slug: "news-kaplun-raises-4m-seed-round",
     family: "news-article",
-    title: "Tano Has Raised $5M to Make Creators a True Advertising Channel. | Tano",
+    title: "Kaplun Has Raised $5M to Make Creators a True Advertising Channel. | Kaplun",
     description:
-      "Tano has raised $4.8m, a $4M seed led by Cherry Ventures, to make creators a performance advertising channel brands can buy like Meta or Google ads.",
+      "Kaplun has raised $4.8m, a $4M seed led by Cherry Ventures, to make creators a performance advertising channel brands can buy like Meta or Google ads.",
+  },
+  {
+    path: "/partners",
+    slug: "partners",
+    family: "partners",
+    title: "Partners | Kaplun",
+    description: "Choose how you'd like to sign in to Kaplun.",
   },
   {
     path: "/playbooks",
     slug: "playbooks",
     family: "playbooks-index",
-    title: "Free creator marketing playbooks and AI frameworks | Tano",
+    title: "Free creator marketing playbooks and AI frameworks | Kaplun",
     description:
       "Free playbooks for brands running creator programmes: finding the creators who drive revenue, seeding and affiliate, and rebriefing creators for paid ads.",
   },
@@ -304,23 +312,23 @@ export const ROUTES = [
     path: "/playbooks/content-analysis-framework",
     slug: "playbooks-content-analysis-framework",
     family: "playbook",
-    title: "Free AI Content Analysis Framework | Tano",
+    title: "Free AI Content Analysis Framework | Kaplun",
     description:
-      "Use Claude Skills and Gemini to analyse your best-performing content in under an hour. Free AI Content Analysis Framework from Tano.",
+      "Use Claude Skills and Gemini to analyse your best-performing content in under an hour. Free AI Content Analysis Framework from Kaplun.",
   },
   {
     path: "/playbooks/creator-discovery",
     slug: "playbooks-creator-discovery",
     family: "playbook",
-    title: "Free Creator Discovery Guide | Tano",
+    title: "Free Creator Discovery Guide | Kaplun",
     description:
-      "Find the 3–5 creators who drive 80% of revenue. A free guide from Tano with a creator tiering framework, a sourcing checklist and a Bloom & Wild case study.",
+      "Find the 3–5 creators who drive 80% of revenue. A free guide from Kaplun with a creator tiering framework, a sourcing checklist and a Bloom & Wild case study.",
   },
   {
     path: "/playbooks/creator-partnership-ads",
     slug: "playbooks-creator-partnership-ads",
     family: "playbook",
-    title: "Free Creator Partnership Ads Playbook | Tano",
+    title: "Free Creator Partnership Ads Playbook | Kaplun",
     description:
       "The complete guide to creator partnership ads on Meta: choosing creators, briefing, pricing, reporting and timelines, plus a Bloom & Wild case study.",
   },
@@ -328,55 +336,55 @@ export const ROUTES = [
     path: "/playbooks/rebriefing",
     slug: "playbooks-rebriefing",
     family: "playbook",
-    title: "Free Rebriefing Playbook | Tano",
+    title: "Free Rebriefing Playbook | Kaplun",
     description:
-      "How to turn your best organic creators into a high-converting paid ads engine — without cold outreach, guesswork, or wasted spend. Free from Tano.",
+      "How to turn your best organic creators into a high-converting paid ads engine — without cold outreach, guesswork, or wasted spend. Free from Kaplun.",
   },
   {
     path: "/playbooks/self-funding-seeding-affiliate",
     slug: "playbooks-self-funding-seeding-affiliate",
     family: "playbook",
-    title: "Free Seeding → Affiliate Playbook | Tano",
+    title: "Free Seeding → Affiliate Playbook | Kaplun",
     description:
-      "How to build a creator programme that pays for itself — from gifting to affiliates to whitelisted ads. Free from Tano.",
+      "How to build a creator programme that pays for itself — from gifting to affiliates to whitelisted ads. Free from Kaplun.",
   },
   {
     path: "/privacy-policy",
     slug: "privacy-policy",
     family: "legal",
-    title: "Privacy Policy | Tano",
+    title: "Privacy Policy | Kaplun",
     description:
-      "How Tano collects, uses, shares and protects your personal data, and the choices you have about it.",
+      "How Kaplun collects, uses, shares and protects your personal data, and the choices you have about it.",
   },
   {
     path: "/talk-to-us",
     slug: "talk-to-us",
     family: "contact",
-    title: "Get Started | Tano",
+    title: "Get Started | Kaplun",
     description:
-      "Tell us about your brand and your goals, and we’ll show you what a creator programme run by Tano could do for you.",
+      "Tell us about your brand and your goals, and we’ll show you what a creator programme run by Kaplun could do for you.",
   },
   {
     path: "/use-cases/creative-velocity",
     slug: "use-cases-creative-velocity",
     family: "use-case",
-    title: "Creative Velocity: Creator Ads at Scale | Tano",
+    title: "Creative Velocity: Creator Ads at Scale | Kaplun",
     description:
-      "Ship hundreds of new creator ads a month. Tano sources creators, clears usage rights and surfaces the best-performing posts for your paid media.",
+      "Ship hundreds of new creator ads a month. Kaplun sources creators, clears usage rights and surfaces the best-performing posts for your paid media.",
   },
   {
     path: "/use-cases/drive-revenue",
     slug: "use-cases-drive-revenue",
     family: "use-case",
-    title: "Drive Revenue With Creators | Tano",
+    title: "Drive Revenue With Creators | Kaplun",
     description:
-      "Turn creators into a revenue channel. Tano recruits, gifts and rewards creators on performance, and tracks every first-time order to the post behind it.",
+      "Turn creators into a revenue channel. Kaplun recruits, gifts and rewards creators on performance, and tracks every first-time order to the post behind it.",
   },
   {
     path: "/webinars",
     slug: "webinars",
     family: "webinars",
-    title: "Webinars: lessons from creator programme operators | Tano",
+    title: "Webinars: lessons from creator programme operators | Kaplun",
     description:
       "Conversations with the marketers and founders building the most profitable creator programmes in consumer, including how Runna's ambassador team scaled.",
   },

@@ -25,7 +25,7 @@ type Cleanup = () => void;
 const REDUCED_QUERY = "(prefers-reduced-motion: reduce)";
 
 const FAQ_EMPTY_HTML =
-  '<p class="hp-faq-empty tano-body-md">No question matches that. <a class="hp-faq-empty-link" href="/talk-to-us">Ask the team</a></p>';
+  '<p class="hp-faq-empty body-md">No question matches that. <a class="hp-faq-empty-link" href="/talk-to-us">Ask the team</a></p>';
 const FAQ_CLEAR_HTML =
   '<button aria-label="Clear the search" class="hp-faq-search-clear" type="button"><svg viewBox="0 0 14 14" width="100%" height="100%" fill="none" aria-hidden="true" focusable="false"><path d="M8 1.5c0-.552285-.44772-1-1-1s-1 .447715-1 1V6H1.5c-.552285 0-1 .44772-1 1s.447715 1 1 1H6v4.5c0 .5523.44772 1 1 1s1-.4477 1-1V8h4.5c.5523 0 1-.44772 1-1s-.4477-1-1-1H8V1.5Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button>';
 const PLAY_GLYPH =

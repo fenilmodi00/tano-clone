@@ -28,13 +28,13 @@ export function ResourceHero({
     >
       <HeroGlow />
       <div className="wire-legal-hero-copy">
-        {eyebrow ? <p className="wire-resource-kicker tano-body-mono-sm">{eyebrow}</p> : null}
-        <h1 className="tano-display-md" id={id}>
+        {eyebrow ? <p className="wire-resource-kicker body-mono-sm">{eyebrow}</p> : null}
+        <h1 className="display-md" id={id}>
           {title}
         </h1>
         <div className="wire-legal-hero-measure">
           {paragraphs.map((paragraph) => (
-            <p className="tano-body-para-md wire-ink-soft" key={paragraph}>
+            <p className="body-para-md wire-ink-soft" key={paragraph}>
               {paragraph}
             </p>
           ))}

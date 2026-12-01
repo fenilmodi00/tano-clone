@@ -18,7 +18,7 @@ export function FaqRow({ id, question, answer }: FaqRowProps) {
       <button
         aria-controls={answerId}
         aria-expanded="false"
-        className="hp-faq-trigger tano-body-md"
+        className="hp-faq-trigger body-md"
         id={questionId}
         type="button"
       >
@@ -45,7 +45,7 @@ export function FaqRow({ id, question, answer }: FaqRowProps) {
         role="region"
       >
         <div className="hp-faq-answer-clip">
-          <p className="hp-faq-answer-text tano-body-md">{answer}</p>
+          <p className="hp-faq-answer-text body-md">{answer}</p>
         </div>
       </div>
     </li>

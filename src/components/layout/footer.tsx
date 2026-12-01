@@ -15,7 +15,7 @@ const COLUMNS = [
       { label: "Careers", href: "/careers" },
       { label: "For Creators", href: "/for-creators" },
       { label: "News", href: "/news" },
-      { label: "Log in", href: "https://partners.tano.ai/partner/login", external: true },
+      { label: "Log in", href: "https://app.kaplun.tech/auth/sign-in", external: true },
       { label: "Get started", href: "/talk-to-us" },
     ],
   },
@@ -30,10 +30,10 @@ const COLUMNS = [
     title: "Compare",
     links: [
       { label: "All comparisons", href: "/compare" },
-      { label: "Agentio vs Tano", href: "/compare/agentio-vs-tano" },
-      { label: "GRIN vs Tano", href: "/compare/grin-vs-tano" },
-      { label: "LTK vs Tano", href: "/compare/ltk-vs-tano" },
-      { label: "ShopMy vs Tano", href: "/compare/shopmy-vs-tano" },
+      { label: "Agentio vs Kaplun", href: "/compare/agentio-vs-kaplun" },
+      { label: "GRIN vs Kaplun", href: "/compare/grin-vs-kaplun" },
+      { label: "LTK vs Kaplun", href: "/compare/ltk-vs-kaplun" },
+      { label: "ShopMy vs Kaplun", href: "/compare/shopmy-vs-kaplun" },
     ],
   },
   {
@@ -61,20 +61,13 @@ const COLUMNS = [
       { label: "Is your UGC ready for AI agents?", href: "/guides/ugc-ai-shopping-agents" },
     ],
   },
-  {
-    title: "Social",
-    links: [
-      { label: "LinkedIn", href: "https://uk.linkedin.com/company/use-tano-ai", external: true },
-      { label: "YouTube", href: "https://www.youtube.com/@Tano-AI", external: true },
-    ],
-  },
 ];
 
 export function Footer({ glyphSvg }: { glyphSvg: string }) {
   const pathname = usePathname();
   const ref = useRef<HTMLElement>(null);
   const markId = useId().replaceAll(":", "");
-  const glyph = glyphSvg.replaceAll("tano-glyph-spectrum", `tano-glyph-spectrum-${markId}`);
+  const glyph = glyphSvg.replaceAll("glyph-spectrum", `glyph-spectrum-${markId}`);
 
   useEffect(() => {
     const footer = ref.current;
@@ -95,7 +88,7 @@ export function Footer({ glyphSvg }: { glyphSvg: string }) {
           alt=""
           className="wire-footer-photo"
           loading="lazy"
-          src="/sites/tano/images/footer-daylight-glass.jpg"
+          src="/sites/kaplun/images/footer-daylight-glass.jpg"
           style={{
             position: "absolute",
             height: "100%",
@@ -109,7 +102,7 @@ export function Footer({ glyphSvg }: { glyphSvg: string }) {
       <HeroGlow from="bottom" />
       <div className="wire-footer-card">
         <Link
-          aria-label="Tano, home"
+          aria-label="Kaplun, home"
           className="wire-footer-mark"
           href="/"
           onClick={(event) => {
@@ -125,14 +118,14 @@ export function Footer({ glyphSvg }: { glyphSvg: string }) {
           />
         </Link>
         <div className="wire-footer-top">
-          <p className="wire-footer-tagline tano-heading-sm">The Creator Advertising Platform</p>
+          <p className="wire-footer-tagline heading-sm">The Creator Advertising Platform</p>
           {COLUMNS.map((column) => (
             <div className="wire-footer-column" key={column.title}>
-              <p className="wire-footer-column-title tano-body-sm">{column.title}</p>
+              <p className="wire-footer-column-title body-sm">{column.title}</p>
               {column.links.map((link) =>
                 "external" in link && link.external ? (
                   <a
-                    className="wire-footer-link tano-body-md"
+                    className="wire-footer-link body-md"
                     href={link.href}
                     key={link.href + link.label}
                     rel="noreferrer noopener"
@@ -142,7 +135,7 @@ export function Footer({ glyphSvg }: { glyphSvg: string }) {
                   </a>
                 ) : (
                   <Link
-                    className="wire-footer-link tano-body-md"
+                    className="wire-footer-link body-md"
                     href={link.href}
                     key={link.href + link.label}
                   >
@@ -154,8 +147,8 @@ export function Footer({ glyphSvg }: { glyphSvg: string }) {
           ))}
         </div>
         <div className="wire-footer-legal">
-          <p className="wire-footer-copyright tano-body-sm">© 2026 Tano Limited</p>
-          <Link className="wire-footer-link tano-body-md" href="/privacy-policy">
+          <p className="wire-footer-copyright body-sm">© 2026 Kaplun Limited</p>
+          <Link className="wire-footer-link body-md" href="/privacy-policy">
             Privacy Policy
           </Link>
           <button className="wire-footer-link wire-footer-button" type="button">

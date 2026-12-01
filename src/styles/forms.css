@@ -49,8 +49,8 @@
   outline-offset: 2px;
 }
 
-.wire-contact-form .tano-button:disabled,
-.hp-cl-form .tano-button:disabled {
+.wire-contact-form .button:disabled,
+.hp-cl-form .button:disabled {
   cursor: not-allowed;
 }
 

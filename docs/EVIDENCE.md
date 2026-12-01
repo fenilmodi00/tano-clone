@@ -6,10 +6,10 @@ runtime does not. Keep the working tree reproducible without shipping gigabytes 
 ## Tracked
 
 - `docs/*.md`, `docs/coordination/*.md`, `docs/design-references/`.
-- `docs/research/tano/routes.json` and `docs/research/tano/asset-map.json`.
-- `docs/research/tano/**/page.html` and `page.json` (44 routes; the regeneration inputs).
+- `docs/research/source/routes.json` and `docs/research/source/asset-map.json`.
+- `docs/research/source/**/page.html` and `page.json` (44 routes; the regeneration inputs).
 - `docs/verify/client-nav/baseline.json` (navigation gate baseline).
-- Runtime assets under `public/sites/tano/` and `public/brand-mark/` that are referenced by
+- Runtime assets under `public/sites/kaplun/` and `public/brand-mark/` that are referenced by
   `src/`, plus the three brand fonts.
 
 ## Untracked (local working tree)

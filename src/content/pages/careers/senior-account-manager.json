@@ -2,7 +2,7 @@
   "route": "/careers/senior-account-manager",
   "family": "career-role",
   "meta": {
-    "title": "Senior Account Manager, Creator Growth | Tano Careers | Tano",
+    "title": "Senior Account Manager, Creator Growth | Kaplun Careers | Kaplun",
     "description": "Own a portfolio of creator programmes as growth channels in their own right: part strategist, part operator, part account manager, with agentic AI doing the work that used to need a team."
   },
   "hero": {
@@ -45,7 +45,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Tano helps some of the fastest-growing consumer brands build creator programmes that operate as real, scalable growth channels. We combine strategy, software and agentic AI to help brands activate, engage and retain thousands of creators through personalised, lifecycle-driven programmes: driving revenue, customer acquisition and a consistent supply of high-performing creative."
+          "html": "Kaplun helps some of the fastest-growing consumer brands build creator programmes that operate as real, scalable growth channels. We combine strategy, software and agentic AI to help brands activate, engage and retain thousands of creators through personalised, lifecycle-driven programmes: driving revenue, customer acquisition and a consistent supply of high-performing creative."
         },
         {
           "type": "prose",
@@ -106,7 +106,7 @@
             "Designing creator journeys from first activation through to repeat posting, sales and long-term advocacy.",
             "Developing gifting, incentive, commission and retention strategies.",
             "Identifying how and when creators should be re-engaged around product launches, seasonal moments and commercial priorities.",
-            "Using Tano's agentic infrastructure to deliver personalised creator experiences across thousands of relationships."
+            "Using Kaplun's agentic infrastructure to deliver personalised creator experiences across thousands of relationships."
           ]
         }
       ]
@@ -221,7 +221,7 @@
       ]
     },
     {
-      "heading": "Why Tano",
+      "heading": "Why Kaplun",
       "variant": "role",
       "blocks": [
         {
@@ -234,7 +234,7 @@
         },
         {
           "type": "prose",
-          "html": "That's what we're building Tano to solve. We think creator programmes will increasingly operate like lifecycle and loyalty programmes: personalised, continuously optimised and designed around the behaviours that ultimately drive commercial outcomes."
+          "html": "That's what we're building Kaplun to solve. We think creator programmes will increasingly operate like lifecycle and loyalty programmes: personalised, continuously optimised and designed around the behaviours that ultimately drive commercial outcomes."
         },
         {
           "type": "prose",

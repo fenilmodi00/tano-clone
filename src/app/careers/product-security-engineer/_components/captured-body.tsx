@@ -1,6 +1,6 @@
 import { RoleClosing, RoleHero } from "@/components/sections/role-hero";
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -20,7 +20,7 @@ export function CapturedBody() {
         <div className="hp-container">
           <article className="hp-rp-body">
             <div className="hp-rp-intro">
-              <p className="tano-body-para-lg">
+              <p className="body-para-lg">
                 <span />
                 <strong>
                   Our agents talk to tens of thousands of real people, with no person in the loop.
@@ -32,14 +32,14 @@ export function CapturedBody() {
                   live advertising budgets, around the clock.
                 </span>
               </p>
-              <p className="tano-body-para-lg">
+              <p className="body-para-lg">
                 <span>
                   That makes for a large attack surface, and the stakes are real. One flaw could
                   reach thousands of conversations at once. One agent talked into the wrong action
                   could spend money, or share data, it was never meant to touch.
                 </span>
               </p>
-              <p className="tano-body-para-lg">
+              <p className="body-para-lg">
                 <span />
                 <strong>We are hiring our first security engineer to own all of it</strong>
                 <span>: part CISO, part the engineer who writes the fix.</span>
@@ -54,7 +54,7 @@ export function CapturedBody() {
               <span aria-hidden="true" className="hp-rp-callout-mark">
                 🔐
               </span>
-              <p className="tano-body-para-lg">
+              <p className="body-para-lg">
                 <span>
                   One owner for security, at a scale nobody could watch by hand. You set the
                   strategy, write the code and answer to the CTO.
@@ -62,17 +62,17 @@ export function CapturedBody() {
               </p>
             </div>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">What you would own</h2>
+              <h2 className="heading-md">What you would own</h2>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
-                    Everything security at Tano, across the infrastructure, the apps, the agents and
+                    Everything security at Kaplun, across the infrastructure, the apps, the agents and
                     the data, with nobody between you and the work. You decide what matters, write
                     it down and ship it, then explain it to the board and to the security teams at
                     the brands we work with.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span />
                   <strong>The hard part is the agents.</strong>
                   <span>
@@ -83,7 +83,7 @@ export function CapturedBody() {
                     which data and how much it can spend.
                   </span>
                 </p>
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     We are a $5M-funded startup building an entirely new advertising channel, run by
                     autonomous agents. The security problems that come with it are new too, and few
@@ -94,16 +94,16 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section" data-level="sub">
-              <h3 className="tano-heading-sm">Product security</h3>
+              <h3 className="heading-sm">Product security</h3>
               <div className="hp-rp-prose" />
               <ul className="hp-rp-bullets">
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Threat-model the product end to end: the agents, the systems that pay creators
                     and track their sales, and the apps brands and creators sign in to.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>Agents:</strong>
                   <span>
@@ -113,7 +113,7 @@ export function CapturedBody() {
                     the budget it can spend, and the steps that need a person to approve.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>Money:</strong>
                   <span>
@@ -122,7 +122,7 @@ export function CapturedBody() {
                     discount codes and brand budgets, against fraud, abuse and costly mistakes.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>Data:</strong>
                   <span>
@@ -131,7 +131,7 @@ export function CapturedBody() {
                     private.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Build the checks into the code everyone shares, so product engineers get them by
                     default.
@@ -140,19 +140,19 @@ export function CapturedBody() {
               </ul>
             </section>
             <section className="hp-rp-section" data-level="sub">
-              <h3 className="tano-heading-sm">Infrastructure and secure development</h3>
+              <h3 className="heading-sm">Infrastructure and secure development</h3>
               <div className="hp-rp-prose" />
               <ul className="hp-rp-bullets">
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>Least-privilege access across Supabase, Postgres, Fly.io and Vercel.</span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Secret scanning, dependency scanning and static analysis in CI, with
                     infrastructure defined as code.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Logging, monitoring and an incident response plan that has been tested, not just
                     written.
@@ -161,22 +161,22 @@ export function CapturedBody() {
               </ul>
             </section>
             <section className="hp-rp-section" data-level="sub">
-              <h3 className="tano-heading-sm">Compliance and trust</h3>
+              <h3 className="heading-sm">Compliance and trust</h3>
               <div className="hp-rp-prose" />
               <ul className="hp-rp-bullets">
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
-                    Take Tano through SOC 2 Type I and into Type II, with evidence collected
+                    Take Kaplun through SOC 2 Type I and into Type II, with evidence collected
                     automatically through Oneleet.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Own security reviews and questionnaires from brands, and the trust centre that
                     answers most of them before they are asked.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Run vendor reviews, access reviews, pentests and security training for the whole
                     company.
@@ -185,10 +185,10 @@ export function CapturedBody() {
               </ul>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">Your first six months</h2>
+              <h2 className="heading-md">Your first six months</h2>
               <div className="hp-rp-prose" />
               <ul className="hp-rp-bullets">
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>Ownership:</strong>
                   <span>
@@ -197,7 +197,7 @@ export function CapturedBody() {
                     line of escalation to the CTO.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>SOC 2:</strong>
                   <span>
@@ -206,7 +206,7 @@ export function CapturedBody() {
                     window open.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>Time back for engineering:</strong>
                   <span>
@@ -214,7 +214,7 @@ export function CapturedBody() {
                     product engineers no longer collect evidence or fill in questionnaires.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>Posture:</strong>
                   <span>
@@ -223,7 +223,7 @@ export function CapturedBody() {
                     pentest done and its findings fixed, and incident response tested.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>Secure by default:</strong>
                   <span>
@@ -235,38 +235,38 @@ export function CapturedBody() {
               </ul>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">What we are looking for</h2>
+              <h2 className="heading-md">What we are looking for</h2>
               <div className="hp-rp-prose" />
               <ul className="hp-rp-bullets">
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     Five or more years in security engineering, ideally as the first or only
                     security hire at a startup or scale-up.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>You have taken a company through SOC 2 or ISO 27001</strong>
                   <span> and know which controls matter and which are paperwork.</span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     A hands-on engineer: you write the fix, the CI check and the infrastructure
                     code, not only the ticket.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     You can explain a risk to a founder, a board or a brand's security team in plain
                     English, and make a call when the answer isn't clear.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span>
                     A real interest in how AI agents fail, and how to stop them failing badly.
                   </span>
                 </li>
-                <li className="tano-body-para-md">
+                <li className="body-para-md">
                   <span />
                   <strong>Bonus:</strong>
                   <span>
@@ -278,9 +278,9 @@ export function CapturedBody() {
               </ul>
             </section>
             <section className="hp-rp-section" data-level="section">
-              <h2 className="tano-heading-md">The stack</h2>
+              <h2 className="heading-md">The stack</h2>
               <div className="hp-rp-prose">
-                <p className="tano-body-para-md">
+                <p className="body-para-md">
                   <span>
                     TypeScript (NestJS, Next.js) and Go, with Postgres, LangGraph, Google Gemini,
                     Supabase, Fly.io and Vercel. Oneleet for compliance. Early enough that you will
@@ -290,58 +290,58 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="hp-rp-section">
-              <h2 className="tano-heading-md">The team you would join</h2>
+              <h2 className="heading-md">The team you would join</h2>
               <ul className="hp-rp-team">
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Will Caplan, CEO</p>
-                  <p className="tano-body-sm hp-rp-soft">
+                  <p className="heading-xs">Will Caplan, CEO</p>
+                  <p className="body-sm hp-rp-soft">
                     GTM lead at Encord (YC AI scale-up), and Sandhurst.
                   </p>
                 </li>
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Sagar, CTO</p>
-                  <p className="tano-body-sm hp-rp-soft">
+                  <p className="heading-xs">Sagar, CTO</p>
+                  <p className="body-sm hp-rp-soft">
                     Three years building AI agents, early before it was a category.
                   </p>
                 </li>
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Nathan, Founding Engineer</p>
-                  <p className="tano-body-sm hp-rp-soft">
+                  <p className="heading-xs">Nathan, Founding Engineer</p>
+                  <p className="body-sm hp-rp-soft">
                     Fastest-promoted engineer at a London YC scale-up.
                   </p>
                 </li>
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Jake, Founding Engineer</p>
-                  <p className="tano-body-sm hp-rp-soft">
+                  <p className="heading-xs">Jake, Founding Engineer</p>
+                  <p className="body-sm hp-rp-soft">
                     Previously a founding engineer. Has grown a personal YouTube channel.
                   </p>
                 </li>
                 <li className="hp-rp-person">
-                  <p className="tano-heading-xs">Eddie, Product Engineer</p>
-                  <p className="tano-body-sm hp-rp-soft">Previously did research at Stanford.</p>
+                  <p className="heading-xs">Eddie, Product Engineer</p>
+                  <p className="body-sm hp-rp-soft">Previously did research at Stanford.</p>
                 </li>
               </ul>
             </section>
             <section className="hp-rp-section">
-              <h2 className="tano-heading-md">Process</h2>
+              <h2 className="heading-md">Process</h2>
               <ol className="hp-rp-steps">
                 <li>
-                  <span className="hp-rp-step-number tano-body-mono-sm">01</span>
-                  <span className="tano-body-para-md">
+                  <span className="hp-rp-step-number body-mono-sm">01</span>
+                  <span className="body-para-md">
                     <span>Intro call.</span>
                   </span>
                 </li>
                 <li>
-                  <span className="hp-rp-step-number tano-body-mono-sm">02</span>
-                  <span className="tano-body-para-md">
+                  <span className="hp-rp-step-number body-mono-sm">02</span>
+                  <span className="body-para-md">
                     <span>
                       Two 30-minute calls with Sagar and Will: motivation and technical depth.
                     </span>
                   </span>
                 </li>
                 <li>
-                  <span className="hp-rp-step-number tano-body-mono-sm">03</span>
-                  <span className="tano-body-para-md">
+                  <span className="hp-rp-step-number body-mono-sm">03</span>
+                  <span className="body-para-md">
                     <span>
                       Onsite, mostly with Sagar: threat-model one of our agents together, plus time
                       with the team and lunch.
@@ -349,15 +349,15 @@ export function CapturedBody() {
                   </span>
                 </li>
               </ol>
-              <p className="tano-body-para-sm hp-rp-soft">
+              <p className="body-para-sm hp-rp-soft">
                 <span>Roughly two weeks end to end.</span>
               </p>
             </section>
             <section className="hp-rp-section">
-              <h2 className="tano-heading-md">What is on offer</h2>
+              <h2 className="heading-md">What is on offer</h2>
               <dl className="hp-rp-table">
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -377,10 +377,10 @@ export function CapturedBody() {
                     </span>
                     Base
                   </dt>
-                  <dd className="tano-body-para-md">Up to £150k, depending on experience</dd>
+                  <dd className="body-para-md">Up to £150k, depending on experience</dd>
                 </div>
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -400,10 +400,10 @@ export function CapturedBody() {
                     </span>
                     Equity
                   </dt>
-                  <dd className="tano-body-para-md">Share options</dd>
+                  <dd className="body-para-md">Share options</dd>
                 </div>
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -423,10 +423,10 @@ export function CapturedBody() {
                     </span>
                     Location
                   </dt>
-                  <dd className="tano-body-para-md">Full-time, in person, central London</dd>
+                  <dd className="body-para-md">Full-time, in person, central London</dd>
                 </div>
                 <div className="hp-rp-row">
-                  <dt className="tano-body-mono-sm">
+                  <dt className="body-mono-sm">
                     <span aria-hidden="true" className="hp-rp-row-icon">
                       <svg
                         viewBox="0 0 14 14"
@@ -446,7 +446,7 @@ export function CapturedBody() {
                     </span>
                     Benefits
                   </dt>
-                  <dd className="tano-body-para-md">
+                  <dd className="body-para-md">
                     Health insurance, onsite gym, in-person culture, real startup work-life
                   </dd>
                 </div>

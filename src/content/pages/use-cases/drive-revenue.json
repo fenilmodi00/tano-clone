@@ -2,13 +2,13 @@
   "route": "/use-cases/drive-revenue",
   "family": "use-case",
   "meta": {
-    "title": "Drive Revenue With Creators | Tano",
-    "description": "Turn creators into a revenue channel. Tano recruits, gifts and rewards creators on performance, and tracks every first-time order to the post behind it."
+    "title": "Drive Revenue With Creators | Kaplun",
+    "description": "Turn creators into a revenue channel. Kaplun recruits, gifts and rewards creators on performance, and tracks every first-time order to the post behind it."
   },
   "hero": {
     "title": "Creators can be your best revenue channel. We make them one.",
     "paragraphs": [
-      "Tano builds large-scale creator programmes that drive new customer acquisition. Recruitment, seeding, incentives and payouts are all handled for you, with our in-house strategists steering the programme with care."
+      "Kaplun builds large-scale creator programmes that drive new customer acquisition. Recruitment, seeding, incentives and payouts are all handled for you, with our in-house strategists steering the programme with care."
     ],
     "actions": [
       {
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "heading": "The worlds most ambitious consumer brands build their creator programmes with Tano",
+      "heading": "The worlds most ambitious consumer brands build their creator programmes with Kaplun",
       "variant": "logos",
       "blocks": [
         {
@@ -116,23 +116,23 @@
           "items": [
             {
               "title": "Sourcing",
-              "body": "Tano finds creators whose audiences are new to you and already buy through links, working from your creator personas and within your guardrails. Each is scored on how likely they are to bring new customers, and only those above the threshold go forward.",
-              "meta": "01Run by Tano"
+              "body": "Kaplun finds creators whose audiences are new to you and already buy through links, working from your creator personas and within your guardrails. Each is scored on how likely they are to bring new customers, and only those above the threshold go forward.",
+              "meta": "01Run by Kaplun"
             },
             {
               "title": "Onboarding",
               "body": "Every creator gets a code and a tracking link, connected to your Shopify store and placed in the commission group that suits them, such as 15% of every attributed order. Each sale they drive is attributed to them, and a customer’s first order is marked as new.",
-              "meta": "02Run by Tano"
+              "meta": "02Run by Kaplun"
             },
             {
               "title": "Incentivisation",
-              "body": "Tano’s agents coach every creator one to one, from how to use the link sticker to what to post next, working from your incentives and the sales in your affiliate reporting. Bonuses and higher commission go to what you want more of, such as new customers, so effort follows results.",
-              "meta": "03Run by Tano"
+              "body": "Kaplun’s agents coach every creator one to one, from how to use the link sticker to what to post next, working from your incentives and the sales in your affiliate reporting. Bonuses and higher commission go to what you want more of, such as new customers, so effort follows results.",
+              "meta": "03Run by Kaplun"
             },
             {
               "title": "Tracking and measurement",
-              "body": "Revenue, new customers, CAC and lifetime value update live from your own affiliate reporting, measured against the objective you set. You see which creators and incentives are paying back, and Tano shifts the programme towards them.",
-              "meta": "04Run by Tano"
+              "body": "Revenue, new customers, CAC and lifetime value update live from your own affiliate reporting, measured against the objective you set. You see which creators and incentives are paying back, and Kaplun shifts the programme towards them.",
+              "meta": "04Run by Kaplun"
             }
           ]
         }
@@ -175,7 +175,7 @@
             },
             {
               "title": "We recruit, gift, and get creators posting",
-              "body": "Tano finds creators who fit your personas, then manages outreach, onboarding, product gifting and guidance. We track each creator from first contact through posting and sales, so your team can see what’s happening across the programme."
+              "body": "Kaplun finds creators who fit your personas, then manages outreach, onboarding, product gifting and guidance. We track each creator from first contact through posting and sales, so your team can see what’s happening across the programme."
             },
             {
               "title": "We reward what sells, and recruit more of it",
@@ -195,7 +195,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "One is waiting on a delivery, one has posted without a sale, and one is a single post away from their next reward. Tano holds the whole history of every creator: products, posts, payouts and conversations. Tano agents act on it, one creator at a time."
+          "html": "One is waiting on a delivery, one has posted without a sale, and one is a single post away from their next reward. Kaplun holds the whole history of every creator: products, posts, payouts and conversations. Kaplun agents act on it, one creator at a time."
         }
       ]
     },
@@ -205,7 +205,7 @@
       "blocks": [
         {
           "type": "media",
-          "src": "/sites/tano/extras/2450c8c48710183ec7dedfe886db57bb75b8c583-1240x1240.jpg",
+          "src": "/sites/kaplun/extras/2450c8c48710183ec7dedfe886db57bb75b8c583-1240x1240.jpg",
           "alt": "A Skin + Me prescription doser, personalised for its subscriber",
           "href": "/case-studies/skin-and-me"
         },
@@ -232,7 +232,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Connect Tano with our Shopify app or API, and every creator action is attributed automatically."
+          "html": "Connect Kaplun with our Shopify app or API, and every creator action is attributed automatically."
         },
         {
           "type": "cards",
@@ -278,7 +278,7 @@
             },
             {
               "title": "Costs",
-              "body": "CAC · ROAS · CPA · Every cost includes the Tano fee"
+              "body": "CAC · ROAS · CPA · Every cost includes the Kaplun fee"
             }
           ]
         }

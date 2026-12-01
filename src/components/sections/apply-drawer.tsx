@@ -71,8 +71,8 @@ export function ApplyDrawer({ roleTitle }: ApplyDrawerProps) {
           <div className="wire-drawer-scroll">
             <div className="wire-contact-card">
               <div className="wire-contact-head">
-                <p className="tano-body-mono-sm wire-ink-soft">Apply</p>
-                <h2 className="tano-heading-md" id={`${uid}-title`}>
+                <p className="body-mono-sm wire-ink-soft">Apply</p>
+                <h2 className="heading-md" id={`${uid}-title`}>
                   {roleTitle}
                 </h2>
               </div>
@@ -131,7 +131,7 @@ export function ApplyDrawer({ roleTitle }: ApplyDrawerProps) {
                     />
                   </div>
                   <div className="wire-contact-field" data-span="wide">
-                    <label htmlFor={`${uid}-note`}>Why Tano?</label>
+                    <label htmlFor={`${uid}-note`}>Why Kaplun?</label>
                     <textarea
                       id={`${uid}-note`}
                       placeholder="A few lines on why you, and what you'd want to own."

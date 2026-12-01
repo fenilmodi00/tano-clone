@@ -35,10 +35,10 @@ function LogoMarkItem({ mark, decorative }: { mark: LogoMark; decorative: boolea
         />
       </span>
       {mark.category !== null ? (
-        <span className="wire-cases-mark-category tano-body-mono-xs">{mark.category}</span>
+        <span className="wire-cases-mark-category body-mono-xs">{mark.category}</span>
       ) : null}
       {mark.href ? (
-        <span className="wire-cases-mark-read tano-body-mono-xs">
+        <span className="wire-cases-mark-read body-mono-xs">
           Read the case study
           <span aria-hidden="true" className="wire-cases-mark-read-chevron">
             <svg
@@ -106,7 +106,7 @@ export function LogoBand({ caption, marks, ground = "dark", revealDelayMs = 0 }:
         style={{ "--hp-reveal-delay": `${revealDelayMs}ms` } as CSSProperties}
       >
         <div className="wire-cases-marks">
-          <p className="wire-cases-marks-caption tano-body-mono-sm">{caption}</p>
+          <p className="wire-cases-marks-caption body-mono-sm">{caption}</p>
           <div className="wire-cases-marks-strip">
             <div className="wire-cases-marks-run">
               <div className="wire-cases-marks-copy">

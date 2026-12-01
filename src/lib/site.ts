@@ -2,17 +2,17 @@
  * Deployment-level site configuration.
  *
  * The clone is indexed only when explicitly allowed: publishing a copy of
- * Tano's brand and copy must be a deliberate decision, never a default.
+ * Kaplun's brand and copy must be a deliberate decision, never a default.
  */
 const fallbackUrl = process.env.VERCEL_URL
   ? `https://${process.env.VERCEL_URL}`
   : "http://localhost:3000";
 
 export const site = {
-  name: "Tano",
-  shortName: "Tano",
+  name: "Kaplun",
+  shortName: "Kaplun",
   description:
-    "Tano enables consumer brands to partner with creators programmatically, running it like a performance channel.",
+    "Kaplun enables consumer brands to partner with creators programmatically, running it like a performance channel.",
   /** Set NEXT_PUBLIC_SITE_URL to the canonical deployment origin. */
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? fallbackUrl).replace(/\/+$/, ""),
   locale: "en_GB",

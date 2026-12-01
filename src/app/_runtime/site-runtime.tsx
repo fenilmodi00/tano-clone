@@ -9,7 +9,7 @@ import { useScrollMemory } from "@/hooks/use-scroll-memory";
 /**
  * Document-lifetime runtime. Lenis, ground tone, route scroll reset and scroll
  * memory stay mounted while the App Router swaps pages, so the smooth-scroll
- * instance, the ground veil and its `__tanoGround` API are created once.
+ * instance, the ground veil and its `__groundTone` API are created once.
  * Page-scoped effects mount with each page through `PageEffects`.
  */
 export function SiteRuntime() {

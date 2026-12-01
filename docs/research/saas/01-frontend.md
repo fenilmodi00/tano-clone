@@ -10,7 +10,7 @@ GitHub on **2026-11-28**; package versions read from the npm registry the same d
 
 | | Choice | Why |
 | --- | --- | --- |
-| Primary | **Astryx `@astryxdesign/core@0.7.17` + `theme-neutral`, extended by a local `tano` theme; bespoke layout in plain CSS inside one declared cascade layer; Vite 8.4 + React Router 8.5 SPA, shipped as static assets; 7 new libraries; $0** | One component system, one token source, no build plugin, MIT, no SSR to pay for |
+| Primary | **Astryx `@astryxdesign/core@0.7.17` + `theme-neutral`, extended by a local `kaplun` theme; bespoke layout in plain CSS inside one declared cascade layer; Vite 8.4 + React Router 8.5 SPA, shipped as static assets; 7 new libraries; $0** | One component system, one token source, no build plugin, MIT, no SSR to pay for |
 | Fallback | Add **Tailwind v4** with Astryx's official bridge (`@astryxdesign/core/tailwind-theme.css`) if the plain-CSS layer drifts | Same components and tokens; only the utility syntax changes, so the switch is mechanical |
 
 Astryx is in **beta (0.7.17)**: 33,586★, MIT, 802 open issues, ~5 commits between 06:21 and 11:00 UTC on
@@ -119,13 +119,13 @@ export const router = createBrowserRouter([
 already fixed. Verify `vite build` emits the theme woff2 files; Astryx's examples omit `fonts.css` and fall back to
 system fonts.
 
-Local theme flow: `src/themes/tano/tanoTheme.ts` + `tanoTheme.doc.mjs` →
-`npx @astryxdesign/cli theme build --watch` → `theme add tano`. Never hand-edit `src/astryx-themes.ts`.
+Local theme flow: `src/themes/kaplun/kaplunTheme.ts` + `kaplunTheme.doc.mjs` →
+`npx @astryxdesign/cli theme build --watch` → `theme add kaplun`. Never hand-edit `src/astryx-themes.ts`.
 
 **Prerequisite — one token source, two apps.** A separate bundle means marketing CSS cannot leak in; the risk
-inverts to token drift. Put `tanoTheme.ts` and the built theme CSS in a workspace package (`@tano/theme`) that both
+inverts to token drift. Put `kaplunTheme.ts` and the built theme CSS in a workspace package (`@kaplun/theme`) that both
 the Next marketing app and the SPA import. Never copy `design-system.css` into the SPA: it is a compiled artefact of
-Tano's marketing classes, not a token library.
+the reference site's class vocabulary, not a token library.
 
 ## 3. Styling convention for bespoke layout
 
@@ -146,16 +146,16 @@ Tano's marketing classes, not a token library.
    `var(--duration-*)`. A hex value under `apps/dashboard/src/**` fails review.
 5. Hover styling only inside `@media (hover: hover)`; transitions use `--ease-*` tokens (Astryx rule, same reason).
 
-## 4. Tano tokens → Astryx theme
+## 4. Reference tokens → Astryx theme
 
-The marketing design system is a *compiled Tailwind v4 artifact whose class vocabulary is Tano's*, not a utility
+The marketing design system is a *compiled Tailwind v4 artifact whose class vocabulary belongs to the reference site*, not a utility
 library. Import it into the dashboard and you get 370 KB of `.wire-*`/`.hp-*` rules and `html`-level veils that fight
-Astryx. Instead, **Tano is an input to the theme, never a stylesheet the dashboard loads**. Data flows one way:
-Tano values → `tanoTheme` → Astryx tokens → components and dashboard CSS.
+Astryx. Instead, **The reference design system is an input to the theme, never a stylesheet the dashboard loads**. Data flows one way:
+Reference values → `kaplunTheme` → Astryx tokens → components and dashboard CSS.
 
 The 14 tokens worth carrying (values from `src/styles/design-system.css`):
 
-| Tano token | Value (dark / light) | Astryx theme target | Note |
+| Reference token | Value (dark / light) | Astryx theme target | Note |
 | --- | --- | --- | --- |
 | `--page-primary` | `#0e0d0c` / `#fff` | `--color-background-body` | page ground |
 | `--surface-primary-default` | `#1a1815` / `#fff` | `--color-background-card` | cards, panels |
@@ -166,7 +166,7 @@ The 14 tokens worth carrying (values from `src/styles/design-system.css`):
 | `--border-primary` | `#fbf9f51a` / `#1a18151a` | `--color-border` | 10 % ink, exact match |
 | `--border-strong` | `#fbf9f566` / — | `--color-border-emphasized` | |
 | `--zinc-600` / `--zinc-700` | `#78746b` / `#a29e95` | `--color-data-neutral` | chart labels, axes |
-| `--tano-button-radius` (sm/md/lg) | `12px / 16px / 24px` | `--radius-element / --radius-container / --radius-page` | `--radius-inner` = `8px` (xs) |
+| `--button-radius` (sm/md/lg) | `12px / 16px / 24px` | `--radius-element / --radius-container / --radius-page` | `--radius-inner` = `8px` (xs) |
 | `--typeface-heading` | `"ABC Whyte"` | `typography.heading.family` | **licence gate — see risk 3** |
 | `--size-body-sm` / `--size-body-md` | `14px / 16px` | `typography.scale {base: 14, ratio: 1.2}` | dashboard has no display sizes |
 | `--ease` | `cubic-bezier(.22,1,.36,1)` | `--ease-entrance`, `--ease-move` | signature curve; `character: 'crisp'` |
@@ -176,12 +176,12 @@ Everything else in `design-system.css` — display scale, glass, spectrum drift,
 `--section-padding-*`, `--page-width` — is editorial and is **dropped**.
 
 ```ts
-// src/themes/tano/tanoTheme.ts
+// src/themes/kaplun/kaplunTheme.ts
 import {defineTheme} from '@astryxdesign/core/theme';
 import {neutralTheme} from '@astryxdesign/theme-neutral/built';
 
-export const tanoTheme = defineTheme({
-  name: 'tano',
+export const kaplunTheme = defineTheme({
+  name: 'kaplun',
   extends: neutralTheme,
   typography: {scale: {base: 14, ratio: 1.2}, heading: {family: 'Figtree'}, body: {family: 'Figtree'}},
   motion: {tempo: 0.85, character: 'crisp'},
@@ -251,10 +251,10 @@ The assumed gap list was too pessimistic. From astryx.atmeta.com/components (che
 
 ## 7. Motion
 
-Tano's language is editorial: scroll-driven reveals, ground-tone swaps, glass drift. In a tool used hourly that
+The reference language is editorial: scroll-driven reveals, ground-tone swaps, glass drift. In a tool used hourly that
 language inverts — Astryx's own motion guide names row hovers and list highlights as places animation *hurts*.
 
-| Tano device | Dashboard translation |
+| Reference device | Dashboard translation |
 | --- | --- |
 | 320 ms ground-tone swap | Keep as the light/dark switch: one cross-fade of `--color-background-*`, no travel |
 | Section reveal on scroll | First-paint stagger only, once per route, ≤ `--duration-medium`; never on scroll |
@@ -310,8 +310,8 @@ necessary, add Storybook + **Chromatic Free**: $0, 5,000 billed snapshots/month,
 | --- | --- | --- |
 | 1 | **Astryx is 0.x and moves daily** — 0.6→0.7 renamed target classes and needed `astryx upgrade` codemods | Pin exact (`-E`), one upgrade PR/month: bump all `@astryxdesign/*` together, `npx @astryxdesign/cli upgrade --from <old> --apply`, then `astryx doctor --built .` + the foundation smoke test. Never `^` |
 | 2 | **Cascade-layer breakage is silent** — one unlayered reset or a CSS Module zeroes Astryx padding on every page | `@layer` line at the top of `src/styles/index.css`, imported first in `main.tsx`; CI grep forbids `.astryx-` selectors and hex literals in dashboard CSS; Playwright asserts computed padding on a primary button |
-| 3 | **ABC Whyte is a commercial Dinamo licence** — the clone self-hosts `ABCWhyte-*.woff2` scraped from tano.ai; shipping those in a paid product is unlicensed | Ship Figtree (SIL OFL, bundled by `theme-neutral/fonts.css`) as the dashboard face; treat ABC Whyte as a later paid upgrade gated on a licence. Never import `public/sites/tano/fonts` into the SPA |
-| 4 | **Two apps drift apart** — separate bundles mean marketing CSS cannot leak in, but the token source can fork into two copies and the brand quietly diverges | One workspace `@tano/theme` package (theme source + built CSS) imported by both apps; CI asserts `design-system.css` and `public/sites/tano/**` never enter the SPA bundle, and `no-restricted-imports` blocks `lenis` and the marketing runtime |
+| 3 | **ABC Whyte is a commercial Dinamo licence** — the clone self-hosts `ABCWhyte-*.woff2` taken from the reference site; shipping those in a paid product is unlicensed | Ship Figtree (SIL OFL, bundled by `theme-neutral/fonts.css`) as the dashboard face; treat ABC Whyte as a later paid upgrade gated on a licence. Never import `public/sites/kaplun/fonts` into the SPA |
+| 4 | **Two apps drift apart** — separate bundles mean marketing CSS cannot leak in, but the token source can fork into two copies and the brand quietly diverges | One workspace `@kaplun/theme` package (theme source + built CSS) imported by both apps; CI asserts `design-system.css` and `public/sites/kaplun/**` never enter the SPA bundle, and `no-restricted-imports` blocks `lenis` and the marketing runtime |
 | 5 | **AI-written UI drift** — duplicated bespoke CSS, direct `.astryx-*` overrides, arbitrary colours | `AGENTS.md` rules from §3 + `astryx component <Name>` before writing a component + `astryx doctor --built .` in CI + the one-block-per-file CSS rule |
 
 ## 11. What would change this decision

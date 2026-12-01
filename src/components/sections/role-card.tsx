@@ -34,12 +34,12 @@ export function RoleCard({
       <Link className="hp-role" href={href}>
         <div className="hp-role-copy">
           <div className="hp-role-head">
-            <h3 className="hp-role-title tano-heading-sm">{title}</h3>
+            <h3 className="hp-role-title heading-sm">{title}</h3>
             {openingsLabel ? (
-              <span className="hp-role-openings tano-body-mono-sm">{openingsLabel}</span>
+              <span className="hp-role-openings body-mono-sm">{openingsLabel}</span>
             ) : null}
           </div>
-          <p className="hp-role-summary tano-body-para-sm">{summary}</p>
+          <p className="hp-role-summary body-para-sm">{summary}</p>
           <RoleTags department={department} location={location} employmentType={employmentType} />
         </div>
         <span aria-hidden="true" className="hp-role-go">
@@ -67,7 +67,7 @@ export type TeamPrintProps = {
   delayMs?: number;
 };
 
-/** One offsite photo in the careers "Life at Tano" print strip. */
+/** One offsite photo in the careers "Life at Kaplun" print strip. */
 export function TeamPrint({ src, alt, delayMs = 0 }: TeamPrintProps) {
   return (
     <div

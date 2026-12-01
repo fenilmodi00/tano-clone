@@ -2,21 +2,21 @@
 
 Scope: guides, compare, use-cases, case-studies index, careers, news, webinars,
 privacy, for-creators. Routes were measured at **1568 × 900** against
-`https://www.tano.ai` (live, hydrated) and `http://127.0.0.1:3000` (local).
-Evidence captures: `docs/research/tano/<route>/{page.html,page.json}`; motion
-laws: `docs/research/tano/motion/{inventory.md,js-orchestration.md}`.
+`https://www.kaplun.tech` (live, hydrated) and `http://127.0.0.1:3000` (local).
+Evidence captures: `docs/research/source/<route>/{page.html,page.json}`; motion
+laws: `docs/research/source/motion/{inventory.md,js-orchestration.md}`.
 
 ## Files
 
 | File | Change |
 |---|---|
-| `src/components/sites/tano/pages/behaviours.tsx` | New: FAQ glyph + no-tab FAQ search, page-rail scrollspy, OffscreenPause, for-creators closing films, ad-loop connector, use-case pitch-deck clock/controls |
-| `src/components/sites/tano/motion/use-page-family.ts` | Mounts/cleans `mountPageFamilies()` |
-| `src/styles/tano/pages.css` | No new rules needed: every page-family transition/keyframe already exists in `source.css`; all audits below matched computed timing |
+| `src/app/_runtime/page-behaviours.tsx` | New: FAQ glyph + no-tab FAQ search, page-rail scrollspy, OffscreenPause, for-creators closing films, ad-loop connector, use-case pitch-deck clock/controls |
+| `src/app/_runtime/use-page-behaviours.ts` | Mounts/cleans `mountPageBehaviours()` |
+| `src/styles/design-system.css` | No new rules needed: every page-family transition/keyframe already exists in the ported stylesheet; all audits below matched computed timing |
 
 No replica component was edited. No global handler was duplicated: FAQ stays in
-`interactions.tsx`, category-tab searches in `use-home-info.ts`, marks/deck/brand
-tabs in `home/media-sections.tsx` + `use-home-info.ts`.
+`global-interactions.tsx`, category-tab searches in `use-home-info.ts`, and
+brand tabs in `src/hooks/use-brand-tabs.ts` (mounted from `PageEffects`).
 
 ## DOM/state audit (live vs local, before this change)
 
@@ -27,7 +27,7 @@ tabs in `home/media-sections.tsx` + `use-home-info.ts`.
 | `/guides` | 4920 | 4920 | 0 |
 | `/guides/creator-ads` | 9813 | 9813 | 0 |
 | `/compare` | 3063 | 3063 | 0 |
-| `/compare/ltk-vs-tano` | 12348 | 12348 | 0 |
+| `/compare/ltk-vs-kaplun` | 12348 | 12348 | 0 |
 | `/use-cases/creative-velocity` | 9747 | 9747 | 0 |
 | `/case-studies` | 4819 | 4819 | 0 |
 | `/careers` | 4257 | 4257 | 0 |
@@ -48,7 +48,7 @@ Per-section heights also matched on all routes (no diff rows in the audit;
 | Guides/compare FAQ search | `.hp-faq-empty` when 0 hits | “No question matches that. Ask the team” | absent; rows only `hidden` | Fixed |
 | Guides/compare FAQ search | live region | `3 questions match` / `0 questions match` (no query echo) | `3 questions match "creator"` | Fixed |
 | Guides/compare FAQ search | filter semantics | tokens ANDed over question + answer | raw substring of row | Fixed |
-| Compare table `/compare/ltk-vs-tano` | `.hp-comparison-scroll` | native horizontal pan, `scrollW=clientW=1312` @1568; `scrollW=832 clientW=375` @375 | identical | No JS needed; source has no pan controller |
+| Compare table `/compare/ltk-vs-kaplun` | `.hp-comparison-scroll` | native horizontal pan, `scrollW=clientW=1312` @1568; `scrollW=832 clientW=375` @375 | identical | No JS needed; source has no pan controller |
 | Compare notes | `.hp-table-note` / `.hp-table-info` | 0 nodes on all compare routes | 0 nodes | No source node; nothing to port |
 | Use cases | `.hp-adloop-path/.hp-adloop-string/.hp-adloop-dot` | 1 path + 20 dots, `animateMotion` | absent | Fixed: source geometry ported |
 | Use cases pitch deck | `.hp-pp` | advances 5 steps (11600/11600/11600/11600/12200 ms), `data-state=done/live/idle`, `--hp-steps-active`, scene swap | static step 1 | Clock/state/controls implemented; stage scene content still static (see gaps) |
@@ -111,13 +111,13 @@ Per-section heights also matched on all routes (no diff rows in the audit;
    HomeInfo). Nothing implemented.
 3. **Webinar media.** `/webinars` source renders no `<video>`, `<img>` or
    player; the page is copy + rail. No media behaviour exists to port.
-4. **Brand tab duplication risk (peer).** Both `use-home-info.ts` (setupBrands)
-   and `home/media-sections.tsx` (mountBrandTabs) attach brand-tab timers and
-   click handlers to every `.hp-brand-bar`. They agree on fills/quote swaps but
-   both run; this workstream deliberately did not add a third handler.
+4. **Brand tab duplication risk — resolved.** `mountBrandTabs` in
+   `src/hooks/use-brand-tabs.ts` is the single owner (mounted from `PageEffects`);
+   `use-home-info.ts` no longer attaches a second timer. This workstream did not
+   add another handler.
 5. **`rv-word` count.** Local runtime splits h3/h4 too (e.g. `/guides` 153 vs
    17 words), and `data-rv-split` is `""` vs live `"true"`. This belongs to
-   `runtime.tsx`/`use-reveal.ts`, outside PageFamilies.
+   `page-effects.tsx`/`src/hooks/use-reveal.ts`, outside PageFamilies.
 
 ## Verification notes
 
@@ -143,15 +143,14 @@ Per-section heights also matched on all routes (no diff rows in the audit;
 | `/use-cases/creative-velocity` ad loop | 1 `.hp-adloop-path`, 20 dots, path `d` 256 chars, SVG 1312 × 371 (live 20 dots) |
 | Pitch deck next | seg `[false,true,false,false,false]`, states `done/live/idle…`, slide 2 live, `--hp-steps-active=1`, play label `Pause` |
 | Body heights after change | all ten routes unchanged (4920, 9813, 12348, 9747, 4819, 4257, 2554, 2716, 9374, 6368) |
-| Ground tone flips | dark→light→dark observed on `/compare/ltk-vs-tano`, `/use-cases/creative-velocity`, `/case-studies`, `/careers`, `/news`, `/for-creators`; `/webinars` and `/privacy-policy` contain no light band, so tone stays dark (source layout match) |
+| Ground tone flips | dark→light→dark observed on `/compare/ltk-vs-kaplun`, `/use-cases/creative-velocity`, `/case-studies`, `/careers`, `/news`, `/for-creators`; `/webinars` and `/privacy-policy` contain no light band, so tone stays dark (source layout match) |
 | News case card hover | transition `background-color .32s linear, border-color .32s linear, box-shadow .32s linear` (source state rule) |
 | Console | 0 errors on all ten routes |
 
 ### Integration note
 
-`usePageFamily` is mounted once by `SiteRuntime` (layout level). The workers
-initialise the route that is present at mount; a client-side route change
-inside the persisted layout will not re-run the effect. Direct loads and
-full-page navigations are covered. A route-change remount belongs to the
-runtime integration owner.
+`usePageBehaviours` is mounted from `PageEffects`, which keys one instance per
+committed pathname inside the page subtree. The workers therefore re-run after
+a client-side route change as well as on direct load; the earlier layout-level
+limitation no longer applies.
 

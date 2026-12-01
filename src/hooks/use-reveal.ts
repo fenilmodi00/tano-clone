@@ -35,7 +35,7 @@ export function useReveal() {
       ".hp-band-actions",
       ".hp-action",
       ".wire-button",
-      ".tano-button",
+      ".button",
       ".wire-case-mark",
       ".wire-case-stat",
       ".wire-case-card",
@@ -112,10 +112,10 @@ export function useReveal() {
       "main h2.hp-closing-title",
       "main h1.wire-study-title",
       "main h2.wire-study-title",
-      "main .tano-display-lg",
-      "main .tano-display-md",
-      "main .tano-display-xs",
-      "main .tano-display-sm",
+      "main .display-lg",
+      "main .display-md",
+      "main .display-xs",
+      "main .display-sm",
     ].join(",");
     for (const heading of Array.from(document.querySelectorAll<HTMLElement>(headlineSelector))) {
       if (heading.closest("[data-rv-skip]") || heading.classList.contains("wire-case-title"))

@@ -13,7 +13,7 @@ type ButtonAppearance = {
 };
 
 const chevron = (
-  <span className="tano-button__icon tano-button__icon--chevron" aria-hidden="true">
+  <span className="button__icon button__icon--chevron" aria-hidden="true">
     <svg
       aria-hidden="true"
       fill="none"
@@ -32,10 +32,10 @@ const chevron = (
 function ButtonShell({ icon = true, children }: { icon?: boolean; children: ReactNode }) {
   return (
     <>
-      <span className="tano-button__glow" aria-hidden="true" />
-      <span className="tano-button__edge" aria-hidden="true" />
-      <span className="tano-button__fill" aria-hidden="true" />
-      <span className="tano-button__label">
+      <span className="button__glow" aria-hidden="true" />
+      <span className="button__edge" aria-hidden="true" />
+      <span className="button__fill" aria-hidden="true" />
+      <span className="button__label">
         {children}
         {icon ? chevron : null}
       </span>
@@ -67,7 +67,7 @@ export function ButtonLink({
   size,
   material,
   icon,
-  className = "tano-button",
+  className = "button",
   ...props
 }: ButtonLinkProps) {
   return (
@@ -94,7 +94,7 @@ export function Button({
   size,
   material,
   icon,
-  className = "tano-button",
+  className = "button",
   ...props
 }: ButtonProps) {
   return (

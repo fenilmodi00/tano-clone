@@ -4,7 +4,7 @@ const b = await chromium.launch();
 const p = await b.newPage({ viewport: { width: 1568, height: 900 } });
 const out = {};
 for (const route of ["/use-cases/drive-revenue", "/use-cases/creative-velocity"]) {
-  await p.goto("https://www.tano.ai" + route, { waitUntil: "networkidle" });
+  await p.goto("https://www.kaplun.tech" + route, { waitUntil: "networkidle" });
   await p.waitForTimeout(1200);
   await p.evaluate(() => scrollTo(0, 1496));
   await p.waitForTimeout(1200);

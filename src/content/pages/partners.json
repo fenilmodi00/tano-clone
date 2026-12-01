@@ -1,0 +1,36 @@
+{
+  "route": "/partners",
+  "family": "partners",
+  "meta": {
+    "title": "Partners | Kaplun",
+    "description": "Choose how you'd like to sign in to Kaplun."
+  },
+  "hero": {
+    "title": "What brings you to Kaplun?",
+    "paragraphs": ["Choose how you'd like to sign in."],
+    "actions": []
+  },
+  "sections": [],
+  "cards": [
+    {
+      "title": "I’m a creator",
+      "body": "Your codes, your sales and what you’ve earned.",
+      "href": "https://app.kaplun.tech/auth/sign-in",
+      "group": "creators",
+      "eyebrow": "For creators",
+      "cta": "Continue as a creator",
+      "tone": "dark",
+      "icon": "creator"
+    },
+    {
+      "title": "I’m a brand",
+      "body": "Manage creators, sales and payments.",
+      "href": "https://app.kaplun.tech/auth/sign-in",
+      "group": "brands",
+      "eyebrow": "For brands",
+      "cta": "Continue as a brand",
+      "tone": "light",
+      "icon": "brand"
+    }
+  ]
+}

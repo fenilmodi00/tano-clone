@@ -15,7 +15,7 @@ const CASE_DECK = [
   { ...SKIN_AND_ME, hue: "lime" },
 ];
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -24,7 +24,7 @@ export function CapturedBody() {
           __html: ".wire-spectrum-rule::before{background:#8a1c2b;animation:none}",
         }}
       />
-      <StudyHero accent="#8a1c2b" mark={{ alt: "Papier logo", src: "/sites/tano/extras/a14f4dde8bc9af1a8f4b4df200a18b5e8716f3c3-1146x240.png", aspect: "4.775" }} title="How Papier cut CPA by 22%" lede="Seeded creator content outperformed Papier’s other Meta Partnership Ads." facts={[{ label: "Client", value: "Papier" }, { label: "Sector", value: "Stationery" }]} backdropSrc="/sites/tano/extras/ad67a79c464ea3ea983aeabfdaaeab8e866ec692-2400x1542.jpg" figures={<><StatDefs /><ul className="wire-study-stats" data-count={2}><StatItem value="22%" caption="Lower CPA – seeded creator content vs Papier’s other Meta Partnership Ads" delayMs={0}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem><StatItem value="34%" caption="Higher ROAS – seeded creator content vs Papier’s other Meta Partnership Ads" delayMs={90}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem></ul></>} />
+      <StudyHero accent="#8a1c2b" mark={{ alt: "Papier logo", src: "/sites/kaplun/extras/a14f4dde8bc9af1a8f4b4df200a18b5e8716f3c3-1146x240.png", aspect: "4.775" }} title="How Papier cut CPA by 22%" lede="Seeded creator content outperformed Papier’s other Meta Partnership Ads." facts={[{ label: "Client", value: "Papier" }, { label: "Sector", value: "Stationery" }]} backdropSrc="/sites/kaplun/extras/ad67a79c464ea3ea983aeabfdaaeab8e866ec692-2400x1542.jpg" figures={<><StatDefs /><ul className="wire-study-stats" data-count={2}><StatItem value="22%" caption="Lower CPA – seeded creator content vs Papier’s other Meta Partnership Ads" delayMs={0}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem><StatItem value="34%" caption="Higher ROAS – seeded creator content vs Papier’s other Meta Partnership Ads" delayMs={90}><svg aria-hidden="true" className="hp-stat-graphic" data-graphic="incliningGraph" focusable="false" preserveAspectRatio="xMinYMid meet" viewBox="0 0 321 117"><path className="hp-stat-area" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6 L 313 105 L 8 105 Z" fill="url(#hp-stat-spectrum-svg1)" mask="url(#hp-stat-falloff-mask-svg6)" /><path className="hp-stat-line" d="M 8 93 L 96 85 L 152 70 L 208 44 L 313 6" fill="none" pathLength={1} stroke="url(#hp-stat-spectrum-svg1)" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} /></svg></StatItem></ul></>} />
       <LegalLayout
         study
         rail={
@@ -42,7 +42,7 @@ export function CapturedBody() {
         }
       >
             <section className="wire-legal-section wire-study-section">
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 Papier is a lifestyle and stationery brand known for personalised notebooks, photo
                 books and gifts. Creator content is a core part of its paid social strategy across
                 Meta and TikTok, supporting everything from product discovery through to conversion.
@@ -63,31 +63,31 @@ export function CapturedBody() {
               </figure>
             </section>
             <section className="wire-legal-section wire-study-section" id="the-problem">
-              <h2 className="tano-display-xs">The Problem</h2>
-              <p className="tano-body-para-lg">
+              <h2 className="display-xs">The Problem</h2>
+              <p className="body-para-lg">
                 Creator content was central to Papier’s paid social, but commissioning it was slow,
                 limited in volume and increasingly repetitive—holding back performance.
               </p>
               <div className="wire-legal-clauses">
                 <div className="wire-legal-clause">
-                  <h3 className="tano-heading-sm">Limited creative supply</h3>
-                  <p className="tano-body-para-md wire-ink-soft">
+                  <h3 className="heading-sm">Limited creative supply</h3>
+                  <p className="body-para-md wire-ink-soft">
                     Commissioned UGC meant a small number of new assets each month, each costing
                     £400–£550 once creator fees and usage were included. Briefing and outreach took
                     up the team’s time and could not scale without a dedicated role.
                   </p>
                 </div>
                 <div className="wire-legal-clause">
-                  <h3 className="tano-heading-sm">Missing campaign moments</h3>
-                  <p className="tano-body-para-md wire-ink-soft">
+                  <h3 className="heading-sm">Missing campaign moments</h3>
+                  <p className="body-para-md wire-ink-soft">
                     Going from brief to live ad could take weeks or even months of back-and-forth.
                     Waiting that long meant missing campaign moments the team needed to jump on, and
                     made it hard to be reactive.
                   </p>
                 </div>
                 <div className="wire-legal-clause">
-                  <h3 className="tano-heading-sm">Repetitive angles hurting performance</h3>
-                  <p className="tano-body-para-md wire-ink-soft">
+                  <h3 className="heading-sm">Repetitive angles hurting performance</h3>
+                  <p className="body-para-md wire-ink-soft">
                     Briefing in-house tends to return to the same angles. As Amirah puts it, “It
                     starts to get very repetitive. The algorithms know that it gets repetitive and
                     it does hurt your performance.”
@@ -96,22 +96,22 @@ export function CapturedBody() {
               </div>
             </section>
             <section className="wire-legal-section wire-study-section" id="the-solution">
-              <h2 className="tano-display-xs">The Solution</h2>
-              <p className="tano-body-para-lg">
-                Tano runs a seeded creator affiliate programme for Papier, producing a constant
+              <h2 className="display-xs">The Solution</h2>
+              <p className="body-para-lg">
+                Kaplun runs a seeded creator affiliate programme for Papier, producing a constant
                 stream of diverse creator content that the paid social team can select, license and
                 scale through Meta Partnership Ads.
               </p>
               <ol className="wire-study-steps">
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     01
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">
+                    <h3 className="heading-sm">
                       Seed creators across lifestyles and audiences
                     </h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <p className="body-para-md wire-ink-soft">
                       Instead of briefing a handful of creators, Papier gifts products to a broad
                       community. With around 900 creatives from roughly 290 creators to draw on, the
                       team can test far more concepts at the same budget.
@@ -119,12 +119,12 @@ export function CapturedBody() {
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     02
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">Let creators find angles no brief would</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <h3 className="heading-sm">Let creators find angles no brief would</h3>
+                    <p className="body-para-md wire-ink-soft">
                       Creator freedom revealed use cases the team would never have briefed—like a
                       photo book documenting a creator’s puppy growing up. Content feels relatable
                       and natural rather than like an ad, and photo-book ads have shown real
@@ -133,29 +133,29 @@ export function CapturedBody() {
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     03
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">
+                    <h3 className="heading-sm">
                       Select and license winners for Partnership Ads
                     </h3>
-                    <p className="tano-body-para-md wire-ink-soft">
-                      Tano captures the content creators post, so the team can choose the strongest
+                    <p className="body-para-md wire-ink-soft">
+                      Kaplun captures the content creators post, so the team can choose the strongest
                       pieces, secure whitelisting and put spend behind proven creative—rather than
                       paying upfront for assets it hasn’t seen.
                     </p>
                   </div>
                 </li>
                 <li className="wire-study-step">
-                  <span aria-hidden="true" className="wire-study-step-index tano-body-mono-sm">
+                  <span aria-hidden="true" className="wire-study-step-index body-mono-sm">
                     04
                   </span>
                   <div className="wire-study-step-copy">
-                    <h3 className="tano-heading-sm">An affiliate model that funds itself</h3>
-                    <p className="tano-body-para-md wire-ink-soft">
+                    <h3 className="heading-sm">An affiliate model that funds itself</h3>
+                    <p className="body-para-md wire-ink-soft">
                       Creators earn commission on the sales they drive. That affiliate revenue
-                      covers the cost of the Tano platform and whitelisting, leaving in-platform ad
+                      covers the cost of the Kaplun platform and whitelisting, leaving in-platform ad
                       spend as Papier’s main additional cost.
                     </p>
                   </div>
@@ -163,8 +163,8 @@ export function CapturedBody() {
               </ol>
             </section>
             <section className="wire-legal-section wire-study-section" id="the-results">
-              <h2 className="tano-display-xs">The Results</h2>
-              <p className="tano-body-para-lg">
+              <h2 className="display-xs">The Results</h2>
+              <p className="body-para-lg">
                 Seeded creator content has become one of Papier’s most efficient paid social assets.
                 Running as Meta Partnership Ads, it delivers a 22% lower CPA and 34% higher ROAS
                 than Papier’s other Partnership Ads.
@@ -184,7 +184,7 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/extras/fbc3ce7296b00bd05821869996075084042bb393-1720x1720.jpg"
+                  src="/sites/kaplun/extras/fbc3ce7296b00bd05821869996075084042bb393-1720x1720.jpg"
                   aria-hidden="true"
                   className="wire-study-results-backdrop hp-behind"
                   data-rv-skip
@@ -520,7 +520,7 @@ export function CapturedBody() {
                   </StatItem>
                 </ul>
               </div>
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 In a measured comparison, seeded Partnership Ads achieved a £19.66 CPA and 2.46
                 ROAS, against £25.09 and 1.84 for Papier’s other Partnership Ads. Amirah also
                 describes them as much more efficient than Papier’s in-house ads.
@@ -539,17 +539,17 @@ export function CapturedBody() {
                   </mux-player>
                 </div>
               </figure>
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 Partnership Ads have grown from around 9% to around 20% of Papier’s Meta
                 investment—a benchmark the team had set itself, reached within the first few months
                 of the programme.
               </p>
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 Separately from paid media, the affiliate programme has driven more than 1,000
                 orders, around 60% from new customers.
               </p>
-              <p className="tano-body-para-md wire-ink-soft">
-                Affiliate revenue covers the cost of the Tano platform and whitelisting, so the
+              <p className="body-para-md wire-ink-soft">
+                Affiliate revenue covers the cost of the Kaplun platform and whitelisting, so the
                 programme supports itself while supplying high-performing creative to paid social.
               </p>
               <StudyQuote
@@ -563,38 +563,38 @@ export function CapturedBody() {
               className="wire-legal-section wire-study-section"
               id="make-creators-your-most-efficient-paid-social-channel"
             >
-              <h2 className="tano-display-xs">
+              <h2 className="display-xs">
                 Make creators your most efficient paid social channel
               </h2>
-              <p className="tano-body-para-md wire-ink-soft">
+              <p className="body-para-md wire-ink-soft">
                 Build a creator programme that lowers acquisition costs, lifts ROAS and pays for
                 itself through affiliate revenue.
               </p>
-              <p className="tano-body-para-md wire-ink-soft">
-                <a className="wire-contact-link" href="https://www.tano.ai/talk-to-us">
-                  Talk to Tano
+              <p className="body-para-md wire-ink-soft">
+                <a className="wire-contact-link" href="https://www.kaplun.tech/talk-to-us">
+                  Talk to Kaplun
                 </a>
               </p>
             </section>
       </LegalLayout>
       <StudyFilms
-              backdropSrc="/sites/tano/extras/ad67a79c464ea3ea983aeabfdaaeab8e866ec692-2400x1542.jpg"
+              backdropSrc="/sites/kaplun/extras/ad67a79c464ea3ea983aeabfdaaeab8e866ec692-2400x1542.jpg"
               films={[
-        { poster: "/sites/tano/images/tano-59.jpg", filmLabel: "@thejackielin’s film for Papier", logo: "/sites/tano/images/tano-8.png", logoLabel: "Papier", avatar: "", handle: "@thejackielin", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
-        { poster: "/sites/tano/images/tano-91.jpg", filmLabel: "@eleanorhudson_singer’s film for Papier", logo: "/sites/tano/images/tano-8.png", logoLabel: "Papier", avatar: "/sites/tano/images/tano-40.jpg", handle: "@eleanorhudson_singer", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
-        { poster: "/sites/tano/images/tano-84.jpg", filmLabel: "@mal_hoovs’s film for Papier", logo: "/sites/tano/images/tano-8.png", logoLabel: "Papier", avatar: "/sites/tano/images/tano-125.jpg", handle: "@mal_hoovs", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
-        { poster: "/sites/tano/images/tano-78.jpg", filmLabel: "@chardonnayhanson’s film for Papier", logo: "/sites/tano/images/tano-8.png", logoLabel: "Papier", avatar: "/sites/tano/images/tano-55.jpg", handle: "@chardonnayhanson", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
-        { poster: "/sites/tano/images/tano-56.jpg", filmLabel: "@miss_csw’s film for Papier", logo: "/sites/tano/images/tano-8.png", logoLabel: "Papier", avatar: "/sites/tano/images/tano-72.jpg", handle: "@miss_csw", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
-        { poster: "/sites/tano/images/tano-90.jpg", filmLabel: "@flowerb0x’s film for Papier", logo: "/sites/tano/images/tano-8.png", logoLabel: "Papier", avatar: "", handle: "@flowerb0x", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
-        { poster: "/sites/tano/images/tano-119.jpg", filmLabel: "@mikaellaaz’s film for Papier", logo: "/sites/tano/images/tano-8.png", logoLabel: "Papier", avatar: "/sites/tano/images/tano-126.jpg", handle: "@mikaellaaz", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
-        { poster: "/sites/tano/images/tano-39.jpg", filmLabel: "@bels.booktok1’s film for Papier", logo: "/sites/tano/images/tano-8.png", logoLabel: "Papier", avatar: "/sites/tano/images/tano-65.jpg", handle: "@bels.booktok1", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
-        { poster: "/sites/tano/images/tano-44.jpg", filmLabel: "@ashley_dxb’s film for Papier", logo: "/sites/tano/images/tano-8.png", logoLabel: "Papier", avatar: "", handle: "@ashley_dxb", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
+        { poster: "/sites/kaplun/images/kaplun-59.jpg", filmLabel: "@thejackielin’s film for Papier", logo: "/sites/kaplun/images/kaplun-8.png", logoLabel: "Papier", avatar: "", handle: "@thejackielin", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
+        { poster: "/sites/kaplun/images/kaplun-91.jpg", filmLabel: "@eleanorhudson_singer’s film for Papier", logo: "/sites/kaplun/images/kaplun-8.png", logoLabel: "Papier", avatar: "/sites/kaplun/images/kaplun-40.jpg", handle: "@eleanorhudson_singer", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
+        { poster: "/sites/kaplun/images/kaplun-84.jpg", filmLabel: "@mal_hoovs’s film for Papier", logo: "/sites/kaplun/images/kaplun-8.png", logoLabel: "Papier", avatar: "/sites/kaplun/images/kaplun-125.jpg", handle: "@mal_hoovs", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
+        { poster: "/sites/kaplun/images/kaplun-78.jpg", filmLabel: "@chardonnayhanson’s film for Papier", logo: "/sites/kaplun/images/kaplun-8.png", logoLabel: "Papier", avatar: "/sites/kaplun/images/kaplun-55.jpg", handle: "@chardonnayhanson", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
+        { poster: "/sites/kaplun/images/kaplun-56.jpg", filmLabel: "@miss_csw’s film for Papier", logo: "/sites/kaplun/images/kaplun-8.png", logoLabel: "Papier", avatar: "/sites/kaplun/images/kaplun-72.jpg", handle: "@miss_csw", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
+        { poster: "/sites/kaplun/images/kaplun-90.jpg", filmLabel: "@flowerb0x’s film for Papier", logo: "/sites/kaplun/images/kaplun-8.png", logoLabel: "Papier", avatar: "", handle: "@flowerb0x", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
+        { poster: "/sites/kaplun/images/kaplun-119.jpg", filmLabel: "@mikaellaaz’s film for Papier", logo: "/sites/kaplun/images/kaplun-8.png", logoLabel: "Papier", avatar: "/sites/kaplun/images/kaplun-126.jpg", handle: "@mikaellaaz", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
+        { poster: "/sites/kaplun/images/kaplun-39.jpg", filmLabel: "@bels.booktok1’s film for Papier", logo: "/sites/kaplun/images/kaplun-8.png", logoLabel: "Papier", avatar: "/sites/kaplun/images/kaplun-65.jpg", handle: "@bels.booktok1", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
+        { poster: "/sites/kaplun/images/kaplun-44.jpg", filmLabel: "@ashley_dxb’s film for Papier", logo: "/sites/kaplun/images/kaplun-8.png", logoLabel: "Papier", avatar: "", handle: "@ashley_dxb", brand: "Papier", glow: "cyan", filmGlow: "#8a1c2b" },
               ]}
             />
       <section className="wire-study-others" data-ground="light">
         <div className="wire-study-others-head">
-          <h2 className="tano-display-sm">Read our other case studies</h2>
-          <p className="tano-body-para-lg wire-ink-soft">
+          <h2 className="display-sm">Read our other case studies</h2>
+          <p className="body-para-lg wire-ink-soft">
             More brands that turned creators into a channel that compounds.
           </p>
         </div>

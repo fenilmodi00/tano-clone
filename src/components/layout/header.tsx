@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useId, useRef, useState } from "react";
 import { scrollPageToTop } from "@/hooks/use-route-scroll";
+import { MOBILE_MENU_ID } from "@/lib/forms";
 import { mountNavCartwheel } from "./nav-cartwheel";
 
 const MENUS = [
@@ -22,13 +23,13 @@ const RESOURCES = [
     href: "/guides",
     description: "How to run and grow a creator programme",
   },
-  { label: "Compare", href: "/compare", description: "Tano side by side with the alternatives" },
+  { label: "Compare", href: "/compare", description: "Kaplun side by side with the alternatives" },
   {
     label: "Meta Muse",
     href: "/guides#link-cards-gh-muse",
     description: "What Muse means for your creator programme",
   },
-  { label: "News", href: "/news", description: "Tano in the press" },
+  { label: "News", href: "/news", description: "Kaplun in the press" },
 ];
 
 const chevron = (
@@ -55,7 +56,7 @@ export function Header({ glyphSvg, wordSvg }: { glyphSvg: string; wordSvg: strin
   const lastY = useRef(0);
   const wrap = useRef<HTMLDivElement>(null);
   const markId = useId().replaceAll(":", "");
-  const glyph = glyphSvg.replaceAll("tano-glyph-spectrum", `tano-glyph-spectrum-${markId}`);
+  const glyph = glyphSvg.replaceAll("glyph-spectrum", `glyph-spectrum-${markId}`);
 
   // A committed route closes both menus. Adjusting state during render is
   // React's reset-on-change pattern and keeps back/forward covered without
@@ -69,13 +70,13 @@ export function Header({ glyphSvg, wordSvg }: { glyphSvg: string; wordSvg: strin
   useLayoutEffect(() => {
     const bar = wrap.current?.querySelector<HTMLElement>(".wire-nav-bar");
     if (!bar) return;
-    return mountNavCartwheel(bar, `tano-nav-cartwheel-${markId}`);
+    return mountNavCartwheel(bar, `nav-cartwheel-${markId}`);
   }, [markId]);
 
   useLayoutEffect(() => {
     const root = document.documentElement;
     const bar = wrap.current?.querySelector<HTMLElement>(".wire-nav-bar");
-    const restored = Number(window.__tanoRestoreY || 0) > 0;
+    const restored = Number(window.__restoreY || 0) > 0;
     const played = root.getAttribute("data-nav-intro") === "done";
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!bar || restored || played || reduced) {
@@ -157,7 +158,7 @@ export function Header({ glyphSvg, wordSvg }: { glyphSvg: string; wordSvg: strin
       }
       if (event.type === "pointerdown") {
         const target = event.target as Node;
-        const inPanel = document.getElementById("tano-mobile-menu")?.contains(target);
+        const inPanel = document.getElementById(MOBILE_MENU_ID)?.contains(target);
         if (!wrap.current?.contains(target) && !inPanel) {
           setOpen(null);
           setMobileOpen(false);
@@ -193,7 +194,7 @@ export function Header({ glyphSvg, wordSvg }: { glyphSvg: string; wordSvg: strin
             >
               <span aria-hidden="true" className="wire-nav-grain" />
               <Link
-                aria-label="Tano, home"
+                aria-label="Kaplun, home"
                 className="wire-nav-mark"
                 href="/"
                 onClick={(event) => {
@@ -308,7 +309,7 @@ export function Header({ glyphSvg, wordSvg }: { glyphSvg: string; wordSvg: strin
                             onClick={() => setOpen(null)}
                           >
                             <span>{item.label}</span>
-                            <span className="wire-nav-link-description tano-body-sm">
+                            <span className="wire-nav-link-description body-sm">
                               {item.description}
                             </span>
                           </Link>
@@ -326,7 +327,7 @@ export function Header({ glyphSvg, wordSvg }: { glyphSvg: string; wordSvg: strin
 
               <div className="wire-nav-mobile" data-variant="menu">
                 <button
-                  aria-controls="tano-mobile-menu"
+                  aria-controls={MOBILE_MENU_ID}
                   aria-expanded={mobileOpen}
                   aria-label={mobileOpen ? "Close menu" : "Open menu"}
                   className="wire-nav-mobile-toggle"
@@ -343,7 +344,7 @@ export function Header({ glyphSvg, wordSvg }: { glyphSvg: string; wordSvg: strin
               <div className="wire-nav-end">
                 <a
                   className="wire-nav-link wire-nav-login"
-                  href="https://partners.tano.ai/partner/login"
+                  href="https://app.kaplun.tech/auth/sign-in"
                 >
                   <span>Creator Login</span>
                 </a>
@@ -362,7 +363,7 @@ export function Header({ glyphSvg, wordSvg }: { glyphSvg: string; wordSvg: strin
       </div>
       <div
         className="wire-nav-mobile-panel"
-        id="tano-mobile-menu"
+        id={MOBILE_MENU_ID}
         data-open={mobileOpen}
         aria-hidden={!mobileOpen}
       >

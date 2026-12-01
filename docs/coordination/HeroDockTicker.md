@@ -3,15 +3,15 @@
 Status: source behaviour measured; current local implementation verified at 3100 on an
 isolated copy of the tree taken 2026-11-27 14:24 UTC (`hero-campaign.tsx` 14:08,
 `runtime.tsx` hydration gate 14:20; the shared dev server was down/flapping while other
-agents finished). `styles/tano/hero.css` needs no change: every dock rule is already ported in
-`styles/tano/source.css` and computes identically. Per `[coord]` from `Main` I did not
-edit `home/hero-campaign.tsx`; the deltas below are for its owner.
+agents finished). `src/styles/home-hero.css` needs no change: every dock rule is already ported in
+`src/styles/design-system.css` and computes identically. Per `[coord]` from `Main` I did not
+edit `src/app/_home/hero-campaign.tsx`; the deltas below are for its owner.
 
 ## Source evidence
 
-- Live component: `js/3wa99p2ledxp-.js`, module `50686` (`HeroStatStrip`); dock state
+- Live component in frozen source bundle `3wa99p2ledxp-.js`, module `50686` (`HeroStatStrip`); dock state
   hook immediately before `className:"hp-hero-strip-row"`.
-- CSS (`site/css/all.css`, mirrored in `src/styles/tano/source.css`):
+- CSS (captured source stylesheet, mirrored in `src/styles/design-system.css`):
   - `.hp-hero-strip-dock{width:100%;position:relative}`
   - `[data-floating=true]{bottom:var(--dock-pad);left:var(--dock-left,0);z-index:18;width:var(--dock-width,100%);position:fixed}`
   - `[data-floating=true]:before` full-bleed page-primary backing + top hairline
@@ -75,7 +75,7 @@ Natural row rect at scrollY 0: `x=128 y=1172.781 w=1312 h=40`. Fixed dock:
 - `style` present only while floating (at 400 `style=""`, later `null`).
 - Reduced motion: fixed y=777, vars set, `hp-dock-fade .2s both`; no translate.
 
-`docs/research/tano/motion/home-frames` at 1568×900 agrees: float to 395,
+`docs/research/source/motion/home-frames` at 1568×900 agrees: float to 395,
 aside 292.78–383.78, dock at 396, relative 1:1 after.
 
 ## Live source — 390×844 (mobile)
@@ -96,12 +96,11 @@ Source-equivalent thresholds on *this* geometry:
 - aside while floating for **220.78 < scroll < 311.78**;
 - expected fixed rect `x=128 y=777 w=1312 h=40`.
 
-## Landed code in `home/hero-campaign.tsx` (Main; not edited by me)
+## Landed code in `src/app/_home/hero-campaign.tsx` (Main; not edited by me)
 
-The block at ~621-650 has `syncDock`, an rAF-coalesced scroll/resize pair, and cleanup.
-The current version starts with `requestAnimationFrame(syncDock)` and now runs after the
-page runtime's hydration gate (`runtime.tsx` mounts `PageHooks` 600ms after `load`), so
-the earlier home hydration failure no longer wipes the dock. Verified behaviour below;
+The block has `syncDock`, an rAF-coalesced scroll/resize pair, and cleanup.
+The current version starts with `requestAnimationFrame(syncDock)`; the earlier 600 ms
+hydration gate has since been removed, so the dock is not wiped after load. Verified behaviour below;
 remaining source deltas:
 
 1. Hard-coded `scrollY <= 24` (float) / `> 520` (dock) instead of rect thresholds.
@@ -146,15 +145,17 @@ regeneration); `scenes=1`; fixed dock `x=128 y=777 w=1312 h=40`.
   dock/undock logic unchanged. Matches source.
 - Listeners: one scroll + one resize add per mount with a destroy stack that removes
   both; `mounted` WeakMap still guards re-entry. No duplicate behaviour observed.
-- Screenshots: `/tmp/hero-dock-shots/verified-1568-{top,300,600,backtop}.png`,
+- Screenshots live in a throwaway harness (not committed): `verified-1568-{top,300,600,backtop}.png`,
   `local2-390-top.png`; source captures `src-1568-*.png`, `src-390-top.png`.
 
 ## Gate / contract note
 
-The runtime's hydration gate is required: when `mountHeroCampaign` ran before the page
+The runtime's old 600 ms hydration gate was required at the time: when
+`mountHeroCampaign` ran before the page
 subtree hydrated, React logged `Hydration failed because the server rendered HTML
-didn't match the client` (24 entries in `.next/dev/logs/next-development.log`,
-including `HomeReplica`) and regenerated the tree at ~1.4s. That replaced the dock and
+didn't match the client` (24 entries in the dev server log,
+including the home captured body) and regenerated the tree at ~1.4s. That replaced the dock and
 camp nodes, leaving `data-floating=false` and detached listeners (scroll no longer
-repaired it). With `PageHooks` deferred until `load` + 600ms, the mismatch is gone and
-the verified run above is stable. Do not remove that gate without re-testing.
+repaired it). Deferring page hooks until `load` + 600ms fixed that run. Since then
+`PageEffects` mounts inside the page subtree after hydration, so the timer gate is
+gone; do not run page effects against server markup React still owns.

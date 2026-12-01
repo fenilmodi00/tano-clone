@@ -25,6 +25,7 @@ const eslintConfig = defineConfig([
     ".agents/skills/**",
     ".vinext/**",
     ".cloudflare/**",
+    "creator-dashboard/**",
   ]),
 ]);
 

@@ -43,13 +43,13 @@ export function LinkCardGrid({
           {items.map((item) => (
             <li className="wire-grid-item" key={item.href}>
               <article className="hp-link-card">
-                <h3 className="tano-heading-sm">
+                <h3 className="heading-sm">
                   <Link className="wire-case-link" href={item.href}>
                     {item.title}
                   </Link>
                 </h3>
-                <p className="tano-body-sm wire-ink-soft">{item.body}</p>
-                <p className="hp-link-card-go tano-body-sm">{item.cta ?? cta}</p>
+                <p className="body-sm wire-ink-soft">{item.body}</p>
+                <p className="hp-link-card-go body-sm">{item.cta ?? cta}</p>
               </article>
             </li>
           ))}

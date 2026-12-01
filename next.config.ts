@@ -23,8 +23,8 @@ const CONTENT_SECURITY_POLICY = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
-  // Docker self-hosting opts into standalone output; the Cloudflare/vinext
-  // build must keep Vite's output because standalone emission looks for dist/.
+  // Docker self-hosting opts into standalone output; Vercel keeps the normal
+  // Next.js build output.
   output: process.env.NEXT_OUTPUT === "standalone" ? "standalone" : undefined,
   poweredByHeader: false,
   reactStrictMode: true,
@@ -63,11 +63,11 @@ const nextConfig: NextConfig = {
           ]
         : []),
       {
-        source: "/sites/tano/fonts/:path*",
+        source: "/sites/kaplun/fonts/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
       {
-        source: "/sites/tano/extras/:path*",
+        source: "/sites/kaplun/extras/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
       {
@@ -75,19 +75,19 @@ const nextConfig: NextConfig = {
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
       {
-        source: "/sites/tano/images/:path*",
+        source: "/sites/kaplun/images/:path*",
         headers: [
           { key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" },
         ],
       },
       {
-        source: "/sites/tano/media/:path*",
+        source: "/sites/kaplun/media/:path*",
         headers: [
           { key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" },
         ],
       },
       {
-        source: "/sites/tano/video/:path*",
+        source: "/sites/kaplun/video/:path*",
         headers: [
           { key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" },
         ],

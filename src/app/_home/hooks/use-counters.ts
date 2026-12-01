@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 const DURATION = 1900;
 const TICK = 1600;
-const STORAGE_KEY = "tano:hero-counters";
+const STORAGE_KEY = "hero-counters";
 
 type Counter = {
   label: string;

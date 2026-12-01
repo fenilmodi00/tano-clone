@@ -6,7 +6,7 @@ import { LogoBand } from "@/components/media/logo-band";
 import { BRAND_MARKS, FOR_CREATORS_BAND_CAPTION } from "@/components/media/brand-marks";
 import Link from "next/link";
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -20,22 +20,22 @@ export function CapturedBody() {
         <HeroGlow />
         <div className="hp-container hp-hero-field">
           <div className="hp-hero-copy">
-            <h1 className="hp-title tano-display-md" id="creator-hero-title">
+            <h1 className="hp-title display-md" id="creator-hero-title">
               <span className="hp-title-words">There’s a brand story waiting</span>
               <span className="hp-title-words">that only you can tell.</span>
             </h1>
-            <p className="hp-hero-sub tano-body-para-md">
+            <p className="hp-hero-sub body-para-md">
               The skincare step you never skip. The delivery that made someone’s day. The thing you
-              keep recommending to friends. Tano finds brands that fit your life, then helps you
+              keep recommending to friends. Kaplun finds brands that fit your life, then helps you
               grow as a creator through organic promotions.
             </p>
             <div className="hp-band-actions">
-              <ButtonLink href={"#sign-up"} label={"Sign up to Tano"} />
-              <ButtonLink href={"https://partners.tano.ai/partner/login"} label={"Log in"} variant={"secondary"} icon={false} />
+              <ButtonLink href={"#sign-up"} label={"Sign up to Kaplun"} />
+              <ButtonLink href={"https://app.kaplun.tech/auth/sign-in"} label={"Log in"} variant={"secondary"} icon={false} />
             </div>
           </div>
         </div>
-        <div aria-label="Work by creators on Tano" className="hp-ccar" role="group">
+        <div aria-label="Work by creators on Kaplun" className="hp-ccar" role="group">
           <div className="hp-ccar-run">
             <ul className="hp-ccar-set">
               <li className="hp-ccar-film">
@@ -53,7 +53,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-116.jpg"
+                    src="/sites/kaplun/images/kaplun-116.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -70,11 +70,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-4.png"
+                      src="/sites/kaplun/images/kaplun-4.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@lucindachapmanofficial</span>
+                <span className="hp-ccar-handle body-mono-xs">@lucindachapmanofficial</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -91,7 +91,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-88.jpg"
+                    src="/sites/kaplun/images/kaplun-88.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -108,11 +108,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-4.png"
+                      src="/sites/kaplun/images/kaplun-4.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@jessebuck_</span>
+                <span className="hp-ccar-handle body-mono-xs">@jessebuck_</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -129,7 +129,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-105.jpg"
+                    src="/sites/kaplun/images/kaplun-105.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -146,11 +146,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano.png"
+                      src="/sites/kaplun/images/kaplun.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@vickifox_</span>
+                <span className="hp-ccar-handle body-mono-xs">@vickifox_</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -167,7 +167,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-35.jpg"
+                    src="/sites/kaplun/images/kaplun-35.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -184,11 +184,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-5.png"
+                      src="/sites/kaplun/images/kaplun-5.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@flossywaters</span>
+                <span className="hp-ccar-handle body-mono-xs">@flossywaters</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -205,7 +205,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-114.jpg"
+                    src="/sites/kaplun/images/kaplun-114.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -222,11 +222,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-6.png"
+                      src="/sites/kaplun/images/kaplun-6.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@whiitneylovee</span>
+                <span className="hp-ccar-handle body-mono-xs">@whiitneylovee</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -243,7 +243,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-64.jpg"
+                    src="/sites/kaplun/images/kaplun-64.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -260,11 +260,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@reginafoster.us</span>
+                <span className="hp-ccar-handle body-mono-xs">@reginafoster.us</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -281,7 +281,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-134.jpg"
+                    src="/sites/kaplun/images/kaplun-134.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -298,11 +298,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-4.png"
+                      src="/sites/kaplun/images/kaplun-4.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@daria_outfit</span>
+                <span className="hp-ccar-handle body-mono-xs">@daria_outfit</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -319,7 +319,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-54.jpg"
+                    src="/sites/kaplun/images/kaplun-54.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -336,11 +336,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano.png"
+                      src="/sites/kaplun/images/kaplun.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@milliemae_smith</span>
+                <span className="hp-ccar-handle body-mono-xs">@milliemae_smith</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -357,7 +357,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-130.jpg"
+                    src="/sites/kaplun/images/kaplun-130.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -374,11 +374,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-4.png"
+                      src="/sites/kaplun/images/kaplun-4.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@joannas.momlife</span>
+                <span className="hp-ccar-handle body-mono-xs">@joannas.momlife</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -395,7 +395,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-52.jpg"
+                    src="/sites/kaplun/images/kaplun-52.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -412,11 +412,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@cherrrymyint</span>
+                <span className="hp-ccar-handle body-mono-xs">@cherrrymyint</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -433,7 +433,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-45.jpg"
+                    src="/sites/kaplun/images/kaplun-45.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -450,11 +450,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-5.png"
+                      src="/sites/kaplun/images/kaplun-5.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@ellewilsonxo_</span>
+                <span className="hp-ccar-handle body-mono-xs">@ellewilsonxo_</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -471,7 +471,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-31.jpg"
+                    src="/sites/kaplun/images/kaplun-31.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -488,11 +488,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-6.png"
+                      src="/sites/kaplun/images/kaplun-6.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@bealilyearl</span>
+                <span className="hp-ccar-handle body-mono-xs">@bealilyearl</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -509,7 +509,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-73.jpg"
+                    src="/sites/kaplun/images/kaplun-73.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -526,11 +526,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-6.png"
+                      src="/sites/kaplun/images/kaplun-6.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@lovefromnatalie</span>
+                <span className="hp-ccar-handle body-mono-xs">@lovefromnatalie</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -547,7 +547,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-43.jpg"
+                    src="/sites/kaplun/images/kaplun-43.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -564,11 +564,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-6.png"
+                      src="/sites/kaplun/images/kaplun-6.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@thesister_diaries_xo</span>
+                <span className="hp-ccar-handle body-mono-xs">@thesister_diaries_xo</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -585,7 +585,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-69.jpg"
+                    src="/sites/kaplun/images/kaplun-69.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -602,11 +602,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano.png"
+                      src="/sites/kaplun/images/kaplun.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@ambyrbester</span>
+                <span className="hp-ccar-handle body-mono-xs">@ambyrbester</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -623,7 +623,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-71.jpg"
+                    src="/sites/kaplun/images/kaplun-71.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -640,11 +640,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano.png"
+                      src="/sites/kaplun/images/kaplun.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@amihenderson_</span>
+                <span className="hp-ccar-handle body-mono-xs">@amihenderson_</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -661,7 +661,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-67.jpg"
+                    src="/sites/kaplun/images/kaplun-67.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -678,11 +678,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-5.png"
+                      src="/sites/kaplun/images/kaplun-5.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@the_ashburton_diaries</span>
+                <span className="hp-ccar-handle body-mono-xs">@the_ashburton_diaries</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -699,7 +699,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-127.jpg"
+                    src="/sites/kaplun/images/kaplun-127.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -716,11 +716,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@its.mini.made</span>
+                <span className="hp-ccar-handle body-mono-xs">@its.mini.made</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -737,7 +737,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-37.jpg"
+                    src="/sites/kaplun/images/kaplun-37.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -754,11 +754,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@livingwithtish</span>
+                <span className="hp-ccar-handle body-mono-xs">@livingwithtish</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -775,7 +775,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-57.jpg"
+                    src="/sites/kaplun/images/kaplun-57.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -792,11 +792,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@miss_csw</span>
+                <span className="hp-ccar-handle body-mono-xs">@miss_csw</span>
               </li>
             </ul>
             <ul aria-hidden="true" className="hp-ccar-set">
@@ -815,7 +815,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-116.jpg"
+                    src="/sites/kaplun/images/kaplun-116.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -832,11 +832,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-4.png"
+                      src="/sites/kaplun/images/kaplun-4.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@lucindachapmanofficial</span>
+                <span className="hp-ccar-handle body-mono-xs">@lucindachapmanofficial</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -853,7 +853,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-88.jpg"
+                    src="/sites/kaplun/images/kaplun-88.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -870,11 +870,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-4.png"
+                      src="/sites/kaplun/images/kaplun-4.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@jessebuck_</span>
+                <span className="hp-ccar-handle body-mono-xs">@jessebuck_</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -891,7 +891,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-105.jpg"
+                    src="/sites/kaplun/images/kaplun-105.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -908,11 +908,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano.png"
+                      src="/sites/kaplun/images/kaplun.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@vickifox_</span>
+                <span className="hp-ccar-handle body-mono-xs">@vickifox_</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -929,7 +929,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-35.jpg"
+                    src="/sites/kaplun/images/kaplun-35.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -946,11 +946,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-5.png"
+                      src="/sites/kaplun/images/kaplun-5.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@flossywaters</span>
+                <span className="hp-ccar-handle body-mono-xs">@flossywaters</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -967,7 +967,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-114.jpg"
+                    src="/sites/kaplun/images/kaplun-114.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -984,11 +984,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-6.png"
+                      src="/sites/kaplun/images/kaplun-6.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@whiitneylovee</span>
+                <span className="hp-ccar-handle body-mono-xs">@whiitneylovee</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1005,7 +1005,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-64.jpg"
+                    src="/sites/kaplun/images/kaplun-64.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1022,11 +1022,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@reginafoster.us</span>
+                <span className="hp-ccar-handle body-mono-xs">@reginafoster.us</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1043,7 +1043,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-134.jpg"
+                    src="/sites/kaplun/images/kaplun-134.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1060,11 +1060,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-4.png"
+                      src="/sites/kaplun/images/kaplun-4.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@daria_outfit</span>
+                <span className="hp-ccar-handle body-mono-xs">@daria_outfit</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1081,7 +1081,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-54.jpg"
+                    src="/sites/kaplun/images/kaplun-54.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1098,11 +1098,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano.png"
+                      src="/sites/kaplun/images/kaplun.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@milliemae_smith</span>
+                <span className="hp-ccar-handle body-mono-xs">@milliemae_smith</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1119,7 +1119,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-130.jpg"
+                    src="/sites/kaplun/images/kaplun-130.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1136,11 +1136,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-4.png"
+                      src="/sites/kaplun/images/kaplun-4.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@joannas.momlife</span>
+                <span className="hp-ccar-handle body-mono-xs">@joannas.momlife</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1157,7 +1157,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-52.jpg"
+                    src="/sites/kaplun/images/kaplun-52.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1174,11 +1174,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@cherrrymyint</span>
+                <span className="hp-ccar-handle body-mono-xs">@cherrrymyint</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1195,7 +1195,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-45.jpg"
+                    src="/sites/kaplun/images/kaplun-45.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1212,11 +1212,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-5.png"
+                      src="/sites/kaplun/images/kaplun-5.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@ellewilsonxo_</span>
+                <span className="hp-ccar-handle body-mono-xs">@ellewilsonxo_</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1233,7 +1233,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-31.jpg"
+                    src="/sites/kaplun/images/kaplun-31.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1250,11 +1250,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-6.png"
+                      src="/sites/kaplun/images/kaplun-6.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@bealilyearl</span>
+                <span className="hp-ccar-handle body-mono-xs">@bealilyearl</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1271,7 +1271,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-73.jpg"
+                    src="/sites/kaplun/images/kaplun-73.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1288,11 +1288,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-6.png"
+                      src="/sites/kaplun/images/kaplun-6.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@lovefromnatalie</span>
+                <span className="hp-ccar-handle body-mono-xs">@lovefromnatalie</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1309,7 +1309,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-43.jpg"
+                    src="/sites/kaplun/images/kaplun-43.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1326,11 +1326,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-6.png"
+                      src="/sites/kaplun/images/kaplun-6.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@thesister_diaries_xo</span>
+                <span className="hp-ccar-handle body-mono-xs">@thesister_diaries_xo</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1347,7 +1347,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-69.jpg"
+                    src="/sites/kaplun/images/kaplun-69.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1364,11 +1364,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano.png"
+                      src="/sites/kaplun/images/kaplun.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@ambyrbester</span>
+                <span className="hp-ccar-handle body-mono-xs">@ambyrbester</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1385,7 +1385,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-71.jpg"
+                    src="/sites/kaplun/images/kaplun-71.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1402,11 +1402,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano.png"
+                      src="/sites/kaplun/images/kaplun.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@amihenderson_</span>
+                <span className="hp-ccar-handle body-mono-xs">@amihenderson_</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1423,7 +1423,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-67.jpg"
+                    src="/sites/kaplun/images/kaplun-67.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1440,11 +1440,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-5.png"
+                      src="/sites/kaplun/images/kaplun-5.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@the_ashburton_diaries</span>
+                <span className="hp-ccar-handle body-mono-xs">@the_ashburton_diaries</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1461,7 +1461,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-127.jpg"
+                    src="/sites/kaplun/images/kaplun-127.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1478,11 +1478,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@its.mini.made</span>
+                <span className="hp-ccar-handle body-mono-xs">@its.mini.made</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1499,7 +1499,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-37.jpg"
+                    src="/sites/kaplun/images/kaplun-37.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1516,11 +1516,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@livingwithtish</span>
+                <span className="hp-ccar-handle body-mono-xs">@livingwithtish</span>
               </li>
               <li className="hp-ccar-film">
                 <span className="hp-ccar-poster">
@@ -1537,7 +1537,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/tano-57.jpg"
+                    src="/sites/kaplun/images/kaplun-57.jpg"
                   />
                   <span aria-hidden="true" className="hp-ccar-shade" />
                   <span aria-hidden="true" className="hp-ccar-mark">
@@ -1554,11 +1554,11 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-8.png"
+                      src="/sites/kaplun/images/kaplun-8.png"
                     />
                   </span>
                 </span>
-                <span className="hp-ccar-handle tano-body-mono-xs">@miss_csw</span>
+                <span className="hp-ccar-handle body-mono-xs">@miss_csw</span>
               </li>
             </ul>
           </div>
@@ -1575,13 +1575,13 @@ export function CapturedBody() {
           <BandHeading
             align="centre"
             titleId="creator-timeline-title"
-            subtitle="You try a product, find an angle that feels like you, and learn from the response. Work with Tano and partner with brands that work for you, posting over time to grow your following and earn product rewards."
+            subtitle="You try a product, find an angle that feels like you, and learn from the response. Work with Kaplun and partner with brands that work for you, posting over time to grow your following and earn product rewards."
           >
                 <span className="hp-title-words">Your first post could unlock a</span>
                 <span className="hp-title-group">
                   <span className="hp-title-bind">
                     <span aria-hidden="true" className="hp-inline-icon" data-size="sm">
-                      <span className="tano-title-mark" data-tone="fill">
+                      <span className="title-mark" data-tone="fill">
                         <svg
                           viewBox="0 0 14 14"
                           width="100%"
@@ -1629,9 +1629,9 @@ export function CapturedBody() {
                 </svg>
               </span>
               <div className="hp-ct-tile">
-                <span className="hp-ct-index tano-body-mono-xs">01</span>
-                <h3 className="tano-heading-sm">Make money from products you already use.</h3>
-                <p className="tano-body-md">
+                <span className="hp-ct-index body-mono-xs">01</span>
+                <h3 className="heading-sm">Make money from products you already use.</h3>
+                <p className="body-md">
                   Earn commission, sales milestones or paid promotions, for brands you’d be talking
                   about anyway.
                 </p>
@@ -1661,9 +1661,9 @@ export function CapturedBody() {
                 </svg>
               </span>
               <div className="hp-ct-tile">
-                <span className="hp-ct-index tano-body-mono-xs">02</span>
-                <h3 className="tano-heading-sm">Get your favourite product, every month.</h3>
-                <p className="tano-body-md">
+                <span className="hp-ct-index body-mono-xs">02</span>
+                <h3 className="heading-sm">Get your favourite product, every month.</h3>
+                <p className="body-md">
                   Keep the products you love coming, as part of a programme that fits how you
                   already post.
                 </p>
@@ -1693,9 +1693,9 @@ export function CapturedBody() {
                 </svg>
               </span>
               <div className="hp-ct-tile">
-                <span className="hp-ct-index tano-body-mono-xs">03</span>
-                <h3 className="tano-heading-sm">Get coaching that actually helps.</h3>
-                <p className="tano-body-md">
+                <span className="hp-ct-index body-mono-xs">03</span>
+                <h3 className="heading-sm">Get coaching that actually helps.</h3>
+                <p className="body-md">
                   Our strategists help you find the angle, not just the brief, in a way that still
                   sounds like you.
                 </p>
@@ -1725,9 +1725,9 @@ export function CapturedBody() {
                 </svg>
               </span>
               <div className="hp-ct-tile">
-                <span className="hp-ct-index tano-body-mono-xs">04</span>
-                <h3 className="tano-heading-sm">Get paid on time, every time.</h3>
-                <p className="tano-body-md">
+                <span className="hp-ct-index body-mono-xs">04</span>
+                <h3 className="heading-sm">Get paid on time, every time.</h3>
+                <p className="body-md">
                   Fees, post timing and usage rights are agreed upfront. No waiting, no chasing, no
                   messy contracts.
                 </p>
@@ -1744,14 +1744,14 @@ export function CapturedBody() {
       >
         <div className="hp-container hp-cp">
           <div className="hp-cp-copy">
-            <h2 className="hp-title tano-display-xs" id="creator-profile-title">
+            <h2 className="hp-title display-xs" id="creator-profile-title">
               <span className="hp-title-words">Create one profile,</span>
               <span className="hp-title-words">and work across</span>
               <span className="hp-title-words">hundreds of brands.</span>
             </h2>
-            <p className="hp-sub tano-body-para-md">
+            <p className="hp-sub body-para-md">
               Some partnerships start with a product already on your shelf, others with something
-              new that becomes part of your everyday. Tano’s programme strategists pair you with
+              new that becomes part of your everyday. Kaplun’s programme strategists pair you with
               content you like making, and an audience who wants to watch.
             </p>
           </div>
@@ -1775,7 +1775,7 @@ export function CapturedBody() {
                   bottom: 0,
                   color: "transparent",
                 }}
-                src="/sites/tano/images/community-glass.jpg"
+                src="/sites/kaplun/images/community-glass.jpg"
                loading="lazy"/>
             </span>
             <div className="hp-cp-card">
@@ -1788,7 +1788,7 @@ export function CapturedBody() {
                       height={96}
                       decoding="async"
                       style={{ color: "transparent" }}
-                      src="/sites/tano/images/tano-94.jpg"
+                      src="/sites/kaplun/images/kaplun-94.jpg"
                      loading="lazy"/>
                   </span>
                   <span className="wire-lockup-who">
@@ -1798,7 +1798,7 @@ export function CapturedBody() {
                 </span>
               </div>
               <div className="hp-cp-programmes">
-                <span className="hp-cp-quiet tano-body-mono-xs">Programmes for you</span>
+                <span className="hp-cp-quiet body-mono-xs">Programmes for you</span>
                 <ul>
                   <li>
                     <span
@@ -1813,10 +1813,10 @@ export function CapturedBody() {
                           'url("/brand-mark/caa7ef22433fd46306b23988171816fd6a9323e8-1000x214.svg")',
                       }}
                     />
-                    <span className="hp-cp-offer tano-body-sm">
+                    <span className="hp-cp-offer body-sm">
                       Product every month · 12% commission
                     </span>
-                    <span className="hp-cp-status tano-body-sm" data-live="true">
+                    <span className="hp-cp-status body-sm" data-live="true">
                       <svg
                         viewBox="0 0 14 14"
                         width="100%"
@@ -1848,10 +1848,10 @@ export function CapturedBody() {
                           'url("/brand-mark/cd40d195f13b7aa095c439d2212e9a1cb84c1751-1400x456.svg")',
                       }}
                     />
-                    <span className="hp-cp-offer tano-body-sm">
+                    <span className="hp-cp-offer body-sm">
                       Gifted launch box · paid brief £180.00
                     </span>
-                    <span className="hp-cp-status tano-body-sm">
+                    <span className="hp-cp-status body-sm">
                       <svg
                         viewBox="0 0 14 14"
                         width="100%"
@@ -1883,8 +1883,8 @@ export function CapturedBody() {
                           'url("/brand-mark/9ef673c0cb44db6b9bd0c071047bd058b7bb27dc-944x503.svg")',
                       }}
                     />
-                    <span className="hp-cp-offer tano-body-sm">Seeding · 10% commission</span>
-                    <span className="hp-cp-status tano-body-sm">
+                    <span className="hp-cp-offer body-sm">Seeding · 10% commission</span>
+                    <span className="hp-cp-status body-sm">
                       <svg
                         viewBox="0 0 14 14"
                         width="100%"
@@ -1916,8 +1916,8 @@ export function CapturedBody() {
                           'url("/brand-mark/2e92941ac79b8c30ad141495c8265df5930917fd-1400x647.svg")',
                       }}
                     />
-                    <span className="hp-cp-offer tano-body-sm">Paid brief · £240.00</span>
-                    <span className="hp-cp-status tano-body-sm">
+                    <span className="hp-cp-offer body-sm">Paid brief · £240.00</span>
+                    <span className="hp-cp-status body-sm">
                       <svg
                         viewBox="0 0 14 14"
                         width="100%"
@@ -1940,9 +1940,9 @@ export function CapturedBody() {
               </div>
             </div>
             <p className="hp-cp-stat">
-              <span className="tano-heading-lg">79%</span>
-              <span className="tano-body-sm">
-                of creators were already customers of a Tano brand before joining.
+              <span className="heading-lg">79%</span>
+              <span className="body-sm">
+                of creators were already customers of a Kaplun brand before joining.
               </span>
             </p>
           </div>
@@ -1980,11 +1980,11 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/petals-glass.jpg"
+                    src="/sites/kaplun/images/petals-glass.jpg"
                    loading="lazy"/>
                 </span>
                 <div className="hp-cj-scene">
-                  <span className="hp-cj-field tano-body-sm">jess.makes@gmail.com</span>
+                  <span className="hp-cj-field body-sm">jess.makes@gmail.com</span>
                   <span className="hp-cj-go">
                     <svg
                       viewBox="0 0 14 14"
@@ -2004,9 +2004,9 @@ export function CapturedBody() {
                   </span>
                 </div>
               </div>
-              <span className="hp-cj-index tano-body-mono-xs">01</span>
-              <h3 className="tano-heading-sm">Sign up</h3>
-              <p className="tano-body-md">
+              <span className="hp-cj-index body-mono-xs">01</span>
+              <h3 className="heading-sm">Sign up</h3>
+              <p className="body-md">
                 Your channels, your interests, the content you like making.
               </p>
             </li>
@@ -2031,7 +2031,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/roses-glass.jpg"
+                    src="/sites/kaplun/images/roses-glass.jpg"
                    loading="lazy"/>
                 </span>
                 <div className="hp-cj-scene" data-scene="match">
@@ -2048,11 +2048,11 @@ export function CapturedBody() {
                         height={72}
                         decoding="async"
                         style={{ color: "transparent" }}
-                        src="/sites/tano/images/tano-81.jpg"
+                        src="/sites/kaplun/images/kaplun-81.jpg"
                        loading="lazy"/>
                     </span>
                   </span>
-                  <span className="hp-cj-times tano-body-md">×</span>
+                  <span className="hp-cj-times body-md">×</span>
                   <span
                     className="hp-cj-mark"
                     style={{
@@ -2066,9 +2066,9 @@ export function CapturedBody() {
                   />
                 </div>
               </div>
-              <span className="hp-cj-index tano-body-mono-xs">02</span>
-              <h3 className="tano-heading-sm">Get matched</h3>
-              <p className="tano-body-md">
+              <span className="hp-cj-index body-mono-xs">02</span>
+              <h3 className="heading-sm">Get matched</h3>
+              <p className="body-md">
                 We bring you programmes that fit, with the details you need to decide.
               </p>
             </li>
@@ -2093,7 +2093,7 @@ export function CapturedBody() {
                       bottom: 0,
                       color: "transparent",
                     }}
-                    src="/sites/tano/images/vase-glass.jpg"
+                    src="/sites/kaplun/images/vase-glass.jpg"
                    loading="lazy"/>
                 </span>
                 <div className="hp-cj-scene">
@@ -2111,12 +2111,12 @@ export function CapturedBody() {
                         bottom: 0,
                         color: "transparent",
                       }}
-                      src="/sites/tano/images/tano-118.jpg"
+                      src="/sites/kaplun/images/kaplun-118.jpg"
                      loading="lazy"/>
                   </span>
                   <span className="hp-cj-sent">
-                    <span className="tano-body-mono-xs">The Sunshine Bouquet</span>
-                    <span className="hp-cj-pill tano-body-sm">
+                    <span className="body-mono-xs">The Sunshine Bouquet</span>
+                    <span className="hp-cj-pill body-sm">
                       <svg
                         viewBox="0 0 14 14"
                         width="100%"
@@ -2137,15 +2137,15 @@ export function CapturedBody() {
                   </span>
                 </div>
               </div>
-              <span className="hp-cj-index tano-body-mono-xs">03</span>
-              <h3 className="tano-heading-sm">Start making</h3>
-              <p className="tano-body-md">
+              <span className="hp-cj-index body-mono-xs">03</span>
+              <h3 className="heading-sm">Start making</h3>
+              <p className="body-md">
                 Take part, get support, and work towards the rewards in your programme.
               </p>
             </li>
           </ol>
           <div className="hp-band-actions hp-cj-actions">
-            <ButtonLink href={"#sign-up"} label={"Sign up to Tano"} />
+            <ButtonLink href={"#sign-up"} label={"Sign up to Kaplun"} />
           </div>
         </div>
       </section>
@@ -2156,7 +2156,7 @@ export function CapturedBody() {
             <span className="hp-title-group">
               <span className="hp-title-bind">
                 <span aria-hidden="true" className="hp-inline-icon" data-size="sm">
-                  <span className="tano-title-mark" data-tone="fill">
+                  <span className="title-mark" data-tone="fill">
                     <svg
                       viewBox="0 0 14 14"
                       width="100%"
@@ -2180,12 +2180,12 @@ export function CapturedBody() {
             </span>
           </>
         }
-        art={{ src: "/sites/tano/extras/3e4f8b0078c8fd030b423aabdaadc6cd9f27dc9c-1224x1224.jpg" }}
+        art={{ src: "/sites/kaplun/extras/3e4f8b0078c8fd030b423aabdaadc6cd9f27dc9c-1224x1224.jpg" }}
         rows={[
           {
             id: "faq.creators-more-than-one-brand",
             question: "Can I work with more than one brand?",
-            answer: "Yes. Once you’re onboarded, you can be considered for opportunities across Tano’s brands wherever you’re a suitable fit, subject to each programme’s terms.",
+            answer: "Yes. Once you’re onboarded, you can be considered for opportunities across Kaplun’s brands wherever you’re a suitable fit, subject to each programme’s terms.",
           },
           {
             id: "faq.creators-what-can-i-earn",
@@ -2195,17 +2195,17 @@ export function CapturedBody() {
           {
             id: "faq.creators-definitely-partnership",
             question: "Will I definitely get a partnership?",
-            answer: "Joining Tano allows us to match you with potentially suitable programmes. Invitations depend on brand fit, programme requirements and availability.",
+            answer: "Joining Kaplun allows us to match you with potentially suitable programmes. Invitations depend on brand fit, programme requirements and availability.",
           },
           {
             id: "faq.creators-content-in-an-ad",
             question: "What if a brand wants to use my content in an ad?",
-            answer: "That’s a separate opportunity to agree together. Tano manages the permissions, fee and usage period with you before your content is used in paid advertising.",
+            answer: "That’s a separate opportunity to agree together. Kaplun manages the permissions, fee and usage period with you before your content is used in paid advertising.",
           },
           {
             id: "faq.creators-more-questions",
             question: "I have more questions. Who should I contact?",
-            answer: "Send us an email at hello@tano.ai",
+            answer: "Send us an email at hello@kaplun.tech",
           },
         ]}
       />
@@ -2234,7 +2234,7 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/images/tano-116.jpg"
+                  src="/sites/kaplun/images/kaplun-116.jpg"
                  loading="lazy"/>
               </span>
             </span>
@@ -2253,7 +2253,7 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/images/tano-88.jpg"
+                  src="/sites/kaplun/images/kaplun-88.jpg"
                  loading="lazy"/>
               </span>
             </span>
@@ -2272,7 +2272,7 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/images/tano-105.jpg"
+                  src="/sites/kaplun/images/kaplun-105.jpg"
                  loading="lazy"/>
               </span>
             </span>
@@ -2291,7 +2291,7 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/images/tano-35.jpg"
+                  src="/sites/kaplun/images/kaplun-35.jpg"
                  loading="lazy"/>
               </span>
             </span>
@@ -2310,7 +2310,7 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/images/tano-114.jpg"
+                  src="/sites/kaplun/images/kaplun-114.jpg"
                  loading="lazy"/>
               </span>
             </span>
@@ -2329,19 +2329,19 @@ export function CapturedBody() {
                     bottom: 0,
                     color: "transparent",
                   }}
-                  src="/sites/tano/images/tano-64.jpg"
+                  src="/sites/kaplun/images/kaplun-64.jpg"
                  loading="lazy"/>
               </span>
             </span>
           </div>
           <div className="hp-closing-copy hp-cl-copy">
-            <h2 className="hp-closing-title tano-display-sm" id="creator-closing-title">
+            <h2 className="hp-closing-title display-sm" id="creator-closing-title">
               <span>Where will you take</span>
               <span>your audience next?</span>
             </h2>
-            <p className="hp-sub tano-body-para-md">
+            <p className="hp-sub body-para-md">
               It might start with a product you’ve loved for years. It might start with something
-              you’ve never tried. All of it could start with Tano.
+              you’ve never tried. All of it could start with Kaplun.
             </p>
             <form className="hp-cl-form" noValidate>
               <label className="wire-visually-hidden" htmlFor="_R_1slubpcnjb_">
@@ -2350,7 +2350,7 @@ export function CapturedBody() {
               <div className="hp-cl-row">
                 <input
                   autoComplete="email"
-                  className="hp-cl-input tano-body-md"
+                  className="hp-cl-input body-md"
                   id="_R_1slubpcnjb_"
                   placeholder="Your email address"
                   required
@@ -2358,12 +2358,12 @@ export function CapturedBody() {
                   name="email"
                   defaultValue=""
                 />
-                <Button type={"submit"} >Sign up to Tano</Button>
+                <Button type={"submit"} >Sign up to Kaplun</Button>
               </div>
               <label className="wire-contact-consent" htmlFor="_R_1slubpcnjb_-consent">
                 <input id="_R_1slubpcnjb_-consent" required type="checkbox" name="consent" />
                 <span>
-                  I agree to Tano storing and processing these details in order to respond to this
+                  I agree to Kaplun storing and processing these details in order to respond to this
                   request, as described in the{" "}
                   <Link className="wire-contact-link" href="/privacy-policy">
                     privacy policy
@@ -2371,7 +2371,7 @@ export function CapturedBody() {
                   .
                 </span>
               </label>
-              <p className="hp-cl-status tano-body-sm" id="_R_1slubpcnjb_-status" role="status" />
+              <p className="hp-cl-status body-sm" id="_R_1slubpcnjb_-status" role="status" />
             </form>
           </div>
         </div>

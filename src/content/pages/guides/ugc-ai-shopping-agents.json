@@ -2,7 +2,7 @@
   "route": "/guides/ugc-ai-shopping-agents",
   "family": "guide",
   "meta": {
-    "title": "Is Your DTC Brand's UGC Ready for AI Shopping Agents Like Meta Muse? | Tano",
+    "title": "Is Your DTC Brand's UGC Ready for AI Shopping Agents Like Meta Muse? | Kaplun",
     "description": "DTC UGC that only runs as ads misses what Meta Muse works from: posts shoppers save. How to add organic creator posts, then amplify the winners."
   },
   "hero": {
@@ -176,12 +176,12 @@
       ]
     },
     {
-      "heading": "How does Tano add organic creator posts to a UGC programme?",
+      "heading": "How does Kaplun add organic creator posts to a UGC programme?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "Tano is the creator advertising platform for consumer brands. Our AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and our in-house strategists make the calls that matter. Our monthly loop turns organic posts into ads:"
+          "html": "Kaplun is the creator advertising platform for consumer brands. Our AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and our in-house strategists make the calls that matter. Our monthly loop turns organic posts into ads:"
         },
         {
           "type": "list",
@@ -245,7 +245,7 @@
           "text": "We were trying to use a traditional affiliate platform to onboard influencers, and I think we got two in a month. […] I think we got like 130 something like that in a month, which is amazing.",
           "name": "Yasmin MacDonnell",
           "role": "Marketing Manager · Bloom & Wild",
-          "image": "/sites/tano/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
+          "image": "/sites/kaplun/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
         }
       ]
     }
@@ -265,7 +265,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Add organic creators to your UGC programme",

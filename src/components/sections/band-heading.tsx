@@ -23,21 +23,21 @@ export function BandHeading({
   titleId,
   children,
   subtitle,
-  subtitleClassName = "hp-sub tano-body-para-md",
+  subtitleClassName = "hp-sub body-para-md",
   actions,
 }: BandHeadingProps) {
   const showCue = cue || cueText != null;
   return (
     <div className="hp-band-heading" data-align={align} data-cue={showCue ? "" : undefined}>
       <div className="hp-band-heading-copy">
-        <h2 className="hp-title tano-display-xs" id={titleId}>
+        <h2 className="hp-title display-xs" id={titleId}>
           {children}
         </h2>
         {subtitle != null ? <p className={subtitleClassName}>{subtitle}</p> : null}
       </div>
       {actions != null ? <div className="hp-band-actions">{actions}</div> : null}
       {cueText ? (
-        <p aria-hidden="true" className="hp-swipe-cue tano-body-sm">
+        <p aria-hidden="true" className="hp-swipe-cue body-sm">
           {cueText}
         </p>
       ) : null}

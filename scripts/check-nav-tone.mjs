@@ -49,7 +49,7 @@ for (const { to, tone } of CASES) {
 
   // Start from the opposite tone so the layout effect has to correct before paint.
   await page.evaluate(
-    (opposite) => window.__tanoGround?.setGroundTone(opposite),
+    (opposite) => window.__groundTone?.setGroundTone(opposite),
     tone === "dark" ? "light" : "dark",
   );
   await page.waitForTimeout(800);

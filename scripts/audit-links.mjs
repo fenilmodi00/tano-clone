@@ -1,8 +1,8 @@
 import { chromium } from "playwright";
 import fs from "node:fs/promises";
-const routes = JSON.parse(await fs.readFile("docs/research/tano/routes.json", "utf8")).map(
-  (r) => r.route,
-);
+import { ROUTES } from "../src/content/routes.ts";
+
+const routes = ROUTES.map((r) => r.path);
 const b = await chromium.launch();
 const p = await b.newPage({ viewport: { width: 1568, height: 900 } });
 const links = new Set();

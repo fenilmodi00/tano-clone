@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-
-const KEY = "tano:scroll:";
+import { SCROLL_KEY } from "@/lib/scroll";
 
 /** Persist the last scroll offset so a full reload can restore it exactly. */
 export function useScrollMemory(): void {
@@ -11,7 +10,7 @@ export function useScrollMemory(): void {
     const save = () => {
       frame = 0;
       try {
-        sessionStorage.setItem(`${KEY}${location.pathname}`, String(window.scrollY));
+        sessionStorage.setItem(`${SCROLL_KEY}${location.pathname}`, String(window.scrollY));
       } catch {
         // storage can be unavailable in private modes; native restoration remains.
       }

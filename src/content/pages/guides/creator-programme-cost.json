@@ -2,7 +2,7 @@
   "route": "/guides/creator-programme-cost",
   "family": "guide",
   "meta": {
-    "title": "What Does a Creator Programme Cost? | Tano",
+    "title": "What Does a Creator Programme Cost? | Kaplun",
     "description": "What a creator programme costs in-house, through an agency or with a managed partner, and why the gap widens as you grow from 100 to 1,000 creators."
   },
   "hero": {
@@ -78,7 +78,7 @@
             ],
             [
               "Managed partner",
-              "From 100 seeded products a month with Tano, typically about $3,000. Paid on results: a fee per live post and 20% of the sales creators drive",
+              "From 100 seeded products a month with Kaplun, typically about $3,000. Paid on results: a fee per live post and 20% of the sales creators drive",
               "Rises much more slowly: systems do the repeat work, so extra creators don't need extra people, and the fee per post falls as volume grows"
             ]
           ]
@@ -140,16 +140,16 @@
       ]
     },
     {
-      "heading": "How does Tano's pricing work?",
+      "heading": "How does Kaplun's pricing work?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "<a href=\"/\">Tano</a>, the creator advertising platform for consumer brands, is paid on results. Tano earns when a creator's post goes live, and most of all through a 20% share of the sales those creators drive. It carries the upfront risk alongside you: Tano finds, onboards and sends product to every creator, and if a creator doesn't post, Tano doesn't get paid. So it only does well when it picks creators who genuinely fit your brand and make content that sells. The fee per post falls as your programme grows, so the bigger you scale, the better the value. Programmes start at 100 seeded products a month, which typically comes to about $3,000. There are no seats and no annual contract. Product, shipping, creator commissions, milestone rewards, content rights and media spend sit in your budget alongside it. Tano handles the payouts for you, so creators are paid correctly and on time for what they deliver. Every month, Tano reports CAC, ROAS and CPA with the Tano fee included, so you can see what each new customer actually cost."
+          "html": "<a href=\"/\">Kaplun</a>, the creator advertising platform for consumer brands, is paid on results. Kaplun earns when a creator's post goes live, and most of all through a 20% share of the sales those creators drive. It carries the upfront risk alongside you: Kaplun finds, onboards and sends product to every creator, and if a creator doesn't post, Kaplun doesn't get paid. So it only does well when it picks creators who genuinely fit your brand and make content that sells. The fee per post falls as your programme grows, so the bigger you scale, the better the value. Programmes start at 100 seeded products a month, which typically comes to about $3,000. There are no seats and no annual contract. Product, shipping, creator commissions, milestone rewards, content rights and media spend sit in your budget alongside it. Kaplun handles the payouts for you, so creators are paid correctly and on time for what they deliver. Every month, Kaplun reports CAC, ROAS and CPA with the Kaplun fee included, so you can see what each new customer actually cost."
         },
         {
           "type": "prose",
-          "html": "The saving comes from the repeat work. Tano's AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and in-house strategists make the calls that matter. In one programme, Tano's agents sourced and validated 2,358 creators using two hours of the brand's influencer team's time, against an estimated 754 hours to do it by hand. With Tano, <a href=\"/case-studies/skin-and-me\">Skin+Me</a> grew creator-driven sign-ups and revenue 3.5x, with acquisition costs one-third of those in its other channels."
+          "html": "The saving comes from the repeat work. Kaplun's AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and in-house strategists make the calls that matter. In one programme, Kaplun's agents sourced and validated 2,358 creators using two hours of the brand's influencer team's time, against an estimated 754 hours to do it by hand. With Kaplun, <a href=\"/case-studies/skin-and-me\">Skin+Me</a> grew creator-driven sign-ups and revenue 3.5x, with acquisition costs one-third of those in its other channels."
         }
       ]
     },
@@ -182,13 +182,13 @@
           "text": "AI doesn’t replace the human; it unlocks the human.",
           "name": "Katie McKane",
           "role": "Influencer Executive · Skin+Me",
-          "image": "/sites/tano/extras/d1fa4792f7de69a819a20a52a0503ce2b20b26d2-320x320.jpg"
+          "image": "/sites/kaplun/extras/d1fa4792f7de69a819a20a52a0503ce2b20b26d2-320x320.jpg"
         }
       ]
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Talk to us about your creator programme",

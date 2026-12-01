@@ -57,14 +57,14 @@ const GUIDE_BRANDS: Readonly<Record<string, GuideBrandProfile>> = {
   "Yasmin MacDonnell": {
     key: "bloom-and-wild",
     portrait: {
-      src: "/sites/tano/images/tano-30.jpg",
+      src: "/sites/kaplun/images/kaplun-30.jpg",
       alt: "Yasmin MacDonnell, Marketing Manager at Bloom & Wild",
     },
   },
   "Katie McKane": {
     key: "skin-and-me",
     portrait: {
-      src: "/sites/tano/images/tano-110.jpg",
+      src: "/sites/kaplun/images/kaplun-110.jpg",
       alt: "Katie McKane, Influencer Executive at Skin + Me",
     },
   },
@@ -75,7 +75,7 @@ const GUIDE_BRANDS: Readonly<Record<string, GuideBrandProfile>> = {
   "Stephanie Terziyski": {
     key: "hellofresh",
     portrait: {
-      src: "/sites/tano/images/tano-50.jpg",
+      src: "/sites/kaplun/images/kaplun-50.jpg",
       alt: "Stephanie Terziyski, Growth Influencer Marketing Manager at HelloFresh",
     },
   },
@@ -355,10 +355,10 @@ function listItemHtml(item: string, emphasize: boolean, related: boolean): strin
 }
 
 function renderBlock(block: GuideBlock, emphasize: boolean, related: boolean): ReactNode {
-  if (block.type === "subheading") return <h3 className="tano-heading-sm">{block.html}</h3>;
+  if (block.type === "subheading") return <h3 className="heading-sm">{block.html}</h3>;
   if (block.type === "prose") {
     return block.html ? (
-      <p className="tano-body-para-md wire-ink-soft">{renderInline(block.html)}</p>
+      <p className="body-para-md wire-ink-soft">{renderInline(block.html)}</p>
     ) : null;
   }
   if (block.type === "list") {
@@ -370,17 +370,15 @@ function renderBlock(block: GuideBlock, emphasize: boolean, related: boolean): R
       </li>
     ));
     return block.ordered ? (
-      <ol className="wire-legal-list wire-article-numbered tano-body-para-md wire-ink-soft">
-        {rows}
-      </ol>
+      <ol className="wire-legal-list wire-article-numbered body-para-md wire-ink-soft">{rows}</ol>
     ) : (
-      <ul className="wire-legal-list tano-body-para-md wire-ink-soft">{rows}</ul>
+      <ul className="wire-legal-list body-para-md wire-ink-soft">{rows}</ul>
     );
   }
   if (block.type === "quotes") {
     const items = (block.items ?? []).filter((item): item is string => typeof item === "string");
     return items.map((item, index) => (
-      <blockquote className="wire-article-quote tano-heading-md" key={index}>
+      <blockquote className="wire-article-quote heading-md" key={index}>
         {item}
       </blockquote>
     ));
@@ -530,7 +528,7 @@ export function GuideTemplate({ page }: { page: GuideContent }) {
                   return (
                     <div className="hp-prose-row" key={`${rowIndex}-${row.heading ?? ""}`}>
                       <div className="hp-prose-row-head">
-                        <h2 className="tano-heading-md">{row.heading}</h2>
+                        <h2 className="heading-md">{row.heading}</h2>
                       </div>
                       <div className="hp-prose-columns">
                         <div className="hp-prose-column">

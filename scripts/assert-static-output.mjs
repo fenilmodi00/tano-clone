@@ -4,10 +4,14 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { ROUTES } from "../src/content/routes.ts";
 
-const routes = JSON.parse(fs.readFileSync("docs/research/tano/routes.json", "utf8")).map(
-  (entry) => entry.route,
-);
+const EXPECTED_ROUTES = 45;
+const routes = ROUTES.map((route) => route.path);
+if (routes.length !== EXPECTED_ROUTES) {
+  console.error(`Expected ${EXPECTED_ROUTES} routes; found ${routes.length}.`);
+  process.exit(1);
+}
 const manifestPath = ".next/prerender-manifest.json";
 if (!fs.existsSync(manifestPath)) {
   console.error(`Missing ${manifestPath}; run npm run build first.`);

@@ -1,10 +1,10 @@
-# Tano clone verification baseline
+# Kaplun clone verification baseline
 
 Generated: **2026-11-27T10:07:56.647Z**
 
 Matrix: **44 routes × 1568 / 1440 / 1024 / 390 px**, viewport height **900 px**, DPR 1, `prefers-reduced-motion: no-preference`.
 
-Source: `https://www.tano.ai` (live). Local: `http://127.0.0.1:3000`.
+Source: `https://www.kaplun.tech` (live). Local: `http://127.0.0.1:3000`.
 This is a **baseline**, not a pass/fail gate. Motion and video bands are measured but excluded from the strict static percentage.
 
 ## Method
@@ -35,10 +35,10 @@ Capture window: **2026-11-27T09:31:45.949Z** to **2026-11-27T10:07:17.860Z**. Pa
 | `/case-studies/papier` | 0.35 / 3.86 | 0.39 / 4.13 | 0.32 / 3.86 | n/a / 2.52 |
 | `/case-studies/skin-and-me` | 0.35 / 3.08 | 0.38 / 3.43 | 0.46 / 2.48 | 1.01 / 1.91 |
 | `/compare` | 1.92 / 1.24 | 2.09 / 0.83 | 2.59 / 1.11 | 4.43 / 1.94 |
-| `/compare/agentio-vs-tano` | 0.44 / 0.48 | 0.47 / 0.43 | 0.34 / 0.48 | 0.79 / 0.75 |
-| `/compare/grin-vs-tano` | 0.22 / 0.24 | 0.23 / 0.26 | 0.14 / 0.25 | 0.30 / 0.47 |
-| `/compare/ltk-vs-tano` | 0.44 / 0.43 | 0.48 / 0.44 | 0.43 / 0.50 | 0.94 / 0.88 |
-| `/compare/shopmy-vs-tano` | 0.35 / 0.33 | 0.38 / 0.40 | 0.34 / 0.39 | 0.73 / 0.77 |
+| `/compare/agentio-vs-kaplun` | 0.44 / 0.48 | 0.47 / 0.43 | 0.34 / 0.48 | 0.79 / 0.75 |
+| `/compare/grin-vs-kaplun` | 0.22 / 0.24 | 0.23 / 0.26 | 0.14 / 0.25 | 0.30 / 0.47 |
+| `/compare/ltk-vs-kaplun` | 0.44 / 0.43 | 0.48 / 0.44 | 0.43 / 0.50 | 0.94 / 0.88 |
+| `/compare/shopmy-vs-kaplun` | 0.35 / 0.33 | 0.38 / 0.40 | 0.34 / 0.39 | 0.73 / 0.77 |
 | `/for-creators` | 7.95 / 11.47 | 7.70 / 10.66 | 8.25 / 10.64 | 6.34 / 7.92 |
 | `/guides` | 1.42 / 0.99 | 1.54 / 1.11 | 2.02 / 1.40 | 3.77 / 2.53 |
 | `/guides/creator-ads` | 0.69 / 0.78 | 0.75 / 0.69 | 0.82 / 0.77 | 1.87 / 1.59 |
@@ -56,7 +56,7 @@ Capture window: **2026-11-27T09:31:45.949Z** to **2026-11-27T10:07:17.860Z**. Pa
 | `/guides/usage-rights-pricing` | 0.49 / 0.46 | 0.54 / 0.48 | 0.45 / 0.51 | 1.08 / 0.99 |
 | `/guides/win-on-meta-muse-with-creators` | 0.30 / 0.36 | 0.33 / 0.35 | 0.24 / 0.39 | 0.57 / 0.63 |
 | `/news` | 1.82 / 1.16 | 1.98 / 1.06 | 1.63 / 0.97 | 0.17 / 0.70 |
-| `/news/tano-raises-4m-seed-round` | 0.08 / 0.18 | 0.08 / 0.37 | 0.12 / 0.29 | 0.29 / 0.38 |
+| `/news/kaplun-raises-4m-seed-round` | 0.08 / 0.18 | 0.08 / 0.37 | 0.12 / 0.29 | 0.29 / 0.38 |
 | `/playbooks` | 1.29 / 0.54 | 1.41 / 0.64 | 1.68 / 1.02 | 3.02 / 1.47 |
 | `/playbooks/content-analysis-framework` | 0.08 / 0.14 | 1.40 / 2.04 (Δh-4) | 1.64 / 2.26 (Δh-4) | 0.32 / 0.48 |
 | `/playbooks/creator-discovery` | 0.07 / 0.15 | 1.45 / 1.98 (Δh-4) | 1.72 / 2.29 (Δh-4) | 0.27 / 0.46 |
@@ -106,7 +106,7 @@ Coverage: **176/176** route/width pairs captured; **0** errors; 44 routes.
 | 4 | `/for-creators` | 390 | 6.34% | 7.92% | 0 | section.hp-band.hp-closing-band.hp-cl (30.89%) |
 | 5 | `/compare` | 390 | 4.43% | 1.94% | 0 | section.hp-band (4.43%) |
 | 6 | `/guides` | 390 | 3.77% | 2.53% | 0 | section.hp-band (4.12%) |
-| 7 | `/playbooks` | 390 | 3.02% | 1.47% | 0 | section.hp-band.tano (4.83%) |
+| 7 | `/playbooks` | 390 | 3.02% | 1.47% | 0 | section.hp-band.ds (4.83%) |
 | 8 | `/compare` | 1024 | 2.59% | 1.11% | 0 | section.hp-band (2.59%) |
 | 9 | `/careers/product-security-engineer` | 390 | 2.28% | 1.94% | 0 | section.hp-band (2.41%) |
 | 10 | `/case-studies/hellofresh` | 390 | 2.21% | 2.01% | 0 | div.wire-legal-body.wire-study-body (2.21%) |
@@ -145,18 +145,18 @@ Only bands classified static. `pct` is same-Y comparison; `innerPct` is each ban
 | 6 | `/careers/product-engineer` | 1440 | `section.hp-band` | 4.96% | 4.96% | 0 | 0 |
 | 7 | `/careers/product-security-engineer` | 1440 | `section.hp-band` | 4.96% | 4.96% | 0 | 0 |
 | 8 | `/careers/senior-account-manager` | 1440 | `section.hp-band` | 4.96% | 4.96% | 0 | 0 |
-| 9 | `/playbooks` | 390 | `section.hp-band.tano` | 4.83% | 4.83% | 0 | 0 |
+| 9 | `/playbooks` | 390 | `section.hp-band.ds` | 4.83% | 4.83% | 0 | 0 |
 | 10 | `/careers/product-engineer` | 1568 | `section.hp-band` | 4.55% | 4.55% | 0 | 0 |
 | 11 | `/careers/product-security-engineer` | 1568 | `section.hp-band` | 4.55% | 4.55% | 0 | 0 |
 | 12 | `/careers/senior-account-manager` | 1568 | `section.hp-band` | 4.55% | 4.55% | 0 | 0 |
 | 13 | `/compare` | 390 | `section.hp-band` | 4.43% | 4.43% | 0 | 0 |
 | 14 | `/guides` | 390 | `section.hp-band` | 4.12% | 4.12% | 0 | 0 |
-| 15 | `/compare/agentio-vs-tano` | 390 | `section.hp-band` | 3.85% | 3.85% | 0 | 0 |
+| 15 | `/compare/agentio-vs-kaplun` | 390 | `section.hp-band` | 3.85% | 3.85% | 0 | 0 |
 | 16 | `/guides` | 390 | `section.hp-band` | 3.63% | 3.63% | 0 | 0 |
 | 17 | `/guides` | 390 | `section.hp-band` | 3.57% | 3.57% | 0 | 0 |
-| 18 | `/compare/ltk-vs-tano` | 390 | `section.hp-band` | 3.40% | 3.40% | 0 | 0 |
+| 18 | `/compare/ltk-vs-kaplun` | 390 | `section.hp-band` | 3.40% | 3.40% | 0 | 0 |
 | 19 | `/use-cases/drive-revenue` | 390 | `section.hp-band.hp-logo-band` | 2.99% | 2.99% | 0 | 0 |
-| 20 | `/playbooks` | 1024 | `section.hp-band.tano` | 2.95% | 2.95% | 0 | 0 |
+| 20 | `/playbooks` | 1024 | `section.hp-band.ds` | 2.95% | 2.95% | 0 | 0 |
 | 21 | `/playbooks/self-funding-seeding-affiliate` | 1024 | `section.hp-band` | 2.94% | 0.00% | -4 | 0 |
 | 22 | `/playbooks/creator-discovery` | 1024 | `section.hp-band` | 2.86% | 0.00% | -4 | 0 |
 | 23 | `/` | 1024 | `section.hp-band` | 2.76% | 2.76% | 0 | 0 |
@@ -221,8 +221,9 @@ Motion/video bands are diagnostic only. Video bands are frozen at the first fram
 
 ## Reproduce
 
+Run from the repository root:
+
 ```bash
-cd /home/boxd/tano-clone
 node scripts/verify-all.mjs --widths 1568,1440,1024,390 --concurrency 3
 node scripts/compare-motion.mjs --scene all --width 1568
 node scripts/verify-all.mjs --report-only

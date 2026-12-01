@@ -81,7 +81,7 @@ export function ReelCard({
         <span aria-hidden="true" className="wire-reel-fade" />
         <span aria-label={logoLabel} className="wire-reel-logo" role="img" style={maskStyle} />
         {href ? (
-          <Link className="wire-reel-cta tano-heading-xs" href={href} tabIndex={-1}>
+          <Link className="wire-reel-cta heading-xs" href={href} tabIndex={-1}>
             {cta}
           </Link>
         ) : null}

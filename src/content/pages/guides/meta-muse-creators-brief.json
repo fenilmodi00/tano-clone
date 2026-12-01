@@ -2,7 +2,7 @@
   "route": "/guides/meta-muse-creators-brief",
   "family": "guide",
   "meta": {
-    "title": "What DTC Brands Should Tell Their Creators About Meta Muse | Tano",
+    "title": "What DTC Brands Should Tell Their Creators About Meta Muse | Kaplun",
     "description": "What Meta Muse means for creators, what DTC brands should tell them, how to label posts, and a ready-made brief and creator pack to send today."
   },
   "hero": {
@@ -230,12 +230,12 @@
       ]
     },
     {
-      "heading": "How does Tano help brands brief and reward creators?",
+      "heading": "How does Kaplun help brands brief and reward creators?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "Tano is the creator advertising platform for consumer brands. Our AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and our in-house strategists make the calls that matter. Your brief reaches each creator through our monthly loop:"
+          "html": "Kaplun is the creator advertising platform for consumer brands. Our AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and our in-house strategists make the calls that matter. Your brief reaches each creator through our monthly loop:"
         },
         {
           "type": "list",
@@ -299,7 +299,7 @@
           "text": "We were trying to use a traditional affiliate platform to onboard influencers, and I think we got two in a month. […] I think we got like 130 something like that in a month, which is amazing.",
           "name": "Yasmin MacDonnell",
           "role": "Marketing Manager · Bloom & Wild",
-          "image": "/sites/tano/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
+          "image": "/sites/kaplun/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
         }
       ]
     }
@@ -319,7 +319,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Plan your always-on creator programme",

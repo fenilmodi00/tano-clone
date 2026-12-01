@@ -5,6 +5,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import { DRAWER_OPEN_EVENT, MOBILE_MENU_ID } from "@/lib/forms";
+
 const TALK_TO_US_PATH = "/talk-to-us";
 const FOCUSABLE_SELECTOR = [
   "a[href]",
@@ -124,7 +126,7 @@ function CountrySelect() {
   return (
     <span className="wire-contact-select" data-size="dial">
       <select
-        aria-describedby="tano-drawer-country-name"
+        aria-describedby="drawer-country-name"
         aria-label="Country code"
         defaultValue="GB"
         name="countryCode"
@@ -146,45 +148,39 @@ function DrawerForm() {
   return (
     <div className="wire-contact-card" data-current-step={1}>
       <div className="wire-contact-head">
-        <h2 className="tano-heading-md">
+        <h2 className="heading-md">
           Tell us about your brand, and we’ll tell you how we can help.
         </h2>
-        <p className="tano-body-md wire-ink-soft">
+        <p className="body-md wire-ink-soft">
           Want to reach out by email? Find us at{" "}
-          <a className="wire-contact-link" href="mailto:team@tano.ai">
-            team@tano.ai
+          <a className="wire-contact-link" href="mailto:team@kaplun.tech">
+            team@kaplun.tech
           </a>
         </p>
       </div>
-      <form className="wire-contact-form" id="tano-drawer-form" noValidate>
+      <form className="wire-contact-form" id="drawer-form" noValidate>
         <div className="wire-contact-fields">
-          <p className="wire-contact-group tano-heading-xs" data-field="group-you" data-step={1}>
-            <span className="wire-contact-step tano-body-sm">Step 1 of 2</span>
+          <p className="wire-contact-group heading-xs" data-field="group-you" data-step={1}>
+            <span className="wire-contact-step body-sm">Step 1 of 2</span>
             About you
           </p>
 
           <div className="wire-contact-field" data-field="name" data-span="half" data-step={1}>
-            <label htmlFor="tano-drawer-name">Name</label>
+            <label htmlFor="drawer-name">Name</label>
             <div className="wire-contact-control">
-              <input autoComplete="name" id="tano-drawer-name" name="name" required type="text" />
+              <input autoComplete="name" id="drawer-name" name="name" required type="text" />
             </div>
           </div>
 
           <div className="wire-contact-field" data-field="email" data-span="half" data-step={1}>
-            <label htmlFor="tano-drawer-email">Work email</label>
+            <label htmlFor="drawer-email">Work email</label>
             <div className="wire-contact-control">
-              <input
-                autoComplete="email"
-                id="tano-drawer-email"
-                name="email"
-                required
-                type="email"
-              />
+              <input autoComplete="email" id="drawer-email" name="email" required type="email" />
             </div>
           </div>
 
-          <p className="wire-contact-group tano-heading-xs" data-field="group-brand" data-step={2}>
-            <span className="wire-contact-step tano-body-sm">Step 2 of 2</span>
+          <p className="wire-contact-group heading-xs" data-field="group-brand" data-step={2}>
+            <span className="wire-contact-step body-sm">Step 2 of 2</span>
             About your brand
           </p>
 
@@ -194,11 +190,11 @@ function DrawerForm() {
             data-span="half"
             data-step={2}
           >
-            <label htmlFor="tano-drawer-brandWebsite">Brand website</label>
+            <label htmlFor="drawer-brandWebsite">Brand website</label>
             <div className="wire-contact-control">
               <input
                 autoComplete="url"
-                id="tano-drawer-brandWebsite"
+                id="drawer-brandWebsite"
                 inputMode="url"
                 name="brandWebsite"
                 placeholder="yourbrand.com"
@@ -214,10 +210,10 @@ function DrawerForm() {
             data-span="half"
             data-step={2}
           >
-            <label htmlFor="tano-drawer-companyType">Company type</label>
+            <label htmlFor="drawer-companyType">Company type</label>
             <div className="wire-contact-control">
               <SourceSelect
-                id="tano-drawer-companyType"
+                id="drawer-companyType"
                 name="companyType"
                 options={COMPANY_TYPE_OPTIONS}
               />
@@ -230,10 +226,10 @@ function DrawerForm() {
             data-span="half"
             data-step={2}
           >
-            <label htmlFor="tano-drawer-monthlyAdSpendBand">Monthly ad spend</label>
+            <label htmlFor="drawer-monthlyAdSpendBand">Monthly ad spend</label>
             <div className="wire-contact-control">
               <SourceSelect
-                id="tano-drawer-monthlyAdSpendBand"
+                id="drawer-monthlyAdSpendBand"
                 name="monthlyAdSpendBand"
                 options={AD_SPEND_OPTIONS}
               />
@@ -246,12 +242,12 @@ function DrawerForm() {
             data-span="half"
             data-step={2}
           >
-            <label htmlFor="tano-drawer-sellsPhysicalProducts">
+            <label htmlFor="drawer-sellsPhysicalProducts">
               Do you sell physical products online?
             </label>
             <div className="wire-contact-control">
               <SourceSelect
-                id="tano-drawer-sellsPhysicalProducts"
+                id="drawer-sellsPhysicalProducts"
                 name="sellsPhysicalProducts"
                 options={PHYSICAL_PRODUCTS_OPTIONS}
               />
@@ -264,12 +260,10 @@ function DrawerForm() {
             data-span="half"
             data-step={2}
           >
-            <label htmlFor="tano-drawer-creatorActivity">
-              Current creator or affiliate activity
-            </label>
+            <label htmlFor="drawer-creatorActivity">Current creator or affiliate activity</label>
             <div className="wire-contact-control">
               <SourceSelect
-                id="tano-drawer-creatorActivity"
+                id="drawer-creatorActivity"
                 name="creatorActivity"
                 options={CREATOR_ACTIVITY_OPTIONS}
               />
@@ -277,9 +271,9 @@ function DrawerForm() {
           </div>
 
           <div className="wire-contact-field" data-field="role" data-span="half" data-step={2}>
-            <label htmlFor="tano-drawer-role">Your role</label>
+            <label htmlFor="drawer-role">Your role</label>
             <div className="wire-contact-control">
-              <SourceSelect id="tano-drawer-role" name="role" options={ROLE_OPTIONS} />
+              <SourceSelect id="drawer-role" name="role" options={ROLE_OPTIONS} />
             </div>
           </div>
 
@@ -289,20 +283,20 @@ function DrawerForm() {
             data-span="full"
             data-step={1}
           >
-            <label htmlFor="tano-drawer-phoneNumber">Phone number (optional)</label>
+            <label htmlFor="drawer-phoneNumber">Phone number (optional)</label>
             <div className="wire-contact-control">
               <div className="wire-contact-phone">
                 <CountrySelect />
                 <input
                   autoComplete="tel"
-                  id="tano-drawer-phoneNumber"
+                  id="drawer-phoneNumber"
                   inputMode="tel"
                   name="phoneNumber"
                   placeholder="+44 7700 900123"
                   type="tel"
                 />
               </div>
-              <p className="wire-visually-hidden" id="tano-drawer-country-name">
+              <p className="wire-visually-hidden" id="drawer-country-name">
                 United Kingdom
               </p>
             </div>
@@ -314,10 +308,10 @@ function DrawerForm() {
             data-span="full"
             data-step={2}
           >
-            <label htmlFor="tano-drawer-hearAboutUs">Where did you hear about us?</label>
+            <label htmlFor="drawer-hearAboutUs">Where did you hear about us?</label>
             <div className="wire-contact-control">
               <SourceSelect
-                id="tano-drawer-hearAboutUs"
+                id="drawer-hearAboutUs"
                 name="hearAboutUs"
                 options={HEAR_ABOUT_US_OPTIONS}
               />
@@ -325,18 +319,18 @@ function DrawerForm() {
           </div>
 
           <div className="wire-contact-field" data-field="message" data-span="full" data-step={2}>
-            <label htmlFor="tano-drawer-message">Message (optional)</label>
+            <label htmlFor="drawer-message">Message (optional)</label>
             <div className="wire-contact-control">
-              <textarea id="tano-drawer-message" name="message" />
+              <textarea id="drawer-message" name="message" />
             </div>
           </div>
         </div>
 
         <div className="wire-contact-closing" data-step={2}>
-          <label className="wire-contact-consent" htmlFor="tano-drawer-consent">
-            <input id="tano-drawer-consent" name="consent" required type="checkbox" />
+          <label className="wire-contact-consent" htmlFor="drawer-consent">
+            <input id="drawer-consent" name="consent" required type="checkbox" />
             <span>
-              I agree to Tano storing and processing these details in order to respond to this
+              I agree to Kaplun storing and processing these details in order to respond to this
               request, as described in the{" "}
               <Link className="wire-contact-link" href="/privacy-policy">
                 privacy policy
@@ -351,18 +345,18 @@ function DrawerForm() {
         <div className="wire-contact-actions">
           <span className="wire-spectrum-glow wire-contact-submit">
             <button
-              className="tano-button"
+              className="button"
               data-material="surface"
               data-size="md"
               data-variant="primary"
               type="submit"
             >
-              <span aria-hidden="true" className="tano-button__glow" />
-              <span aria-hidden="true" className="tano-button__edge" />
-              <span aria-hidden="true" className="tano-button__fill" />
-              <span className="tano-button__label">
+              <span aria-hidden="true" className="button__glow" />
+              <span aria-hidden="true" className="button__edge" />
+              <span aria-hidden="true" className="button__fill" />
+              <span className="button__label">
                 Continue
-                <span aria-hidden="true" className="tano-button__icon tano-button__icon--chevron">
+                <span aria-hidden="true" className="button__icon button__icon--chevron">
                   <SourceChevron />
                 </span>
               </span>
@@ -400,7 +394,7 @@ export function MobileNav() {
     body.style.overflow = "hidden";
     return () => {
       html.style.overflow = previousHtmlOverflow;
-      const menu = document.getElementById("tano-mobile-menu");
+      const menu = document.getElementById(MOBILE_MENU_ID);
       if (menu?.getAttribute("data-open") !== "true") {
         body.style.overflow = previousBodyOverflow === "hidden" ? "" : previousBodyOverflow;
       }
@@ -481,7 +475,7 @@ export function MobileNav() {
       /* The mobile menu also writes body overflow; the dialog owns it now. */
       document.documentElement.style.overflow = "hidden";
       document.body.style.overflow = "hidden";
-      document.dispatchEvent(new CustomEvent("tano:drawer-open", { detail: { dialog } }));
+      document.dispatchEvent(new CustomEvent(DRAWER_OPEN_EVENT, { detail: { dialog } }));
     });
     return () => window.cancelAnimationFrame(frame);
   }, [phase]);

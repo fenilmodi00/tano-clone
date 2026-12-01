@@ -2,25 +2,25 @@
   "route": "/for-creators",
   "family": "for-creators",
   "meta": {
-    "title": "For Creators | Tano",
-    "description": "Work with brands that fit your life. Clear briefs, real products, paid on time, and support from Tano’s strategists on every post."
+    "title": "For Creators | Kaplun",
+    "description": "Work with brands that fit your life. Clear briefs, real products, paid on time, and support from Kaplun’s strategists on every post."
   },
   "hero": {
     "title": "There’s a brand story waiting that only you can tell.",
     "paragraphs": [
-      "The skincare step you never skip. The delivery that made someone’s day. The thing you keep recommending to friends. Tano finds brands that fit your life, then helps you grow as a creator through organic promotions."
+      "The skincare step you never skip. The delivery that made someone’s day. The thing you keep recommending to friends. Kaplun finds brands that fit your life, then helps you grow as a creator through organic promotions."
     ],
     "actions": [
       {
-        "label": "Sign up to Tano",
+        "label": "Sign up to Kaplun",
         "href": "#sign-up"
       },
       {
         "label": "Log in",
-        "href": "https://partners.tano.ai/partner/login"
+        "href": "https://app.kaplun.tech/auth/sign-in"
       }
     ],
-    "media": "/sites/tano/extras/d5a0904e3b8a8b1c3dba9be9378b9898e11690f6-432x768.jpg"
+    "media": "/sites/kaplun/extras/d5a0904e3b8a8b1c3dba9be9378b9898e11690f6-432x768.jpg"
   },
   "sections": [
     {
@@ -87,7 +87,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "You try a product, find an angle that feels like you, and learn from the response. Work with Tano and partner with brands that work for you, posting over time to grow your following and earn product rewards."
+          "html": "You try a product, find an angle that feels like you, and learn from the response. Work with Kaplun and partner with brands that work for you, posting over time to grow your following and earn product rewards."
         },
         {
           "type": "cards",
@@ -122,14 +122,14 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Some partnerships start with a product already on your shelf, others with something new that becomes part of your everyday. Tano’s programme strategists pair you with content you like making, and an audience who wants to watch."
+          "html": "Some partnerships start with a product already on your shelf, others with something new that becomes part of your everyday. Kaplun’s programme strategists pair you with content you like making, and an audience who wants to watch."
         },
         {
           "type": "stats",
           "items": [
             {
               "value": "79%",
-              "label": "of creators were already customers of a Tano brand before joining."
+              "label": "of creators were already customers of a Kaplun brand before joining."
             }
           ]
         }
@@ -170,7 +170,7 @@
           "items": [
             {
               "title": "Can I work with more than one brand?",
-              "body": "Yes. Once you’re onboarded, you can be considered for opportunities across Tano’s brands wherever you’re a suitable fit, subject to each programme’s terms."
+              "body": "Yes. Once you’re onboarded, you can be considered for opportunities across Kaplun’s brands wherever you’re a suitable fit, subject to each programme’s terms."
             },
             {
               "title": "What can I earn?",
@@ -178,15 +178,15 @@
             },
             {
               "title": "Will I definitely get a partnership?",
-              "body": "Joining Tano allows us to match you with potentially suitable programmes. Invitations depend on brand fit, programme requirements and availability."
+              "body": "Joining Kaplun allows us to match you with potentially suitable programmes. Invitations depend on brand fit, programme requirements and availability."
             },
             {
               "title": "What if a brand wants to use my content in an ad?",
-              "body": "That’s a separate opportunity to agree together. Tano manages the permissions, fee and usage period with you before your content is used in paid advertising."
+              "body": "That’s a separate opportunity to agree together. Kaplun manages the permissions, fee and usage period with you before your content is used in paid advertising."
             },
             {
               "title": "I have more questions. Who should I contact?",
-              "body": "Send us an email at hello@tano.ai"
+              "body": "Send us an email at hello@kaplun.tech"
             }
           ]
         }
@@ -198,7 +198,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "It might start with a product you’ve loved for years. It might start with something you’ve never tried. All of it could start with Tano."
+          "html": "It might start with a product you’ve loved for years. It might start with something you’ve never tried. All of it could start with Kaplun."
         }
       ]
     }
@@ -206,7 +206,7 @@
   "faq": [
     {
       "q": "Can I work with more than one brand?",
-      "a": "Yes. Once you’re onboarded, you can be considered for opportunities across Tano’s brands wherever you’re a suitable fit, subject to each programme’s terms."
+      "a": "Yes. Once you’re onboarded, you can be considered for opportunities across Kaplun’s brands wherever you’re a suitable fit, subject to each programme’s terms."
     },
     {
       "q": "What can I earn?",
@@ -214,15 +214,15 @@
     },
     {
       "q": "Will I definitely get a partnership?",
-      "a": "Joining Tano allows us to match you with potentially suitable programmes. Invitations depend on brand fit, programme requirements and availability."
+      "a": "Joining Kaplun allows us to match you with potentially suitable programmes. Invitations depend on brand fit, programme requirements and availability."
     },
     {
       "q": "What if a brand wants to use my content in an ad?",
-      "a": "That’s a separate opportunity to agree together. Tano manages the permissions, fee and usage period with you before your content is used in paid advertising."
+      "a": "That’s a separate opportunity to agree together. Kaplun manages the permissions, fee and usage period with you before your content is used in paid advertising."
     },
     {
       "q": "I have more questions. Who should I contact?",
-      "a": "Send us an email at hello@tano.ai"
+      "a": "Send us an email at hello@kaplun.tech"
     }
   ]
 }

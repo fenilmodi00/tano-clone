@@ -2,7 +2,7 @@
   "route": "/guides/usage-rights-pricing",
   "family": "guide",
   "meta": {
-    "title": "How to Price Whitelisting and Usage Rights Fees for Creators | Tano",
+    "title": "How to Price Whitelisting and Usage Rights Fees for Creators | Kaplun",
     "description": "How to price usage rights and whitelisting for a winning creator post: whether to license it, what you pay for, typical rates, product-paid creators and renewals."
   },
   "hero": {
@@ -126,26 +126,26 @@
       ]
     },
     {
-      "heading": "How does Tano handle usage rights?",
+      "heading": "How does Kaplun handle usage rights?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "<a href=\"/\">Tano</a> is the creator advertising platform for consumer brands. Most Tano creators are nano and micro creators, paid in product, commission on sales and milestone rewards, so usage is handled post by post and cleared before anything runs:"
+          "html": "<a href=\"/\">Kaplun</a> is the creator advertising platform for consumer brands. Most Kaplun creators are nano and micro creators, paid in product, commission on sales and milestone rewards, so usage is handled post by post and cleared before anything runs:"
         },
         {
           "type": "list",
           "ordered": false,
           "items": [
-            "Ad suitability check. Before recommending a post for paid use, Tano checks it for audio licensing, link stickers, third-party footage and other brands in frame.",
-            "Fee benchmarked, then agreed. Tano benchmarks the fee against its own data on what usage rights cost across its programmes, by creator size and licence length, so you don't pay above market. You approve the range, and Tano negotiates within it.",
-            "Signed licence, creator paid. The creator signs the agreement in Tano's creator portal and shares the partnership ad code, and Tano handles the whitelisting.",
-            "Licence expiry visible. The licence starts on the day the ad first runs. Through Tano's Meta integration, creator ads run in your own ad account with licence end dates enforced, and Tano offers renewal before a licence expires."
+            "Ad suitability check. Before recommending a post for paid use, Kaplun checks it for audio licensing, link stickers, third-party footage and other brands in frame.",
+            "Fee benchmarked, then agreed. Kaplun benchmarks the fee against its own data on what usage rights cost across its programmes, by creator size and licence length, so you don't pay above market. You approve the range, and Kaplun negotiates within it.",
+            "Signed licence, creator paid. The creator signs the agreement in Kaplun's creator portal and shares the partnership ad code, and Kaplun handles the whitelisting.",
+            "Licence expiry visible. The licence starts on the day the ad first runs. Through Kaplun's Meta integration, creator ads run in your own ad account with licence end dates enforced, and Kaplun offers renewal before a licence expires."
           ]
         },
         {
           "type": "prose",
-          "html": "Top performers are invited to specific briefs with usage rights included from the start, and each ad's results shape the licences Tano buys next. In Tano's <a href=\"/case-studies/bloom-and-wild\">Bloom &amp; Wild programme</a>, creator-led paid ads delivered 125% higher click-through rates, 10% lower cost per acquisition and 13% higher return on ad spend."
+          "html": "Top performers are invited to specific briefs with usage rights included from the start, and each ad's results shape the licences Kaplun buys next. In Kaplun's <a href=\"/case-studies/bloom-and-wild\">Bloom &amp; Wild programme</a>, creator-led paid ads delivered 125% higher click-through rates, 10% lower cost per acquisition and 13% higher return on ad spend."
         }
       ]
     },
@@ -205,7 +205,7 @@
           "text": "We were trying to use a traditional affiliate platform to onboard influencers, and I think we got two in a month. […] I think we got like 130 something like that in a month, which is amazing.",
           "name": "Yasmin MacDonnell",
           "role": "Marketing Manager · Bloom & Wild",
-          "image": "/sites/tano/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
+          "image": "/sites/kaplun/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
         }
       ]
     }
@@ -229,7 +229,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Talk to us about your creator ads programme",

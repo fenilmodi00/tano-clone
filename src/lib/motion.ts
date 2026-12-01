@@ -1,5 +1,5 @@
 /**
- * Shared motion primitives for the cloned Tano site.
+ * Shared motion primitives for the cloned Kaplun site.
  *
  * The source keeps these inline in its bundles. They live here so the scroll
  * driven behaviour modules (ground tone, decks, marquees) share one clamp,

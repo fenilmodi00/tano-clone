@@ -13,7 +13,7 @@ export type RoleTagsProps = {
 export function RoleTags({ department, location, employmentType, openingsLabel }: RoleTagsProps) {
   return (
     <ul aria-label="Role details" className="hp-role-tags">
-      <li className="hp-role-tag tano-body-sm">
+      <li className="hp-role-tag body-sm">
         <span aria-hidden="true" className="hp-role-tag-icon">
           <svg
             viewBox="0 0 14 14"
@@ -33,7 +33,7 @@ export function RoleTags({ department, location, employmentType, openingsLabel }
         </span>
         {department}
       </li>
-      <li className="hp-role-tag tano-body-sm">
+      <li className="hp-role-tag body-sm">
         <span aria-hidden="true" className="hp-role-tag-icon">
           <svg
             viewBox="0 0 14 14"
@@ -53,7 +53,7 @@ export function RoleTags({ department, location, employmentType, openingsLabel }
         </span>
         {location}
       </li>
-      <li className="hp-role-tag tano-body-sm">
+      <li className="hp-role-tag body-sm">
         <span aria-hidden="true" className="hp-role-tag-icon">
           <svg
             viewBox="0 0 14 14"
@@ -73,7 +73,7 @@ export function RoleTags({ department, location, employmentType, openingsLabel }
         </span>
         {employmentType}
       </li>
-      {openingsLabel ? <li className="hp-role-tag tano-body-sm">{openingsLabel}</li> : null}
+      {openingsLabel ? <li className="hp-role-tag body-sm">{openingsLabel}</li> : null}
     </ul>
   );
 }
@@ -110,10 +110,10 @@ export function RoleClosing({
       data-padding="xl"
     >
       <div className="hp-container hp-rp-close">
-        <h2 className="tano-display-xs" id="role-close">
+        <h2 className="display-xs" id="role-close">
           {title}
         </h2>
-        <p className="tano-body-para-md hp-rp-soft">{body}</p>
+        <p className="body-para-md hp-rp-soft">{body}</p>
         <div>
           <RoleApplyButton roleTitle={roleTitle} />
         </div>
@@ -148,7 +148,7 @@ export function RoleHero({
     >
       <HeroGlow />
       <div className="hp-container hp-rp-hero-copy">
-        <Link className="hp-rp-back tano-body-mono-sm" href="/careers">
+        <Link className="hp-rp-back body-mono-sm" href="/careers">
           <span aria-hidden="true" className="hp-rp-back-mark">
             <svg
               aria-hidden="true"
@@ -171,7 +171,7 @@ export function RoleHero({
           employmentType={employmentType}
           openingsLabel={openingsLabel}
         />
-        <h1 className="tano-display-md" id="role-title">
+        <h1 className="display-md" id="role-title">
           {title}
         </h1>
         <div>

@@ -2,8 +2,8 @@
   "route": "/playbooks/self-funding-seeding-affiliate",
   "family": "playbook",
   "meta": {
-    "title": "Free Seeding → Affiliate Playbook | Tano",
-    "description": "How to build a creator programme that pays for itself — from gifting to affiliates to whitelisted ads. Free from Tano."
+    "title": "Free Seeding → Affiliate Playbook | Kaplun",
+    "description": "How to build a creator programme that pays for itself — from gifting to affiliates to whitelisted ads. Free from Kaplun."
   },
   "hero": {
     "eyebrow": "Free · Playbook",
@@ -42,7 +42,7 @@
   ],
   "closing": {
     "title": "Ready to build a programme that pays for itself?",
-    "body": "Book a call with the Tano team to see how we run seeding-to-affiliate programmes for brands like Bloom & Wild, Skin+Me, and Gousto.",
+    "body": "Book a call with the Kaplun team to see how we run seeding-to-affiliate programmes for brands like Bloom & Wild, Skin+Me, and Gousto.",
     "cta": {
       "label": "Book a Call",
       "href": "/talk-to-us"

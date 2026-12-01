@@ -2,7 +2,7 @@ import { ClosingBand } from "@/components/sections/closing-band";
 import { LinkCardGrid } from "@/components/sections/link-card-grid";
 import { UseCaseHero } from "@/components/sections/use-case-hero";
 
-/* Generated from the captured Tano SSR markup. Edit with care: styles live in src/styles/design-system.css. */
+/* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
     <main id="main">
@@ -65,7 +65,7 @@ export function CapturedBody() {
           },
           {
             title: "Trybe alternatives: when DTC brands outgrow it and where they go",
-            body: "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Tano.",
+            body: "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Kaplun.",
             href: "/guides/trybe-alternatives",
           },
         ]}
@@ -106,7 +106,7 @@ export function CapturedBody() {
       <ClosingBand
         body="Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand."
         cta={{ href: "/talk-to-us", label: "Get started" }}
-        lines={["See if Tano fits", "your programme."]}
+        lines={["See if Kaplun fits", "your programme."]}
       />
     </main>
   );

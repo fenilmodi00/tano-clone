@@ -1,8 +1,8 @@
-# Tano.ai — full reverse-engineering + pixel/motion clone plan
+# Kaplun — full reverse-engineering + pixel/motion clone plan
 
-Status: executing. Source evidence: `~/tano` (44 captured routes, compiled CSS, JS bundles, 44 full-page screenshots, section maps, videos). Local app: `~/tano-clone` (Next.js 16 / React 19 / TS strict / Tailwind v4 + GSAP).
+Status: executing. Source evidence: `docs/research/source/` (44 captured routes, page HTML/JSON, full-page screenshots, section maps, motion/state inventories, asset map). Local app: this repository (Next.js 16 / React 19 / TypeScript strict, ported design-system CSS; no Tailwind or GSAP).
 
-Non-goal: deploy, publish, or represent the clone as Tano. Brand assets and copy remain Tano Limited's property; this is a local reference rebuild.
+Non-goal: deploy, publish, or represent the clone as Kaplun. Brand assets and copy remain Kaplun Limited's property; this is a local reference rebuild.
 
 ## 1. Definition of done
 
@@ -17,46 +17,46 @@ Metrics are measured by `scripts/compare-route.mjs` against the live source and 
 
 ## 2. Evidence already captured
 
-| Evidence                                                                                | Path                                                       | Use                   |
-| --------------------------------------------------------------------------------------- | ---------------------------------------------------------- | --------------------- |
-| 44 routes, full HTML + desktop/mobile screenshots + section geometry + fonts + CSS vars | `docs/research/tano/<slug>/`                               | build + diff          |
-| Route manifest                                                                          | `docs/research/tano/routes.json`                           | scope                 |
-| 232 assets (images, video, posters, textures, footer art)                               | `public/sites/tano/` + `docs/research/tano/asset-map.json` | assets                |
-| Brand fonts (ABC Whyte Book 350, Medium 500, Semi Mono 400)                             | `public/sites/tano/fonts/`                                 | type                  |
-| Compiled source CSS (design tokens, 129 keyframes)                                      | `~/tano/site/css/all.css`                                  | token + motion values |
-| Deobfuscated marketing JS                                                               | `~/tano/js/`                                               | interaction logic     |
-| Live source                                                                             | `https://www.tano.ai`                                      | pixel/motion oracle   |
+| Evidence                                                                                | Path                                                                          | Use                   |
+| --------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------- |
+| 44 routes, full HTML + desktop/mobile screenshots + section geometry + fonts + CSS vars | `docs/research/source/<slug>/`                                                | build + diff          |
+| Route manifest                                                                          | `docs/research/source/routes.json`                                            | scope                 |
+| 232 assets (images, video, posters, textures, footer art)                               | `public/sites/kaplun/` + `docs/research/source/asset-map.json`                | assets                |
+| Brand fonts (ABC Whyte Book 350, Medium 500, Semi Mono 400)                             | `public/sites/kaplun/fonts/`                                                  | type                  |
+| Ported source stylesheet (design tokens, 129 keyframes)                                 | `src/styles/design-system.css` + `docs/research/source/motion/keyframes.json` | token + motion values |
+| Documented marketing-bundle orchestration                                               | `docs/research/source/motion/js-orchestration.md`                             | interaction logic     |
+| Live source                                                                             | `https://www.kaplun.tech`                                                     | pixel/motion oracle   |
 
 ## 3. Architecture
 
 ```
-src/app/<route>/page.tsx              one file per route, static data
-src/components/sites/tano/
-  shell/                              header, nav dropdown, mobile menu, announcement, footer
-  ui/                                 button, band, section-heading, logo-band, closing-cta, faq, cards
-  home/                               one component per home band (sections 00–14)
-  pages/                              family layouts: article, compare, study, index, contact
-src/content/tano/                     extracted, typed content per route + site chrome
-src/styles/tano/
-  tokens.css                          colors, type, spacing, radii, breakpoints
-  base.css                            reset scoped to .tano, typography, utilities
-  shell.css, components.css           shell + shared components
-  home.css, pages.css                 page-specific
-  motion.css                          ported keyframes, timing, states
-src/lib/tano/
-  motion.tsx                          GSAP helpers: reveal, scroll scene, timeline, ticker
-  assets.ts                           URL → local path
+src/app/<route>/page.tsx              one file per route, static data + metadata
+src/app/<route>/_components/          route-local captured body (21 routes)
+src/app/_home/                        home body, data and controllers
+src/app/_runtime/                     client runtime composition
+src/app/{guides,compare,playbooks}/_components/
+                                      JSON detail templates
+src/components/layout/                header, footer, mobile nav, consent, drawer
+src/components/sections/              shared page bands (hero, stats, FAQ, closing, study, legal)
+src/components/media/                 reel card, logo band, brand marks, case data
+src/components/ui/                    button/link and FAQ row
+src/content/
+  routes.ts                           generated route/SEO manifest
+  pages/                              extracted, typed content per route
+src/styles/                           ported design system, runtime CSS, route shims
+src/lib/                              metadata, site config, motion primitives, form model
 scripts/
   capture-source.mjs                  page evidence (done)
   download-assets.mjs                 asset sync (done)
   extract-source-content.mjs          content JSON generator
-  capture-state.mjs                   source/clone screenshot at a state
-  capture-motion.mjs                  frame sequence at time/scroll
+  generate-route-manifest.mjs         routes.ts generator
   compare-route.mjs                   pixel + geometry diff report
+  compare-motion.mjs                  motion scene frame comparison
   verify-all.mjs                      matrix runner
+  assert-static-output.mjs            production build assertion
 ```
 
-Rules: original class names are not required; values are. Local assets only. No remote asset/CDN requests at runtime. GSAP only where sequencing/pinning needs a timeline; CSS keyframes for the source's loop animations.
+Rules: original class names are not required; values are. Local assets only. No remote asset/CDN requests at runtime. CSS keyframes and small DOM-query hooks reproduce the source's loop animations; there is no animation framework.
 
 ## 4. Route surface (44)
 
@@ -85,15 +85,15 @@ Rules: original class names are not required; values are. Local assets only. No 
 
 Three drivers, three methods:
 
-- **CSS keyframe loops** (129 declared): parse `@keyframes` + `animation` declarations from `all.css`. Port exact name/duration/easing/delay/iteration/direction/fill and state selectors into `motion.css`. Trigger states observed in DOM (`data-inview`, `data-open`, `data-shown`, `data-stage`, `data-turned`, `data-picked`, `data-win`).
-- **JS state machines** (hero camp, flow diagrams, steps, case carousel, counters, announcement): recover thresholds and sequences from the marketing bundles (`hp-camp`, `hp-flow`, `rv-scope`) and observe timing at 60fps. Rebuild as a GSAP timeline or React state machine with the same duration/easing.
-- **Scroll-linked** (reveal, pin, marquee, parallax): measure pin start/end, scroll distance, progress mapping, reverse behavior. Implement with GSAP ScrollTrigger for multi-element pinning; native `animation-timeline` where a pure progress effect suffices.
+- **CSS keyframe loops** (129 declared): parse `@keyframes` + `animation` declarations from the captured source stylesheet. Port exact name/duration/easing/delay/iteration/direction/fill and state selectors into the ported design-system CSS. Trigger states observed in DOM (`data-inview`, `data-open`, `data-shown`, `data-stage`, `data-turned`, `data-picked`, `data-win`).
+- **JS state machines** (hero camp, flow diagrams, steps, case carousel, counters): recover thresholds and sequences from the marketing bundles (`hp-camp`, `hp-flow`, `rv-scope`) and observe timing at 60fps. Rebuild as a React state machine with the same duration/easing.
+- **Scroll-linked** (reveal, pin, marquee, parallax): measure pin start/end, scroll distance, progress mapping, reverse behavior. Implement with the existing CSS/observer system for multi-element pinning, plus native `animation-timeline` where a pure progress effect suffices.
 - **Media**: hero phone video, case-study films, footer photo; download and use the real media, poster, autoplay/loop/muted state.
 - **Hover/focus**: capture before/after computed styles for nav links, buttons, cards, links, form controls; reproduce transitions exactly.
 
 ### 5.3 Frame sampling
 
-`capture-motion.mjs` records a named scene as:
+`scripts/compare-motion.mjs` captures and compares a named scene as:
 
 - screenshot at t = 0, 1/30…N/30 s (or scroll progress 0…1 in 1% steps),
 - a JSON of every descendant's transform/opacity/filter/background-position + `document.getAnimations()` metadata,
@@ -102,15 +102,15 @@ Three drivers, three methods:
 
 ## 6. Execution phases, owners, parallelism
 
-Phase 0 — Toolchain (done/inline): Playwright + Chromium, chrome-devtools MCP entry, GSAP, diff deps, template, fonts, assets, route manifest, baseline screenshot set.
+Phase 0 — Toolchain (done/inline): Playwright + Chromium, chrome-devtools MCP entry, motion tooling scoping, diff deps, template, fonts, assets, route manifest, baseline screenshot set.
 
 Phase 1 — Research (parallel, read-only/no code edits):
 
-- R1 motion inventory (CSS keyframes + JS orchestration) → `docs/research/tano/motion/`
-- R2 content extraction → `scripts/extract-source-content.mjs` + `src/content/tano/`
-- R3 interaction/state evidence → `docs/research/tano/interactions.md` + state screenshots
-- R4 responsive metrics → `docs/research/tano/responsive.json|md`
-- R5 home frame capture → `docs/research/tano/motion/home-frames/`
+- R1 motion inventory (CSS keyframes + JS orchestration) → `docs/research/source/motion/`
+- R2 content extraction → `scripts/extract-source-content.mjs` + `src/content/pages/`
+- R3 interaction/state evidence → `docs/research/source/interactions/report.md` + state screenshots
+- R4 responsive metrics → `docs/research/source/responsive/`
+- R5 home frame capture → `docs/research/source/motion/home-frames/`
 
 Phase 2 — Foundation (orchestrator, blocks builders): tokens/base/shell/motion helpers, header/footer/announcement, shared UI (button, band heading, logo band, FAQ, closing CTA, cards, article prose), content loader, comparison harness.
 
@@ -148,7 +148,7 @@ Phase 6 — Handoff: `docs/HANDOFF.md` with run instructions, route map, residua
 - Every builder owns explicit files; never edits another family's directory or foundation files.
 - Shared foundation is read-only for builders; request changes through the orchestrator.
 - No builds/lint/tests in subagents. Orchestrator runs `npm run check` after each integrated wave.
-- Content text/assets must come from `src/content/tano` + `public/sites/tano`; no invented copy.
+- Content text/assets must come from `src/content/pages` + `public/sites/kaplun`; no invented copy.
 - Acceptance per page: source-matched section order, copy, links, asset crops, responsive behavior; interactions listed in the task; measured diff report.
 - Corrective pass: a verifier names the file, selector, source value, clone value, delta; a fixer changes only that.
 

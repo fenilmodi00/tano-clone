@@ -19,7 +19,7 @@ export function StudyQuote({ quote, name, role, portrait, initials }: StudyQuote
       <div className="wire-study-quote-main">
         <span aria-hidden="true" className="hp-brand-stat-rule wire-study-quote-rule" />
         <div className="hp-brand-quote-slot">
-          <p aria-hidden="true" className="hp-brand-quote hp-brand-quote-ghost tano-heading-md">
+          <p aria-hidden="true" className="hp-brand-quote hp-brand-quote-ghost heading-md">
             “{quote}”
           </p>
         </div>
@@ -44,8 +44,8 @@ export function StudyQuote({ quote, name, role, portrait, initials }: StudyQuote
           </span>
         )}
         <span className="hp-brand-who-name">
-          <span className="tano-body-md">{name}</span>
-          <span className="hp-sub tano-body-sm">{role}</span>
+          <span className="body-md">{name}</span>
+          <span className="hp-sub body-sm">{role}</span>
         </span>
       </figcaption>
     </figure>

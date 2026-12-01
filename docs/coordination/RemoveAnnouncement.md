@@ -7,12 +7,12 @@ cookie consent, drawer, header and footer untouched.
 
 | File | Change |
 |---|---|
-| `src/components/sites/tano/shell/announcement.tsx` | **Deleted** (component, timers, dismiss logic, markup) |
+| Announcement toast component (deleted) | **Deleted** (component, timers, dismiss logic, markup; no longer in the tree) |
 | `src/app/layout.tsx` | Removed the `Announcement` import/render and the inline `--hp-notify-push:120px` |
-| `src/components/sites/tano/replica/HomeReplica.tsx` | Removed the reserved `data-notify=""` attribute from `<main>` (approved by orchestrator) |
+| `src/app/_home/captured-body.tsx` | Removed the reserved `data-notify=""` attribute from `<main>` (approved by orchestrator) |
 | `docs/coordination/RemoveAnnouncement.md` | This note |
 
-`src/components/sites/tano/runtime.tsx` needed no change: it never referenced
+`src/app/_runtime/site-runtime.tsx` needed no change: it never referenced
 the toast. No CSS was added — with the attribute gone, the existing
 `main > .hp-band:first-child { padding-top: var(--page-opening) }` rule applies
 at rest.
@@ -31,28 +31,15 @@ Mobile 390 × 844: `/` and `/news` first band = **106px** = `--page-opening`
 (`70px + 36px`), no overflow, consent + drawer present, 0 console errors.
 
 Home hero height 1319.8px matches the source's post-dismiss measurement
-(`docs/research/tano/interactions/report.md`: 1391.78 → **1319.78px**, hero
+(`docs/research/source/interactions/report.md`: 1391.78 → **1319.78px**, hero
 padding 200 → **128px**, header y=4). SSR HTML for `/` and `/guides` contains
 no `hp-notify`/`data-notify`/`Dismiss announcement` strings.
 
 `/talk-to-us` also loads with no toast and 0 errors (drawer route).
 
-## Residual dead selectors (inert, left to their owners)
+## Residual selectors — resolved
 
-No element matches these now; they cannot affect layout. They live outside this
-workstream's files and were not edited:
-
-- `src/components/sites/tano/shell/site-header.tsx:77` — loop setting
-  `data-scrolled` on `.hp-notify` (no-ops).
-- `src/components/sites/tano/motion/use-forms.ts:555` — `.hp-notify` in a
-  document-scoped selector list.
-- `src/styles/tano/forms.css:78` — `html[data-forms-menu="open"] .hp-notify[data-open]`.
-- `src/app/globals.css:35,51` — `.hp-notify-close { pointer-events:auto }` and
-  the `.wire-contact .hp-notify` hide rule.
-- `src/styles/tano/source.css` — ported `.hp-notify*` styles and `main[data-notify]`
-  padding rules (retained; ported stylesheet not stripped).
-- `scripts/compare-route.mjs` — strips overlay/attribute from source and clone;
-  still valid, needs no change.
-
-Removing those selectors is optional cleanup; the toast cannot render and the
-reservation attribute no longer exists in the DOM or markup.
+The later sweeps removed the leftover toast hooks as well: no `.hp-notify*`,
+`data-notify` or announcement selector remains in `src/`. `scripts/compare-route.mjs`
+still strips the overlay/attribute from both sides; that is harmless. Nothing
+remains to clean up here.

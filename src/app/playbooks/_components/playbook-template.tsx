@@ -58,12 +58,12 @@ export function PlaybookTemplate({ page }: { page: PlaybookContent }) {
             <div className="wire-contact-card wire-lead-gate">
               <div className="wire-contact-head">
                 {gate?.eyebrow ? (
-                  <p className="tano-body-mono-xs wire-ink-soft">{gate.eyebrow}</p>
+                  <p className="body-mono-xs wire-ink-soft">{gate.eyebrow}</p>
                 ) : null}
-                {gate?.heading ? <h2 className="tano-heading-md">{gate.heading}</h2> : null}
-                {gateBody ? <p className="tano-body-md wire-ink-soft">{gateBody}</p> : null}
+                {gate?.heading ? <h2 className="heading-md">{gate.heading}</h2> : null}
+                {gateBody ? <p className="body-md wire-ink-soft">{gateBody}</p> : null}
                 {gateItems.length ? (
-                  <ul className="wire-legal-list tano-body-md wire-ink-soft">
+                  <ul className="wire-legal-list body-md wire-ink-soft">
                     {gateItems.map((item) => (
                       <li key={item}>{item}</li>
                     ))}
@@ -78,7 +78,7 @@ export function PlaybookTemplate({ page }: { page: PlaybookContent }) {
                   </div>
                 </div>
                 <Button type="submit">Get free access</Button>
-                <p className="tano-body-sm wire-ink-soft">No spam. Unsubscribe any time.</p>
+                <p className="body-sm wire-ink-soft">No spam. Unsubscribe any time.</p>
               </form>
             </div>
           </div>

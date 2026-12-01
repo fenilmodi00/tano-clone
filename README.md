@@ -1,6 +1,6 @@
-# Tano.ai — production rebuild
+# Kaplun — production rebuild
 
-A Next.js 16 rebuild of the Tano marketing site: 44 routes, local media, source-faithful layout, motion and interactions. This is a **reference build**, not a deployment of Tano and not affiliated with Tano Limited. All brand assets and copy belong to their owners; do not publish the clone as Tano or use it for impersonation.
+A Next.js 16 rebuild of the Kaplun marketing site: 45 routes, local media, source-faithful layout, motion and interactions. This is a **reference build**, not a deployment of Kaplun and not affiliated with Kaplun Limited. All brand assets and copy belong to their owners; do not publish the clone as Kaplun or use it for impersonation.
 
 ## Run
 
@@ -24,27 +24,21 @@ NEXT_OUTPUT=standalone npm run build
 node .next/standalone/server.js
 ```
 
-Cloudflare Workers:
-
-```bash
-npm run build:vinext   # Vite/vinext production build
-npm run start:vinext   # local Workers preview
-NEXT_PUBLIC_SITE_URL=https://app.kaplun.tech npm run deploy:vinext
-```
-
-The production Worker is `tano-clone` at <https://app.kaplun.tech>; the custom domain is declared
-in `cloudflare.config.ts`. Cloudflare authentication is `npx cf auth login` locally, or
-`CLOUDFLARE_API_TOKEN` in CI. See `docs/CLOUDFLARE.md` for the cache mode, asset limits and
-Workers Builds settings.
+The marketing site is hosted on Vercel at <https://partners.kaplun.tech>. Pushing `main` triggers
+the Vercel production deployment; set `NEXT_PUBLIC_SITE_URL=https://partners.kaplun.tech` there.
+The former Cloudflare Workers build path (`vinext`) is retired and must not be deployed: Cloudflare
+now hosts only the creator dashboard Worker at <https://app.kaplun.tech>. See
+`docs/DEPLOYMENT.md`.
 
 Set `NEXT_PUBLIC_SITE_URL` before a production build; `NEXT_PUBLIC_*` values are inlined at
 build time. Search indexing is opt-in via `NEXT_PUBLIC_ALLOW_INDEXING=true`. See `.env.example`.
 
 ## What is implemented
 
-- **44 routes**: home, two use cases, case-study hub + four studies, guides hub + 14 data-driven
+- **45 routes**: home, two use cases, case-study hub + four studies, guides hub + 14 data-driven
   guides, compare hub + four data-driven comparisons, playbooks hub + five data-driven playbooks,
-  careers hub + three roles, news hub + article, webinars, privacy, for creators, talk to us.
+  careers hub + three roles, news hub + article, webinars, privacy, for creators, talk to us, and
+  the partner sign-in chooser at `/partners`.
 - **Design system** in `src/styles/`: the captured token/keyframe/responsive system, split
   into the purged vendor stylesheet plus a runtime-only stylesheet for Lenis and inline-SVG classes.
   Fonts are the real ABC Whyte files, preloaded with `font-display: swap`.
@@ -86,12 +80,12 @@ src/content/
 src/styles/                       design system, runtime CSS, route shims
 scripts/                          capture, generation, verification and CI assertions
 docs/ARCHITECTURE.md              current architecture + remaining migration plan
-docs/research/, docs/verify/      local evidence (not tracked; see docs/EVIDENCE.md)
+docs/research/, docs/verify/      local evidence (mostly untracked; see docs/EVIDENCE.md)
 ```
 
 ### Route and content model
 
-- `src/content/routes.ts` is generated from the 44 JSON files by
+- `src/content/routes.ts` is generated from the 45 JSON files by
   `scripts/generate-route-manifest.mjs`. `npm run content:check` fails when it is stale.
 - Every route's `page.tsx` imports its own JSON and calls `buildPageMetadata`; there is no second
   title/description copy in the page file.
@@ -120,15 +114,15 @@ unless you intend to replace them.
 
 ```bash
 npm run check                 # format, content manifest, content validation, lint, typecheck, tests, build, static assertion
-npm run verify:visibility     # 44 routes: above-fold content, hydration, console errors
-npm run verify:client-nav     # 44 routes: client navigation + browser history
+npm run verify:visibility     # 45 routes: above-fold content, hydration, console errors
+npm run verify:client-nav     # 45 routes: client navigation + browser history
 npm run verify:links          # internal link/404 audit
-npm run verify:smoke          # 44-route status/console/missing-image smoke
+npm run verify:smoke          # 45-route status/console/missing-image smoke
 npm run verify                # pixel/geometry matrix against the live source
 npm run verify:motion         # motion scenes against the live source
 ```
 
-`npm run assert:static` checks the production build: 44 prerendered route files, zero dynamic
+`npm run assert:static` checks the production build: 45 prerendered route files, zero dynamic
 routes, and the generated sitemap/robots/manifest/OG endpoints. CI runs the static gate and a
 production-server visibility/link/smoke job.
 
@@ -157,11 +151,12 @@ motion respects `prefers-reduced-motion`; the hero and ambient loops have reduce
 
 ## Evidence and assets
 
-Tracked `docs/` is limited to documentation and the small regeneration manifests. Captured HTML,
-page JSON, screenshots and verification output stay in the working tree under `docs/research/`,
-`docs/verify/` and `docs/coordination/` but are gitignored. See `docs/EVIDENCE.md` for the
-retention policy and how to regenerate them. Public assets are limited to files referenced by the
-runtime; unreferenced captures are archived under the gitignored `.archive/` directory.
+Tracked `docs/` is limited to documentation and the small regeneration inputs (the per-route
+`page.html`/`page.json` captures plus `routes.json`/`asset-map.json`). Screenshots, other research
+JSON and verification output stay in the working tree under `docs/research/`, `docs/verify/` and
+`docs/coordination/` but are gitignored. See `docs/EVIDENCE.md` for the retention policy and how to
+regenerate them. Public assets are limited to files referenced by the runtime; unreferenced captures
+are archived under the gitignored `.archive/` directory.
 
 ## Tooling
 

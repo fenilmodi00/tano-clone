@@ -4,12 +4,12 @@ Status: implemented and source-matched. Verified on the dev server at
 `http://127.0.0.1:3100`; port 3000 is a `next start` production build and needs a
 rebuild before it serves this change. Scope: the home
 `Creator programmes / that scale at the speed of AI` player only. Files:
-`motion/use-home-info.ts`, `home/info-sections.tsx`, `styles/home-info.css`, this
+`src/app/_home/hooks/use-home-info.ts`, `src/app/_home/info-sections.ts`, `src/styles/home-info.css`, this
 note.
 
 ## Source truth
 
-Captured live at `https://www.tano.ai/`, Chromium 1568x709, scroll 1760
+Captured live at `https://www.kaplun.tech/`, Chromium 1568x709, scroll 1760
 (`.hp-pp` rect `top 92.95`, `1312 x 579.33`), 2026-11-27.
 
 - The source renders `span.hp-pp-cursor` with `<img src="/brand/hero/cursor.svg">`
@@ -20,7 +20,7 @@ Captured live at `https://www.tano.ai/`, Chromium 1568x709, scroll 1760
   bundle contains exactly one `<Cursor>` mount: inputs, `objective` at beat 1
   plus the three product tick boxes at beats 2, 2.9, 3.8, all with `click`.
   The frozen handbook agrees: “In step 01 it clicks the objective and the three
-  products as their ticks land.” (`handbook/05-motion/components/03-loop.md` §2.)
+  products as their ticks land.” (frozen source handbook, loop-motion §2.)
 - Step 1 keyframes (`effect.getKeyframes()`, duration **9000 ms** = 7.5 beats x
   1200 ms, the 3200 ms scene tail is outside the animation; effect easing
   `linear`, fill `forwards`):
@@ -39,9 +39,9 @@ Captured live at `https://www.tano.ai/`, Chromium 1568x709, scroll 1760
   travels up to 1000 ms per hop, arrives 160 ms before the click, presses 140 ms.
 - `/brand/hero/cursor.svg` sha256
   `1c14488e95aef6853a0779e37529081227c025b79001e7e4869810eaec8d55c5`.
-  Both local files `public/sites/tano/images/cursor.svg` and
-  `public/sites/tano/images/cursor-2.svg` have the **same** sha256, so the local
-  asset is byte-identical; the scene points at `cursor-2.svg`.
+  The mirrored local file `public/sites/kaplun/images/cursor-2.svg` has the
+  **same** sha256, so the local asset is byte-identical; the scene points at
+  `cursor-2.svg`.
 
 ## Implementation
 
@@ -101,7 +101,7 @@ Measured keyframes on the clone (identical durations/offsets to the source):
   matches that: no cursor is fabricated for steps 2–4. The runner already
   understands `--win`, so enabling optimise later needs only a cursor span in
   its payload (no JS change); steps 2–3 would need invented targets.
-- Local image is `/sites/tano/images/cursor-2.svg` (byte-identical to the
+- Local image is `/sites/kaplun/images/cursor-2.svg` (byte-identical to the
   source `/brand/hero/cursor.svg`), not the source URL.
 - Port 3000 runs `next start` and still serves the pre-change bundle; rebuild or
   restart it before visual comparison. Port 3100 is the dev server used here.

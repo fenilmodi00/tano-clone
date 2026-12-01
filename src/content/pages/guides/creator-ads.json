@@ -2,7 +2,7 @@
   "route": "/guides/creator-ads",
   "family": "guide",
   "meta": {
-    "title": "How to Run Creator Content as Ads | Tano",
+    "title": "How to Run Creator Content as Ads | Kaplun",
     "description": "How to run creator content as paid ads on Meta and TikTok: usage rights, Partnership Ads and Spark Ads codes, briefing creators, and a steady monthly supply."
   },
   "hero": {
@@ -30,7 +30,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "For most DTC brands they are worth testing. People scroll past anything that looks like an ad, but they stop for someone talking about a product they actually use. In December 2025, <a href=\"https://www.marketingdive.com/news/meta-streamlines-brands-creator-partnerships-with-ai-powered-updates/807629/\" target=\"_blank\" rel=\"noreferrer noopener\">Meta said that adding Partnership Ads to campaigns delivered 19% lower cost per acquisition and 13% higher click-through rates on average</a>. In Tano's <a href=\"/case-studies/bloom-and-wild\">Bloom &amp; Wild programme</a>, creator-led paid ads delivered 125% higher click-through rates, 10% lower cost per acquisition and 13% higher return on ad spend. Your own results will depend on the content and the product, so treat these figures as a reason to test rather than a forecast."
+          "html": "For most DTC brands they are worth testing. People scroll past anything that looks like an ad, but they stop for someone talking about a product they actually use. In December 2025, <a href=\"https://www.marketingdive.com/news/meta-streamlines-brands-creator-partnerships-with-ai-powered-updates/807629/\" target=\"_blank\" rel=\"noreferrer noopener\">Meta said that adding Partnership Ads to campaigns delivered 19% lower cost per acquisition and 13% higher click-through rates on average</a>. In Kaplun's <a href=\"/case-studies/bloom-and-wild\">Bloom &amp; Wild programme</a>, creator-led paid ads delivered 125% higher click-through rates, 10% lower cost per acquisition and 13% higher return on ad spend. Your own results will depend on the content and the product, so treat these figures as a reason to test rather than a forecast."
         }
       ]
     },
@@ -162,22 +162,22 @@
       ]
     },
     {
-      "heading": "How does Tano turn creator content into a repeatable ad pipeline?",
+      "heading": "How does Kaplun turn creator content into a repeatable ad pipeline?",
       "variant": "prose",
       "blocks": [
         {
           "type": "prose",
-          "html": "<a href=\"/\">Tano</a> is the creator advertising platform for consumer brands. Its programmes can drive two outcomes, together or on their own: attributed revenue and new customer acquisition, and creative volume for paid media. Tano's AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and in-house strategists make the calls that matter. On the creative side, the pipeline has five stages."
+          "html": "<a href=\"/\">Kaplun</a> is the creator advertising platform for consumer brands. Its programmes can drive two outcomes, together or on their own: attributed revenue and new customer acquisition, and creative volume for paid media. Kaplun's AI agents run sourcing, outreach, onboarding, seeding, rewarding, amplification and reporting, and in-house strategists make the calls that matter. On the creative side, the pipeline has five stages."
         },
         {
           "type": "list",
           "ordered": true,
           "items": [
-            "Find creators who will post and sell. Tano starts from who buys from you, not who has the biggest following. Each persona describes a creator's lifestyle, personality and the products they already talk about. Tano scores creators on how likely they are to post and sell, and shortlists those whose audiences buy through links and who clear every guardrail you set. 79% of Tano creators were already fans of the brand before they joined.",
-            "Recruit, gift and get creators posting. Tano's agents write to each shortlisted creator personally, drawing on their own posts, then match a gift and book the delivery. Each creator gets a code, a tracking link and access to Tano's creator portal. Top performers are invited to specific briefs with usage rights included from the start.",
-            "Pick the posts to test. Every post lands in your content library. Tano ranks its recommendations on content fit, such as a hook in the first two seconds and the product on screen, and on organic sales through the creator's code and link. Your team selects which posts go to paid media. Before recommending a post, Tano checks it for ad suitability, including audio licensing, link stickers, third-party footage and other brands in frame.",
-            "Clear usage rights before anything runs. Tano benchmarks the fee against its own data on what usage rights cost across its programmes, so you don't pay above market; you approve the range, and Tano negotiates within it. The fee and usage period are agreed, the creator signs the licence in Tano's creator portal and is paid, and Tano collects the partnership ad code and handles the whitelisting. The licence starts on the day the ad first runs.",
-            "Feed results into the next brief. Through Tano's Meta integration, creator ads run in your own ad account, tracked per creator, with licence end dates enforced. Hook rate, hold rate, CTR, ROAS and CPA shape the next brief, the posts Tano recommends and the licences it buys."
+            "Find creators who will post and sell. Kaplun starts from who buys from you, not who has the biggest following. Each persona describes a creator's lifestyle, personality and the products they already talk about. Kaplun scores creators on how likely they are to post and sell, and shortlists those whose audiences buy through links and who clear every guardrail you set. 79% of Kaplun creators were already fans of the brand before they joined.",
+            "Recruit, gift and get creators posting. Kaplun's agents write to each shortlisted creator personally, drawing on their own posts, then match a gift and book the delivery. Each creator gets a code, a tracking link and access to Kaplun's creator portal. Top performers are invited to specific briefs with usage rights included from the start.",
+            "Pick the posts to test. Every post lands in your content library. Kaplun ranks its recommendations on content fit, such as a hook in the first two seconds and the product on screen, and on organic sales through the creator's code and link. Your team selects which posts go to paid media. Before recommending a post, Kaplun checks it for ad suitability, including audio licensing, link stickers, third-party footage and other brands in frame.",
+            "Clear usage rights before anything runs. Kaplun benchmarks the fee against its own data on what usage rights cost across its programmes, so you don't pay above market; you approve the range, and Kaplun negotiates within it. The fee and usage period are agreed, the creator signs the licence in Kaplun's creator portal and is paid, and Kaplun collects the partnership ad code and handles the whitelisting. The licence starts on the day the ad first runs.",
+            "Feed results into the next brief. Through Kaplun's Meta integration, creator ads run in your own ad account, tracked per creator, with licence end dates enforced. Hook rate, hold rate, CTR, ROAS and CPA shape the next brief, the posts Kaplun recommends and the licences it buys."
           ]
         }
       ]
@@ -254,7 +254,7 @@
           "text": "We were trying to use a traditional affiliate platform to onboard influencers, and I think we got two in a month. […] I think we got like 130 something like that in a month, which is amazing.",
           "name": "Yasmin MacDonnell",
           "role": "Marketing Manager · Bloom & Wild",
-          "image": "/sites/tano/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
+          "image": "/sites/kaplun/extras/0c56de97c2759387e789ea815cf0f3cda4809e2f-320x320.jpg"
         }
       ]
     }
@@ -274,7 +274,7 @@
     }
   ],
   "closing": {
-    "title": "See if Tano fits your programme.",
+    "title": "See if Kaplun fits your programme.",
     "body": "Share where your creator programme is today. Our strategists will come back with what it would take to run it always-on, with the relationships and content rights staying with your brand.",
     "cta": {
       "label": "Talk to us about your creator ads programme",

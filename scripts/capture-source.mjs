@@ -1,14 +1,14 @@
 /**
- * Capture evidence from the live Tano site for the local clone.
+ * Capture evidence from the live Kaplun site for the local clone.
  *
  * Usage: node scripts/capture-source.mjs [route ...]
- * Writes docs/research/tano/<slug>/page.html, page.png, mobile.png, page.json
+ * Writes docs/research/source/<slug>/page.html, page.png, mobile.png, page.json
  */
 import { chromium } from "playwright";
 import fs from "node:fs/promises";
 import path from "node:path";
 
-const ORIGIN = "https://www.tano.ai";
+const ORIGIN = "https://www.kaplun.tech";
 const ROUTES = process.argv.slice(2).length
   ? process.argv.slice(2)
   : [
@@ -28,7 +28,7 @@ const ROUTES = process.argv.slice(2).length
       "/privacy-policy",
     ];
 
-const OUT = path.resolve("docs/research/tano");
+const OUT = path.resolve("docs/research/source");
 
 const slug = (route) =>
   route === "/" ? "home" : route.replace(/^\//, "").replace(/[\/?&=#]+/g, "-");
