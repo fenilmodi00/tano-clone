@@ -27,7 +27,8 @@ node .next/standalone/server.js
 The marketing site is hosted on Vercel at <https://partners.kaplun.tech>. Pushing `main` triggers
 the Vercel production deployment; set `NEXT_PUBLIC_SITE_URL=https://partners.kaplun.tech` there.
 The former Cloudflare Workers build path (`vinext`) is retired and must not be deployed: Cloudflare
-now hosts only the creator dashboard Worker at <https://app.kaplun.tech>. See
+now hosts only the creator dashboard Worker, mounted on `partners.kaplun.tech` under the dashboard
+paths (`/auth/*`, `/app/*`, `/api/*`, `/r/*`, `/reports/*`, `/health`). See
 `docs/DEPLOYMENT.md`.
 
 Set `NEXT_PUBLIC_SITE_URL` before a production build; `NEXT_PUBLIC_*` values are inlined at

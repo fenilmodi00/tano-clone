@@ -3,7 +3,7 @@
 | Surface           | Host                 | Platform               |
 | ----------------- | -------------------- | ---------------------- |
 | Marketing site    | partners.kaplun.tech | Vercel (GitHub `main`) |
-| Creator dashboard | app.kaplun.tech      | Cloudflare Worker      |
+| Creator dashboard | partners.kaplun.tech | Cloudflare Worker      |
 
 ## Marketing site (Vercel)
 
@@ -25,18 +25,26 @@ the creator dashboard Worker.
 
 ## Creator dashboard (Cloudflare)
 
-The dashboard lives in its own repository, `fenilmodi00/creator-dashboard`. Its GitHub Actions
-workflow, in order:
+The dashboard lives in its own repository, `fenilmodi00/creator-dashboard`. It runs as a
+Cloudflare Worker on zone routes under `partners.kaplun.tech`; Vercel keeps the marketing site and
+the `/partners` chooser on the same hostname. The Worker owns only the dashboard paths:
+
+- `/auth/*`, `/app` and `/app/*`, `/api/*`
+- `/assets/*`, `/fonts/*`
+- `/invite/*`, `/data-deletion`
+- `/partner/*` and `/merchant/*` (legacy login redirects)
+- `/r/*`, `/reports/*`, `/health`
+
+Every other request falls through to Vercel. Its GitHub Actions workflow, in order:
 
 1. Runs format, lint, typecheck, unit/worker tests, fidelity, build and a Worker bundle dry run.
 2. Runs the Playwright browser smoke suite.
 3. Applies committed Drizzle migrations with `LAYERBASE_DATABASE_URL`.
-4. Deploys the Worker with Wrangler.
-5. Checks `https://app.kaplun.tech/health`.
+4. Deploys the Worker and its zone routes with Wrangler.
+5. Checks `https://partners.kaplun.tech/health`.
 
-The Worker owns `/api/*`, `/r/*`, `/reports/*` and `/health`; every other path is the SPA. Login
-is at `https://app.kaplun.tech/auth/sign-in`; the legacy `/partner/login` and `/merchant/login`
-paths redirect there.
+Login is at `https://partners.kaplun.tech/auth/sign-in`; the legacy `/partner/login` and
+`/merchant/login` paths redirect there. `app.kaplun.tech` is retired.
 
 ## Checks
 

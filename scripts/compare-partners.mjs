@@ -321,8 +321,8 @@ for (const width of WIDTHS) {
   );
   // Current repo convention for the Kaplun partner app (footer, header, for-creators).
   const expectedHrefs = [
-    "https://app.kaplun.tech/auth/sign-in",
-    "https://app.kaplun.tech/auth/sign-in",
+    "https://partners.kaplun.tech/partner/login",
+    "https://partners.kaplun.tech/merchant/login",
   ];
   if (localFocus.outline !== sourceFocus.outline || localFocus.offset !== sourceFocus.offset) {
     failures.push(

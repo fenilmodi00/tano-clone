@@ -11,7 +11,7 @@ footer or consent banner, only a 4px spectrum rule, the wordmark, one heading an
 | `https://partners.tano.ai/` | `/partners` | `src/app/partners/page.tsx`, `_components/partners-chooser.tsx`, `src/styles/partners.css`, `src/content/pages/partners.json` |
 
 Sign-in destinations are out of scope, so the cards keep the Kaplun partner-app endpoints
-(`https://app.kaplun.tech/partner/login`, `/merchant/login`) already linked from the
+(`https://partners.kaplun.tech/partner/login`, `/merchant/login`) already linked from the
 footer and for-creators page.
 
 ## Layout and type

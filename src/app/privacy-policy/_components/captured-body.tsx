@@ -102,8 +102,8 @@ export function CapturedBody() {
                       Service or from the Service infrastructure itself.
                     </li>
                     <li>
-                      Website — Kaplun, accessible from https://partners.kaplun.tech and
-                      https://app.kaplun.tech, including any subdomains.
+                      Website — Kaplun, accessible from https://partners.kaplun.tech, including any
+                      subdomains.
                     </li>
                     <li>
                       You — The individual accessing or using the Service, or the company, or other

@@ -15,7 +15,7 @@
     {
       "title": "I’m a creator",
       "body": "Your codes, your sales and what you’ve earned.",
-      "href": "https://app.kaplun.tech/auth/sign-in",
+      "href": "https://partners.kaplun.tech/partner/login",
       "group": "creators",
       "eyebrow": "For creators",
       "cta": "Continue as a creator",
@@ -25,7 +25,7 @@
     {
       "title": "I’m a brand",
       "body": "Manage creators, sales and payments.",
-      "href": "https://app.kaplun.tech/auth/sign-in",
+      "href": "https://partners.kaplun.tech/merchant/login",
       "group": "brands",
       "eyebrow": "For brands",
       "cta": "Continue as a brand",

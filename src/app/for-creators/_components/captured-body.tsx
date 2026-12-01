@@ -31,7 +31,7 @@ export function CapturedBody() {
             </p>
             <div className="hp-band-actions">
               <ButtonLink href={"#sign-up"} label={"Sign up to Kaplun"} />
-              <ButtonLink href={"https://app.kaplun.tech/auth/sign-in"} label={"Log in"} variant={"secondary"} icon={false} />
+              <ButtonLink href={"https://partners.kaplun.tech/partner/login"} label={"Log in"} variant={"secondary"} icon={false} />
             </div>
           </div>
         </div>

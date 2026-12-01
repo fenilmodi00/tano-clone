@@ -344,7 +344,7 @@ export function Header({ glyphSvg, wordSvg }: { glyphSvg: string; wordSvg: strin
               <div className="wire-nav-end">
                 <a
                   className="wire-nav-link wire-nav-login"
-                  href="https://app.kaplun.tech/auth/sign-in"
+                  href="https://partners.kaplun.tech/partner/login"
                 >
                   <span>Creator Login</span>
                 </a>

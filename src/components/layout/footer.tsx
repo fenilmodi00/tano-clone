@@ -15,7 +15,7 @@ const COLUMNS = [
       { label: "Careers", href: "/careers" },
       { label: "For Creators", href: "/for-creators" },
       { label: "News", href: "/news" },
-      { label: "Log in", href: "https://app.kaplun.tech/auth/sign-in", external: true },
+      { label: "Log in", href: "https://partners.kaplun.tech/partner/login", external: true },
       { label: "Get started", href: "/talk-to-us" },
     ],
   },
