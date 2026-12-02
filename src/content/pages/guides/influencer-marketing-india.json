@@ -1,0 +1,314 @@
+{
+  "route": "/guides/influencer-marketing-india",
+  "family": "guide",
+  "meta": {
+    "title": "Influencer Marketing in India: D2C Brand Guide | Kaplun",
+    "description": "A practical guide for Indian D2C brands: finding the right creators, nano vs micro, real costs, ASCI disclosure and measuring sales rather than likes."
+  },
+  "hero": {
+    "title": "Influencer marketing in India: a practical guide",
+    "paragraphs": [
+      "This guide is for founders and growth leads at Indian D2C brands in beauty, personal care, food and drink, fashion, wellness and home who want to work with creators without wasting money, product or time.",
+      "It covers how influencer marketing works in India, how to find and check creators, the nano, micro and macro bands, costs, collaboration, measurement and ASCI disclosure. Where a number depends on your brief or a creator's quote, we say so."
+    ],
+    "actions": []
+  },
+  "sections": [
+    {
+      "heading": "What influencer marketing looks like in India",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "India is not one creator market. Beauty, food and home-care brands may all use creators, but not the same ones or the same language. Instagram leads for fashion, beauty and food; YouTube carries reviews and demonstrations; regional-language creators can outperform larger English-language accounts. Plan by audience and language first, platform second."
+        },
+        {
+          "type": "prose",
+          "html": "Most programmes mix formats:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Always-on seeding: nano and micro creators get product, post in their own style and earn commission through a code or link.",
+            "Campaign bursts: a launch or festive moment with more creators, often including macro names.",
+            "Reusable content: posts with usage rights for the brand's ads and channels."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "What matters is not follower count but a relevant audience that trusts the format."
+        }
+      ]
+    },
+    {
+      "heading": "How to find the right creators in India",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "A database helps you build a list; these checks decide who is worth contacting. Run them before sending product or agreeing a fee."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Audience fit. Ask for 30 to 90 days of insights: locations, age and language. Compare with your customer data; an audience outside your delivery footprint is a poor test.",
+            "Content style. Watch five to ten recent posts. Would your product fit? Read comments for real category interest, not emojis.",
+            "Past brand work. Note the categories they promote, how often ads appear, and any competitor or exclusivity.",
+            "Posting reliability. Check cadence, response time and past delivery. Ask for references; reliability matters more than reach.",
+            "Sales behaviour. Ask whether they track codes or affiliate sales and can share a dashboard. Many cannot, so a paid test may be the only answer.",
+            "Fake followers. Compare engagement with follower count, read comment quality and look for sudden spikes or mismatched locations. No single metric proves a real audience.",
+            "Operational fit. Confirm they can receive product, follow a brief and disclose properly. A creator who cannot costs more in follow-up than they return."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "Test ten to twenty creators before committing to a monthly programme."
+        }
+      ]
+    },
+    {
+      "heading": "Nano, micro, macro: which creators should Indian D2C brands use?",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "There is no official definition of nano, micro or macro in India; platforms and agencies draw the lines differently. The bands below are planning conventions, not rules; judge each creator on fit and sales."
+        },
+        {
+          "type": "table",
+          "head": ["Band", "Common convention", "What it is good for", "Trade-offs"],
+          "rows": [
+            ["Nano", "Roughly 1,000 to 10,000 followers", "Local and niche reach, tight trust, affordable product tests", "Limited reach; often new to brand work; more admin"],
+            ["Micro", "Roughly 10,000 to 100,000 followers", "Category specialists, stronger engagement, room to test creative", "Fees rise; audiences overlap; briefs need care"],
+            ["Macro", "Roughly 100,000 to 1,000,000 followers", "Launches, broad reach, credibility, content for paid ads", "Higher fees; less intimacy; tighter approval and rights"]
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "A mix usually works better than one band. Nano and micro give always-on content, local credibility and affordable bets; macro gives launch reach and a halo smaller accounts cannot. Compare all-in cost per sale, not follower count."
+        }
+      ]
+    },
+    {
+      "heading": "What influencer marketing costs in India",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Indian creator pricing is negotiated, not published. Two creators with similar followers can quote very differently depending on deliverables, exclusivity, usage rights and desire for the brand. A range untied to a brief, date and FX rate is a guess, so we give none."
+        },
+        {
+          "type": "table",
+          "head": ["Cost", "What it covers", "What to check"],
+          "rows": [
+            ["Creator fee", "Fee per deliverable", "Scope, exclusivity, approvals"],
+            ["Product and gifting", "Goods you send", "Gifts that never become posts"],
+            ["Shipping", "Delivery, replacements, returns", "Address checks, remote pin codes"],
+            ["Commission", "Share of sales via code or link", "Rate, attribution, returns"],
+            ["Usage rights", "Organic reuse, paid ads, whitelisting", "Duration, territory, renewal"],
+            ["Media", "Boosting creator posts as ads", "Creator permission, ad spend"],
+            ["Platform or agency fee", "Subscription, retainer or project fee", "Inclusions, term, who pays"]
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "Kaplun is paid on results: a fee per live post plus 20% of the sales creators drive. Programmes start at 100 seeded products a month, typically about $3,000; product, shipping, commissions, milestone rewards, content rights and media sit outside. Convert INR at a stated FX rate and date; treat it as a quote."
+        },
+        {
+          "type": "prose",
+          "html": "Budget the whole programme, not the invoice. A creator with no fee but no sales is not cheap; one whose content you reuse may be better value. See our <a href=\"/guides/creator-programme-cost\">creator programme cost guide</a> for the model comparison."
+        }
+      ]
+    },
+    {
+      "heading": "How to run a collaboration",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Collaborations fail in the handoffs: an unclear brief, a missing address, a post without disclosure, an unapproved invoice. A simple sequence prevents most of it."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Brief first. State the goal, audience, message, deliverables, dates, disclosure and what not to say. If it cannot fit in a sentence, it is not ready.",
+            "Set guardrails. List substantiated claims, banned benefits, competitor restrictions and brand-safety rules.",
+            "Outreach personally. Say why this creator, what you liked, what you need, the fee or commission and the timeline. No mass messages.",
+            "Write it down. Cover scope, dates, approval rounds, exclusivity, usage rights, payment, disclosure and late or removed posts.",
+            "Ship early, then brief on receipt: track the parcel, confirm delivery, and give three points to land, three to avoid and examples.",
+            "Review facts, not taste. Check claims, spelling, offer details, links, codes and the label. Send one consolidated round.",
+            "Check the live post. Confirm the label is visible, tags and links work and Stories are saved. Screenshot it.",
+            "Pay on time and log results. Match the invoice to the terms, then record sales, assets, rights expiry and whether you would return."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "Keep one tracker for brief, contract, shipment, post, disclosure, payment and rights; most disputes come from an unwritten handoff."
+        }
+      ]
+    },
+    {
+      "heading": "How to measure whether it worked",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Decide what the programme is accountable for up front. Likes and reach are diagnostics; orders, new customers and CAC are results."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Sales links and codes. Give each creator a unique link or code. Count orders, not clicks, and subtract returns; a code shared in a group can overstate one creator.",
+            "Assisted conversions. Watch branded search, direct traffic, saves and DMs after a post; ask new customers where they heard about you. Treat answers as directional.",
+            "Content reuse. Count assets usable in organic and paid channels, and cost per usable asset. Whitelisted ads can justify a high-looking fee.",
+            "CAC. Add fees, product, shipping, commission, rights, media and platform costs, then divide by new customers in the same window. Compare with other channels.",
+            "Share of voice. Track how often your brand appears in category creator content against competitors. It measures awareness, not sales."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "Attribution has gaps: shared codes, dark social, delayed purchases, returns. Pick one window, apply it consistently and state what you cannot see."
+        }
+      ]
+    },
+    {
+      "heading": "Disclosure and compliance in India",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "ASCI, the Advertising Standards Council of India, publishes influencer guidelines. Disclosures apply to paid posts and material connections such as free product, meals, trips and barter. The label must be clear, not buried in a bio."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Use the recognised labels: #Ad, #Sponsored, #Collaboration, #Partnership, #Employee or #Free gift. Do not invent a softer tag.",
+            "Put it at the start of the caption, or superimposed on Stories and video.",
+            "Disclose in English or the language of the content.",
+            "Treat gifting as a material connection; a free product post needs a label.",
+            "Do not let creators improvise claims. Give substantiated benefits and avoid health, nutrition, cosmetic or financial claims you cannot prove.",
+            "Put disclosure in the contract, check the post before it goes live and agree who corrects it."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "ASCI's <a href=\"https://www.ascionline.in/social/wp-content/uploads/2025/04/ASCI-Influencer-Guidelines.pdf\" target=\"_blank\" rel=\"noreferrer noopener\">Guidelines for Influencer Advertising in Digital Media</a> set out labels and placement; check the current version before every campaign (accessed 2 December 2026). This is general information, not legal advice; health, nutrition and BFSI have extra qualification rules."
+        }
+      ]
+    },
+    {
+      "heading": "Platform, agency or in-house?",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "The models differ in control, speed and cost. None is universally better; it depends on whether you have people to do the work and want to own creator relationships."
+        },
+        {
+          "type": "table",
+          "head": ["Model", "What you get", "What you still own", "Fits when"],
+          "rows": [
+            ["In-house", "Your team, process and direct relationships", "Sourcing, outreach, shipping, payments, reporting, cover", "You have experienced marketers and a modest list"],
+            ["Agency", "A team to plan and run campaigns, with creative support", "Approvals, brand knowledge, data access, relationship ownership", "You need extra hands for a campaign or launch"],
+            ["Software platform", "Tools to find, contact, track and pay creators", "The work: outreach, follow-up, shipping and reporting", "Your team will use it consistently and wants control"],
+            ["Managed partner", "Strategy and execution on the partner's systems, with your approval", "Guardrails, product, brand direction, sign-off", "You want always-on execution without building a team"]
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "Ask what is included, how fees change with volume, who owns relationships and data, and how you exit. Our guide to <a href=\"/guides/influencer-agency-or-platform\">choosing an influencer agency or platform</a> goes deeper."
+        }
+      ]
+    },
+    {
+      "heading": "Related guides",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "<a href=\"/influencer-marketing-india\">Influencer marketing in India: the full picture</a>",
+            "<a href=\"/guides/creator-programme-cost\">What does a creator programme cost?</a>",
+            "<a href=\"/guides/scale-creator-programme-without-headcount\">How to scale a creator programme without adding headcount</a>",
+            "<a href=\"/compare\">Compare Kaplun with the alternatives</a>"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Common questions",
+      "variant": "faq",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "How do I find influencers in India for a D2C brand?",
+              "body": "Audience and language fit first, then recent posts, past brand work and posting reliability. Ask for insights, check engagement quality and test a small batch before scaling."
+            },
+            {
+              "title": "How much does influencer marketing cost in India?",
+              "body": "No fixed rate: it depends on the creator, deliverables, rights, product, shipping, commission and media. Kaplun starts at 100 seeded products a month, typically about $3,000, plus a fee per live post and 20% of sales; INR quotes need an FX rate and date."
+            },
+            {
+              "title": "Should I use nano or micro influencers in India?",
+              "body": "Use nano and micro for always-on seeding, trust and affordable content; add macro for launches and reach. The bands are conventions, so compare all-in cost per sale."
+            },
+            {
+              "title": "How do I collaborate with influencers in India?",
+              "body": "Brief, agree terms in writing, ship product early, review facts and disclosure, publish and pay on time. Track deliverables, rights and payments."
+            },
+            {
+              "title": "How do I measure influencer marketing in India?",
+              "body": "Track orders and new customers through unique links or codes, then add assisted conversions, content reuse and all-in CAC. Likes and reach are diagnostics, not results."
+            },
+            {
+              "title": "What does ASCI require for influencer disclosure?",
+              "body": "ASCI expects a clear label such as #Ad, #Sponsored or #Collaboration on paid and gifted posts, placed where viewers see it. Check current ASCI guidance before each campaign."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I find influencers in India for a D2C brand?",
+      "a": "Audience and language fit first, then recent posts, past brand work and posting reliability. Ask for insights, check engagement quality and test a small batch before scaling."
+    },
+    {
+      "q": "How much does influencer marketing cost in India?",
+      "a": "No fixed rate: it depends on the creator, deliverables, rights, product, shipping, commission and media. Kaplun starts at 100 seeded products a month, typically about $3,000, plus a fee per live post and 20% of sales; INR quotes need an FX rate and date."
+    },
+    {
+      "q": "Should I use nano or micro influencers in India?",
+      "a": "Use nano and micro for always-on seeding, trust and affordable content; add macro for launches and reach. The bands are conventions, so compare all-in cost per sale."
+    },
+    {
+      "q": "How do I collaborate with influencers in India?",
+      "a": "Brief, agree terms in writing, ship product early, review facts and disclosure, publish and pay on time. Track deliverables, rights and payments."
+    },
+    {
+      "q": "How do I measure influencer marketing in India?",
+      "a": "Track orders and new customers through unique links or codes, then add assisted conversions, content reuse and all-in CAC. Likes and reach are diagnostics, not results."
+    },
+    {
+      "q": "What does ASCI require for influencer disclosure?",
+      "a": "ASCI expects a clear label such as #Ad, #Sponsored or #Collaboration on paid and gifted posts, placed where viewers see it. Check current ASCI guidance before each campaign."
+    }
+  ],
+  "closing": {
+    "title": "See if Kaplun fits your India programme.",
+    "body": "Share where your creator programme is today and what you sell. Our strategists will show how an always-on, AI-led programme would work for your brand, with relationships and rights staying with you.",
+    "cta": {
+      "label": "Talk to us",
+      "href": "/talk-to-us"
+    }
+  }
+}

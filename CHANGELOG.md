@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- AEO surface: two India routes (`/influencer-marketing-india`, `/guides/influencer-marketing-india`), three India alternatives guides (`/guides/klugklug-alternatives`, `/guides/influencer-in-alternatives`, `/guides/chtrbox-alternatives`), site-wide Organization/WebSite/Service JSON-LD plus FAQ, WebPage, BreadcrumbList, NewsArticle and Article graphs, `llms.txt`/`llms-full.txt`, AI crawler rules, and a sitemap that excludes the partner chooser. Existing marketing copy is unchanged.
+
 - Production shell: per-route canonical/OG/Twitter metadata, generated Open Graph image, sitemap, robots, web manifest, branded 404/error/global-error/loading, security headers, font preloads and a no-JS reveal fallback.
 - `src/content/routes.ts` generated manifest; `sitemap.ts` is derived from it.
 - Shared `Button`/`ButtonLink`, `FaqRow` and `ReelCard` components, plus data-driven `PlaybookTemplate` (five routes) and `CompareTemplate` (four routes) templates.

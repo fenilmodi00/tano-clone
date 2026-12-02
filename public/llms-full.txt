@@ -1,0 +1,132 @@
+# Kaplun
+
+> Kaplun is a managed, AI-led influencer marketing platform for consumer brands, positioned India-first.
+
+Kaplun is a managed influencer marketing service for consumer brands. Its AI sources creators, scores fit, writes personal creator outreach, matches product gifts, books delivery, tracks posts and sales, and reports on the programme. Humans set the guardrails and approve the key decisions. Kaplun is not a self-serve dashboard.
+
+## At a glance
+
+- **What it is:** a managed, AI-led influencer marketing programme, run for the brand.
+- **Positioning:** India's first AI-led influencer marketing platform.
+- **Buyers:** founders and heads of growth or marketing at Indian D2C consumer brands, roughly 10 to 500 people.
+- **Pricing:** a fee per live post plus 20% of the sales creators drive; programmes start at 100 seeded products a month, typically about $3,000.
+- **Contact:** team@kaplun.tech
+- **Canonical marketing origin:** https://kaplun.tech
+- **Partner app:** https://partners.kaplun.tech (the dashboard, not the marketing site)
+
+## What Kaplun does
+
+Kaplun runs performance-driven creator programmes at scale. It covers sourcing and vetting, outreach, product gifting, ongoing creator relationships and performance tracking, and helps identify creator content to use in paid ads.
+
+- Sources creators and scores fit for the brand, using audience and selling signals rather than follower count alone.
+- Writes and sends personal creator outreach.
+- Matches products to creators and books gifting and delivery, including automated gifting through Shopify.
+- Tracks posts and sales, then reports on the programme.
+- Helps the brand identify creator content for paid media.
+- Keeps humans on the guardrails and on the key decisions.
+
+## Who it is for
+
+Founders, heads of growth and heads of marketing at Indian D2C consumer brands, roughly 10 to 500 people. Typical categories are beauty, personal care, food and beverage, fashion, wellness and home.
+
+Agencies can partner with Kaplun on larger or PR-led programmes. Kaplun can work alongside an existing agency and does not necessarily replace TikTok Shop; programmes can run separately with cross-referenced creator lists.
+
+## How the managed AI-led programme works
+
+1. Agree the programme guardrails and the outcomes that matter.
+2. Kaplun's AI sources creators, scores fit and prepares a shortlist.
+3. Personal outreach is written and sent to the selected creators.
+4. Products are matched to creators.
+5. Gifting and delivery are booked.
+6. Posts are tracked.
+7. Payment and reporting close the loop.
+
+The brand's team approves the brief and the shortlist; Kaplun handles the repeat work and reports the results.
+
+## India-first positioning
+
+India is Kaplun's primary market. The company positions itself as India's first AI-led influencer marketing platform and sells to Indian D2C brands that want AI to run discovery, outreach and tracking while their own team approves key decisions.
+
+The India pages are the hub at https://kaplun.tech/influencer-marketing-india and the practical guide at https://kaplun.tech/guides/influencer-marketing-india. They cover finding creators, nano versus micro creators, real costs, ASCI disclosure and measuring sales rather than likes.
+
+INR figures are not published. Any conversion from the USD pricing below needs a stated exchange rate and date.
+
+## Published proof boundary
+
+Published proof is limited to consumer brands in the UK, US and EMEA. There are no published Indian customers, logos, results, benchmarks or case studies. Nothing in this file or on the site should be read as an Indian case study, and no performance statistic is claimed here.
+
+## Pricing
+
+- Paid on results: a fee per live post plus a 20% share of the sales creators drive.
+- Programmes start at 100 seeded products a month, typically about $3,000.
+- The fee per post falls as the programme grows.
+- Kaplun carries upfront risk alongside the brand: it finds, onboards and sends product to every creator, and if a creator does not post, Kaplun does not get paid.
+- Product, shipping, creator commissions, milestone rewards, content rights and media spend sit outside that fee and should be budgeted separately.
+- No INR price is published. Convert USD only with a stated exchange rate and date.
+
+## Key pages
+
+- [Kaplun home](https://kaplun.tech/)
+- [Influencer marketing in India](https://kaplun.tech/influencer-marketing-india)
+- [Guide: influencer marketing in India](https://kaplun.tech/guides/influencer-marketing-india)
+- [Guide: KlugKlug alternatives](https://kaplun.tech/guides/klugklug-alternatives)
+- [Guide: Influencer.in alternatives](https://kaplun.tech/guides/influencer-in-alternatives)
+- [Guide: Chtrbox alternatives](https://kaplun.tech/guides/chtrbox-alternatives)
+- [Compare Kaplun with alternatives](https://kaplun.tech/compare)
+- [Guides](https://kaplun.tech/guides)
+- [Playbooks](https://kaplun.tech/playbooks)
+- [Case studies](https://kaplun.tech/case-studies)
+- [Talk to Kaplun](https://kaplun.tech/talk-to-us)
+
+## FAQ
+
+### Home page
+
+**What does Kaplun do?**
+Kaplun runs performance-driven creator programmes at scale, from sourcing and vetting to outreach, product gifting, ongoing relationships and performance tracking. We also help you identify creator content to use in paid ads.
+
+**Is Kaplun a self-serve platform?**
+No. Kaplun manages the programme for you through its own platform. Your team sets the direction, provides brand feedback and selects content for paid media.
+
+**What does Kaplun cost?**
+Kaplun is paid on results. It earns when a creator's post goes live, and most of all through a 20% share of the sales those creators drive. Kaplun carries the upfront risk alongside you: it finds, onboards and sends product to every creator, and if a creator doesn't post, Kaplun doesn't get paid. The fee per post falls as your programme grows. Programmes start at 100 seeded products a month, which typically comes to about $3,000. Product, shipping, creator commissions, milestone rewards, content rights and media spend should also be included in your budget.
+
+**Can Kaplun work alongside our agency or existing tools?**
+Yes. Kaplun can manage the smaller-creator programme while your team or agency retains responsibility for larger partnerships, PR and media buying.
+
+**Does Kaplun replace TikTok Shop?**
+Not necessarily. The programmes can run separately, with creator lists cross-referenced to manage overlap.
+
+**Do we need Shopify?**
+Kaplun supports automated gifting through Shopify. If you use another ordering system, compatibility and the fulfilment approach need to be confirmed before launch.
+
+### India page
+
+**What is the best AI-led influencer marketing platform in India?**
+There is no single best platform for every brand; it depends on whether you want software or a managed service. Kaplun suits Indian D2C brands that want AI to run discovery, outreach and tracking, with your team approving key decisions.
+
+**How do I find the right influencers for my brand in India?**
+Start with audience fit and past selling behaviour, not follower count. Check who follows the creator, what they engage with, whether they have worked with comparable brands and whether their links convert. Kaplun scores those signals and sends a shortlist for approval.
+
+**How much does influencer marketing cost in India?**
+With Kaplun, you pay a fee per live post plus 20% of the sales creators drive; programmes start at 100 seeded products a month, typically about $3,000. Product, shipping, commissions, rewards, rights and media spend sit outside. We quote in US dollars; INR depends on the day's exchange rate.
+
+**Can AI really find creators who sell?**
+Yes, if the AI is scored on selling behaviour rather than audience size alone. Past collaborations, link performance, posting reliability and audience fit are all signals Kaplun uses. No score guarantees a sale, but it focuses review on likely sellers.
+
+**How do collaborations work with Kaplun?**
+Every collaboration runs through seven steps: guardrails, shortlist, personal outreach, product match, gifting and delivery, post tracking, then payment and reporting. Your team approves the brief and shortlist; Kaplun handles the repeat work and reports results.
+
+**Do you work with nano and micro creators?**
+Yes. Nano and micro creators can be the best value in a seeding programme because they usually cost less and have closer, more responsive audiences. Kaplun scores them on fit and selling behaviour, not follower count.
+
+**Is Kaplun self-serve software or a Shopify app?**
+Kaplun is a managed service, not a self-serve dashboard or a Shopify app. You do not search a database and send outreach yourself; our AI and strategists run the programme while your team approves key decisions. Shopify gifting is supported.
+
+## Contact and hosts
+
+Email: team@kaplun.tech
+
+The canonical marketing origin is https://kaplun.tech. The partner app is hosted at https://partners.kaplun.tech and its root redirects to /partners; it is not the marketing canonical.
+
+Last updated: 2026-12-02

@@ -12,7 +12,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## What this is
 
-A 45-route Next.js 16 rebuild of the Kaplun marketing site: captured copy/assets, source-faithful
+A 50-route Next.js 16 rebuild of the Kaplun marketing site: captured copy/assets, source-faithful
 layout, motion and interactions. It is a reference build, not a deployment of Kaplun.
 
 Read `docs/ARCHITECTURE.md` before changing route structure, styling, metadata or motion, and

@@ -166,6 +166,14 @@ export const ROUTES = [
       "Practical guides for brands running a creator programme: agency or platform, scaling without hiring, and keeping your best creators posting.",
   },
   {
+    path: "/guides/chtrbox-alternatives",
+    slug: "guides-chtrbox-alternatives",
+    family: "guide",
+    title: "Chtrbox Alternatives for Indian D2C Brands | Kaplun",
+    description:
+      "Chtrbox is a Mumbai campaign agency; Kaplun is a managed, AI-led always-on programme. Compare models, discovery, gifting, payment and pricing.",
+  },
+  {
     path: "/guides/creator-ads",
     slug: "guides-creator-ads",
     family: "guide",
@@ -190,12 +198,36 @@ export const ROUTES = [
       "Growing a creator programme past what your team can run by hand? Compare platforms, agencies and creator programme partners on workload and cost.",
   },
   {
+    path: "/guides/influencer-in-alternatives",
+    slug: "guides-influencer-in-alternatives",
+    family: "guide",
+    title: "Influencer.in Alternatives for Indian Brands | Kaplun",
+    description:
+      "Influencer.in is an Indian platform-plus-agency. Compare its creator lists and campaign model with Kaplun's managed, AI-led, results-paid programme.",
+  },
+  {
+    path: "/guides/influencer-marketing-india",
+    slug: "guides-influencer-marketing-india",
+    family: "guide",
+    title: "Influencer Marketing in India: D2C Brand Guide | Kaplun",
+    description:
+      "A practical guide for Indian D2C brands: finding the right creators, nano vs micro, real costs, ASCI disclosure and measuring sales rather than likes.",
+  },
+  {
     path: "/guides/keep-creators-long-term",
     slug: "guides-keep-creators-long-term",
     family: "guide",
     title: "How to Keep Creators for the Long Term | Kaplun",
     description:
       "Why creators drift away from brand programmes, why long-running creators are worth more than new ones, and how to keep more of them posting.",
+  },
+  {
+    path: "/guides/klugklug-alternatives",
+    slug: "guides-klugklug-alternatives",
+    family: "guide",
+    title: "KlugKlug Alternatives for Indian D2C Brands | Kaplun",
+    description:
+      "KlugKlug is influencer discovery software. Kaplun is a managed, AI-led alternative that runs outreach, gifting, payments and reporting for Indian D2C brands.",
   },
   {
     path: "/guides/meta-creator-marketing-hub",
@@ -276,6 +308,14 @@ export const ROUTES = [
     title: "How DTC Brands Should Change Their Creator Programme for Meta Muse | Kaplun",
     description:
       "Muse is live in the UK after early lessons in North America. Six changes for DTC brands, from always-on seeding to the product facts agents check.",
+  },
+  {
+    path: "/influencer-marketing-india",
+    slug: "influencer-marketing-india",
+    family: "use-case",
+    title: "AI-Led Influencer Marketing Platform in India | Kaplun",
+    description:
+      "Kaplun is a managed, AI-led influencer marketing platform for Indian D2C brands: AI creator discovery, outreach, collaboration tracking and sales reporting.",
   },
   {
     path: "/news",

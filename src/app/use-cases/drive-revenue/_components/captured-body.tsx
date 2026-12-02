@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { ButtonLink } from "@/components/ui/button"
 import { BRAND_BAND_CAPTION, BRAND_MARKS } from "@/components/media/brand-marks";
 import { LogoBand } from "@/components/media/logo-band";
@@ -1673,7 +1675,11 @@ export function CapturedBody() {
                   <h3 className="heading-sm">We reward what sells, and recruit more of it</h3>
                   <p className="hp-sub body-md">
                     Creators earn commission on sales, with agreed milestones unlocking further
-                    rewards. We compare first-time orders and acquisition cost across Creator
+                    rewards. We compare{" "}
+                    <Link className="wire-contact-link" href="/guides/creator-programme-cost">
+                      first-time orders and acquisition cost
+                    </Link>{" "}
+                    across Creator
                     Personas: where a persona beats your CAC target, our agents recruit more of it;
                     and where it doesn’t, the budget moves to match.
                   </p>

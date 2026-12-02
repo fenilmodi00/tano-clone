@@ -9,6 +9,8 @@ import { UseCaseHero } from "@/components/sections/use-case-hero";
 import { PageShell } from "@/components/page-shell";
 import { ButtonLink } from "@/components/ui/button";
 import { wordmarkPath, wordmarkViewBox } from "@/components/layout/logo-svg";
+import { JsonLd } from "@/components/seo/json-ld";
+import { faqPage, pageGraph } from "@/lib/structured-data";
 
 type Ground = "light" | "dark";
 
@@ -1000,9 +1002,17 @@ export function CompareTemplate({ page }: { page: CompareContent }) {
     page.sections.find((section) => section.variant === "quote")?.heading ?? "In their words.";
   const faqSection = page.sections.find((section) => section.variant === "faq");
   const faqIntro = faqSection?.blocks.find((block) => block.type === "prose" && block.html);
+  const graph = pageGraph({
+    route: page.route,
+    title: page.hero.title,
+    description: page.hero.paragraphs[0] ?? "",
+  });
+  const faqJsonLd = faqPage(page.faq ?? []);
 
   return (
     <PageShell>
+      <JsonLd data={graph} />
+      {faqJsonLd ? <JsonLd data={faqJsonLd} /> : null}
       <main id="main">
         <Hero page={page} />
         {layout.blocks.map((block, index) => {

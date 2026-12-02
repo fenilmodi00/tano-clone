@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { CSSProperties, ReactNode } from "react";
 import { FaqRow } from "@/components/ui/faq-row";
 
@@ -76,21 +77,13 @@ export function FaqSection({
         >
           <div className="hp-faq-art hp-behind wire-glass-edge" data-rim="true">
             {art?.src ? (
-              <img
+              <Image
+                fill
                 alt={art.alt ?? ""}
                 aria-hidden={art.alt ? undefined : "true"}
                 decoding="async"
                 className="hp-faq-shot"
-                style={{
-                  position: "absolute",
-                  height: "100%",
-                  width: "100%",
-                  left: 0,
-                  top: 0,
-                  right: 0,
-                  bottom: 0,
-                  color: "transparent",
-                }}
+                sizes="(max-width: 767px) 1px, (max-width: 1023px) 704px, (max-width: 1439px) 788px, 1155px"
                 src={art.src}
                 loading="lazy"
               />

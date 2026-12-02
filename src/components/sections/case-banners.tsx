@@ -1,17 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import type { CaseBannerItem } from "@/components/media/case-studies";
-
-const PHOTO_STYLE: CSSProperties = {
-  position: "absolute",
-  height: "100%",
-  width: "100%",
-  left: 0,
-  top: 0,
-  right: 0,
-  bottom: 0,
-  color: "transparent",
-};
 
 export type CaseBannerDeckProps = {
   items: readonly CaseBannerItem[];
@@ -51,11 +41,12 @@ export function CaseBannerDeck({ items, startIndex = 0 }: CaseBannerDeckProps) {
                 }
               >
                 <span className="wire-case-media">
-                  <img
+                  <Image
                     alt=""
                     decoding="async"
                     className="wire-case-photo"
-                    style={PHOTO_STYLE}
+                    fill
+                    sizes="(max-width: 767px) calc(min(396px, 100vw - 32px) - 24px), (max-width: 1023px) 672px, 480px"
                     src={item.photoSrc}
                     loading="lazy"
                   />

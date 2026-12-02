@@ -1,4 +1,5 @@
 
+import Link from "next/link";
 
 import { LegalHero, LegalLayout, LegalRail } from "@/components/sections/legal-shell";
 
@@ -193,7 +194,11 @@ export function CapturedBody() {
                   expect that to grow 10x in the year ahead.
                 </p>
                 <p className="body-para-md wire-ink-soft">
-                  And it's working. Brands are doubling down:
+                  And it's working.{" "}
+                  <Link className="wire-contact-link" href="/case-studies">
+                    Brands are doubling down
+                  </Link>
+                  :
                 </p>
                 <ul className="wire-legal-list body-para-md wire-ink-soft">
                   <li>HelloFresh saw a 93% increase in conversion rate.</li>

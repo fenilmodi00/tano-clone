@@ -20,9 +20,15 @@ export function CapturedBody() {
             </span>
           </h1>
           <p className="wire-cases-hero-standfirst body-para-md">
-            Hear from brands that turned creator partnerships into a growth channel. Consumer brands
-            across the US, the UK and EMEA build their creator communities with Kaplun, with the
-            numbers to show for it.
+            Hear from brands that turned{" "}
+            <Link className="wire-contact-link" href="/use-cases/drive-revenue">
+              creator partnerships
+            </Link>{" "}
+            into a growth channel. Consumer brands across the US, the UK and EMEA build their{" "}
+            <Link className="wire-contact-link" href="/guides">
+              creator communities
+            </Link>{" "}
+            with Kaplun, with the numbers to show for it.
           </p>
         </div>
       </section>

@@ -24,6 +24,7 @@ const COLUMNS = [
     links: [
       { label: "Drive Revenue", href: "/use-cases/drive-revenue" },
       { label: "Creative Velocity", href: "/use-cases/creative-velocity" },
+      { label: "Influencer Marketing India", href: "/influencer-marketing-india" },
     ],
   },
   {
@@ -49,6 +50,10 @@ const COLUMNS = [
       { label: "Price usage rights", href: "/guides/usage-rights-pricing" },
       { label: "Meta Creator Marketing Hub", href: "/guides/meta-creator-marketing-hub" },
       { label: "Trybe alternatives", href: "/guides/trybe-alternatives" },
+      { label: "Influencer marketing in India", href: "/guides/influencer-marketing-india" },
+      { label: "KlugKlug alternatives", href: "/guides/klugklug-alternatives" },
+      { label: "Influencer.in alternatives", href: "/guides/influencer-in-alternatives" },
+      { label: "Chtrbox alternatives", href: "/guides/chtrbox-alternatives" },
     ],
   },
   {
@@ -151,7 +156,7 @@ export function Footer({ glyphSvg }: { glyphSvg: string }) {
           <Link className="wire-footer-link body-md" href="/privacy-policy">
             Privacy Policy
           </Link>
-          <button className="wire-footer-link wire-footer-button" type="button">
+          <button className="wire-footer-link wire-footer-button" data-consent-open type="button">
             Cookie settings
           </button>
         </div>

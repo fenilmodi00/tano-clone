@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { getOtherCaseStudies } from "@/components/media/case-studies";
 import { CaseBannerDeck } from "@/components/sections/case-banners";
 import { ClosingBand } from "@/components/sections/closing-band";
@@ -98,9 +99,12 @@ export function CapturedBody() {
             <section className="wire-legal-section wire-study-section" id="the-solution">
               <h2 className="display-xs">The Solution</h2>
               <p className="body-para-lg">
-                Kaplun runs a seeded creator affiliate programme for Papier, producing a constant
-                stream of diverse creator content that the paid social team can select, license and
-                scale through Meta Partnership Ads.
+                Kaplun runs a seeded creator affiliate programme for Papier, producing a{" "}
+                <Link className="wire-contact-link" href="/use-cases/creative-velocity">
+                  constant stream of diverse creator content
+                </Link>{" "}
+                that the paid social team can select, license and
+                scale through <Link className="wire-contact-link" href="/playbooks/creator-partnership-ads">Meta Partnership Ads</Link>.
               </p>
               <ol className="wire-study-steps">
                 <li className="wire-study-step">
@@ -173,6 +177,7 @@ export function CapturedBody() {
                 <img
                   alt=""
                   fetchPriority="auto"
+                  loading="lazy"
                   decoding="async"
                   style={{
                     position: "absolute",
@@ -571,9 +576,9 @@ export function CapturedBody() {
                 itself through affiliate revenue.
               </p>
               <p className="body-para-md wire-ink-soft">
-                <a className="wire-contact-link" href="https://www.kaplun.tech/talk-to-us">
+                <Link className="wire-contact-link" href="/talk-to-us">
                   Talk to Kaplun
-                </a>
+                </Link>
               </p>
             </section>
       </LegalLayout>

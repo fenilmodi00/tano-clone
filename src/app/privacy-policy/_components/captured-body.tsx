@@ -2,6 +2,121 @@
 
 import { LegalHero, LegalLayout, LegalRail } from "@/components/sections/legal-shell";
 
+const COOKIE_ROWS = [
+  {
+    name: "kaplun_consent",
+    provider: "Kaplun",
+    category: "Strictly necessary",
+    purpose: "Stores your cookie choices and when you made them.",
+    duration: "180 days",
+  },
+  {
+    name: "_ga",
+    provider: "Google Analytics 4",
+    category: "Analytics",
+    purpose: "Distinguishes visitors for site measurement.",
+    duration: "13 months",
+  },
+  {
+    name: "_ga_<container-id>",
+    provider: "Google Analytics 4",
+    category: "Analytics",
+    purpose: "Keeps GA4 session state.",
+    duration: "13 months",
+  },
+  {
+    name: "_gcl_au",
+    provider: "Google Ads",
+    category: "Marketing",
+    purpose: "Measures ad conversions and attribution.",
+    duration: "90 days",
+  },
+  {
+    name: "_fbp",
+    provider: "Meta Pixel",
+    category: "Marketing",
+    purpose: "Identifies a browser for Meta advertising and measurement.",
+    duration: "90 days",
+  },
+  {
+    name: "_fbc",
+    provider: "Meta Pixel",
+    category: "Marketing",
+    purpose: "Stores the Meta click ID for attribution.",
+    duration: "90 days",
+  },
+  {
+    name: "_reb2bgeo",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Location-based business identification.",
+    duration: "20 days",
+  },
+  {
+    name: "_reb2bloaded",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Prevents duplicate script runs.",
+    duration: "1 second",
+  },
+  {
+    name: "_reb2bref",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Records the referring URL for attribution.",
+    duration: "15 days",
+  },
+  {
+    name: "_reb2bsessionID",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Manages the active visit session.",
+    duration: "30 minutes",
+  },
+  {
+    name: "_reb2buid",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Recognises a returning visitor.",
+    duration: "360 days",
+  },
+  {
+    name: "_reb2bfxf",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Internal identification framework.",
+    duration: "1 month",
+  },
+  {
+    name: "_reb2btd",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Resolves visitor identity.",
+    duration: "1 month",
+  },
+  {
+    name: "_reb2bli",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Links a session to an identity record.",
+    duration: "1 month",
+  },
+  {
+    name: "_reb2bresolve",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Temporary identity-resolution buffer.",
+    duration: "2 days",
+  },
+  {
+    name: "_reb2butk",
+    provider: "RB2B",
+    category: "Marketing",
+    purpose: "Long-term cross-session identification.",
+    duration: "1 year",
+  },
+];
+
 /* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
   return (
@@ -9,7 +124,7 @@ export function CapturedBody() {
       <LegalHero
         paragraphs={[
           "How Kaplun collects, uses, shares and protects your data.",
-          "Last updated · November 9, 2026",
+          "Last updated · December 2, 2026",
         ]}
         title="Privacy policy"
       />
@@ -183,6 +298,52 @@ export function CapturedBody() {
                     We only set analytics and marketing Cookies once You have given consent through
                     our cookie banner. You can change or withdraw Your consent at any time through
                     the “Cookie settings” link in the footer of the Website.
+                  </p>
+                  <p className="body-para-md wire-ink-soft">
+                    The cookies below are first-party cookies set on this site. The table lists
+                    each cookie, who sets it, why, and how long it lasts. Analytics and marketing
+                    cookies are optional and only run after You consent. Where your browser sends a
+                    Global Privacy Control signal, marketing cookies stay off.
+                  </p>
+                  <div className="wire-table-scroll hp-prose-table">
+                    <table className="wire-table" data-wide>
+                      <thead>
+                        <tr>
+                          <th scope="col">Cookie</th>
+                          <th scope="col">Provider</th>
+                          <th scope="col">Category</th>
+                          <th scope="col">Purpose</th>
+                          <th scope="col">Duration</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {COOKIE_ROWS.map((row) => (
+                          <tr key={row.name}>
+                            <th scope="row">{row.name}</th>
+                            <td>{row.provider}</td>
+                            <td>{row.category}</td>
+                            <td>{row.purpose}</td>
+                            <td>{row.duration}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  <p className="body-para-md wire-ink-soft">
+                    Vercel Analytics and Speed Insights are cookieless, first-party measurement
+                    tools and only run after You give analytics consent.
+                  </p>
+                  <p className="body-para-md wire-ink-soft">
+                    Your browser also stores a per-tab scroll position in sessionStorage
+                    (app:scroll:&lt;pathname&gt;) so a reload returns You to the same place. It is
+                    not a cookie and is cleared when the tab closes.
+                  </p>
+                  <p className="body-para-md wire-ink-soft">
+                    You can change or withdraw Your consent at any time:{" "}
+                    <button className="wire-contact-link" data-consent-open type="button">
+                      Cookie settings
+                    </button>
+                    .
                   </p>
                 </div>
                 <div className="wire-legal-clause">

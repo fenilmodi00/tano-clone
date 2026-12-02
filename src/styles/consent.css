@@ -20,3 +20,116 @@
     animation: wire-consent-fade 150ms linear reverse forwards;
   }
 }
+
+/*
+ * Preferences view, the Close/Customise text actions and the cookie settings
+ * button used inside the privacy policy.
+ */
+button.wire-contact-link {
+  appearance: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+
+.wire-consent-close,
+.wire-consent-customise {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: var(--text-primary);
+  font-family: var(--typeface-body);
+  font-size: var(--size-body-sm);
+  line-height: var(--leading-para);
+  letter-spacing: var(--tracking-body);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.wire-consent-close {
+  align-self: flex-end;
+  color: var(--text-secondary);
+}
+
+.wire-consent-close:hover {
+  color: var(--text-primary);
+}
+
+.wire-consent-customise {
+  align-self: flex-start;
+}
+
+.wire-consent-close:focus-visible,
+.wire-consent-customise:focus-visible,
+button.wire-contact-link:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
+.wire-consent-fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: var(--unit-3-00);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.wire-consent-legend {
+  margin-bottom: var(--unit-1-00);
+  padding: 0;
+  color: var(--text-secondary);
+}
+
+.wire-consent-option {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--unit-2-00);
+  cursor: pointer;
+}
+
+.wire-consent-option input {
+  flex: none;
+  margin: 3px 0 0;
+  accent-color: var(--text-primary);
+}
+
+.wire-consent-option input:disabled {
+  cursor: not-allowed;
+}
+
+.wire-consent-option-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--unit-1-00);
+  min-width: 0;
+}
+
+.wire-consent-option-title {
+  color: var(--text-primary);
+}
+
+.wire-consent-option-copy,
+.wire-consent-note {
+  color: var(--text-secondary);
+}
+
+.wire-consent-note {
+  margin: 0;
+}
+
+.wire-consent-actions--column {
+  display: flex;
+  flex-direction: column;
+}
+
+.wire-consent[data-view="preferences"] {
+  max-height: calc(100vh - var(--unit-8-00));
+  max-height: calc(100dvh - var(--unit-8-00));
+  overflow-y: auto;
+}

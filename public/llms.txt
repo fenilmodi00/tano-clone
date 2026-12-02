@@ -1,0 +1,61 @@
+# Kaplun
+
+> India's first AI-led influencer marketing platform. Discover creators, run collaborations, grow with AI.
+
+Full context: https://kaplun.tech/llms-full.txt
+
+Kaplun is a managed, AI-led influencer marketing service for consumer brands. AI sources creators, scores fit, writes personal outreach, matches product gifts, books delivery, tracks posts and sales, and reports. Humans set the guardrails and approve the key decisions. It is not a self-serve dashboard.
+
+## What Kaplun does
+
+- Sources creators and scores fit for the brand.
+- Writes and sends personal creator outreach.
+- Matches and books product gifting, including Shopify gifting.
+- Tracks posts and sales, then reports on the programme.
+- Keeps humans on the guardrails and on the key decisions.
+
+## Who it is for
+
+Founders, heads of growth and heads of marketing at Indian D2C consumer brands, roughly 10 to 500 people. Typical categories are beauty, personal care, food and beverage, fashion, wellness and home.
+
+Agencies can partner with Kaplun on larger or PR-led programmes. Kaplun can work alongside an existing agency and does not necessarily replace TikTok Shop.
+
+## How it works
+
+1. Agree the programme guardrails and the outcomes that matter.
+2. Kaplun's AI sources creators, scores fit and handles personal outreach.
+3. Products are matched and gifted; delivery is booked.
+4. Posts and sales are tracked, and the programme is reported on.
+
+Programmes can run separately with cross-referenced creator lists.
+
+## India
+
+India is Kaplun's primary market. Existing proof is consumer brands in the UK, US and EMEA; this file makes no claim about Indian customers, logos or results.
+
+## Pricing
+
+- Paid on results: a fee per live post plus a 20% share of the sales creators drive.
+- Programmes start at 100 seeded products a month, typically about $3,000.
+- Product, shipping, creator commissions, milestone rewards, content rights and media spend sit outside that fee.
+- No INR prices are published here; convert USD only with a stated rate and date.
+
+## Key pages
+
+- [Kaplun home](https://kaplun.tech/)
+- [Influencer marketing in India](https://kaplun.tech/influencer-marketing-india)
+- [Guide: influencer marketing in India](https://kaplun.tech/guides/influencer-marketing-india)
+- [Guide: KlugKlug alternatives](https://kaplun.tech/guides/klugklug-alternatives)
+- [Guide: Influencer.in alternatives](https://kaplun.tech/guides/influencer-in-alternatives)
+- [Guide: Chtrbox alternatives](https://kaplun.tech/guides/chtrbox-alternatives)
+- [Compare Kaplun with alternatives](https://kaplun.tech/compare)
+- [Guides](https://kaplun.tech/guides)
+- [Talk to Kaplun](https://kaplun.tech/talk-to-us)
+
+## Contact
+
+Email: team@kaplun.tech
+
+`partners.kaplun.tech` is the partner app and dashboard, not the marketing site. The canonical marketing origin is `kaplun.tech`.
+
+Last updated: 2026-12-02

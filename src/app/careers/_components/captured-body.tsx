@@ -39,7 +39,8 @@ export function CapturedBody() {
               target="_blank"
             >
               <img
-                alt=""
+                alt="Video preview: We Gave 30 Engineers 8 Hours to Build a Product"
+                fetchPriority="high"
                 decoding="async"
                 style={{
                   position: "absolute",

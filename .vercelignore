@@ -1,0 +1,28 @@
+# Keep Vercel CLI uploads to what `next build` actually reads. Git deployments
+# only carry tracked files; this list matters for `vercel deploy` from a working
+# tree, where the capture evidence, the retired Cloudflare build and the
+# separate dashboard checkout would otherwise add ~2 GB to the upload.
+.git
+.vercel
+.next
+node_modules
+.vercelignore
+.env*.local
+
+# Retired Cloudflare build path
+.cloudflare
+.vinext
+dist
+wrangler.jsonc
+
+# Capture evidence, audit output and separate projects
+docs
+aeo
+agent
+.agents
+.archive
+.artifacts
+creator-dashboard
+
+# Local build metadata
+*.tsbuildinfo

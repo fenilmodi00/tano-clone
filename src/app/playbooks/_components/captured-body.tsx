@@ -64,8 +64,11 @@ export function CapturedBody() {
                 </h3>
                 <p className="wire-resource-standfirst body-sm wire-ink-soft">
                   The complete guide to running creator-led ads on Meta. Covering creator selection,
-                  briefing, pricing, performance reporting, and timelines — with a Bloom &amp; Wild
-                  case study.
+                  briefing, pricing, performance reporting, and timelines — with a{" "}
+                  <Link className="wire-contact-link" href="/case-studies/bloom-and-wild">
+                    Bloom &amp; Wild case study
+                  </Link>
+                  .
                 </p>
               </article>
             </li>
@@ -80,9 +83,12 @@ export function CapturedBody() {
                   </Link>
                 </h3>
                 <p className="wire-resource-standfirst body-sm wire-ink-soft">
-                  How to build a creator programme that pays for itself — from gifting to affiliates
-                  to whitelisted ads. Includes the break-even formula, posting rate benchmarks, and
-                  the seeding → affiliate → whitelist pyramid.
+                  How to build a{" "}
+                  <Link className="wire-contact-link" href="/use-cases/drive-revenue">
+                    creator programme that pays for itself
+                  </Link>{" "}
+                  — from gifting to affiliates to whitelisted ads. Includes the break-even formula,
+                  posting rate benchmarks, and the seeding → affiliate → whitelist pyramid.
                 </p>
               </article>
             </li>

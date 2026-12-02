@@ -25,16 +25,18 @@ Scope: restore the client-only cookie consent banner and the site-wide Get start
   - form fields/options captured from live drawer HTML: name, email, brandWebsite, companyType, monthlyAdSpendBand, sellsPhysicalProducts, creatorActivity, role, countryCode, phoneNumber, hearAboutUs, message, consent.
 - Client implementation: frozen source bundles `42y6g8l4st9_s.js` / `3odhfznqaqz-h.js` (`TalkToUsDrawer`) and `0ef8lriq_goox.js` / `2ar8d4imj4yf_.js` (`ConsentBanner`), recorded in `docs/research/source/motion/js-orchestration.md`.
 - CSS: the captured source stylesheet is ported to `src/styles/design-system.css`. Every drawer/consent/form selector, keyframe, mobile rule and reduced-motion rule is already present there; verified via selector diff. Our two CSS files only add:
-  - consent close state (`wire-consent-close`, 220ms) and reduced-motion fade-out;
+  - consent close state (`wire-consent-close`, 220ms), reduced-motion fade-out, preferences layout, text actions and the privacy-policy button reset;
   - `[open]` display guarantee and `pointer-events:none` while closing.
 
 ## Behaviour / contracts
 
-Consent:
-- Renders after hydration only when `localStorage["consent"]` is absent; values `accepted` / `rejected` (assignment contract; source used cookie `consent=granted|denied`).
-- Reject/Accept write immediately, set `data-phase="closing"`, then unmount after 220ms (0ms under reduced motion). Source entrance animation is preserved.
-- Footer `.wire-footer-button` where text is `Cookie settings` reopens and focuses the region. Also listens for `window` event `consent-open` (source parity).
-- `role="region"`, `aria-label="Cookie consent"`, `tabIndex={-1}`. Initial display does not steal focus (source behaviour); reopen focuses the region.
+Consent (current contract, 2026-12-02):
+- Source of truth is the first-party `kaplun_consent` cookie: `encodeURIComponent(JSON.stringify({ v: 1, necessary: true, analytics, marketing, updatedAt }))`, `Path=/`, `Max-Age=15552000`, `SameSite=Lax`, `Secure` only on HTTPS. The legacy `localStorage["consent"]` values (`accepted` / `rejected`) are migrated once and removed.
+- First visit (no cookie) shows the summary: `Reject` and `Accept` (equal weight) plus `Customise`. Preferences shows a locked necessary row, unchecked analytics/marketing toggles, and `Reject all` / `Save choices` / `Accept all`.
+- Accept/Reject/Save write immediately, set `data-phase="closing"`, then unmount after 220ms (0ms under reduced motion). Source entrance animation is preserved.
+- Footer `[data-consent-open]` (text `Cookie settings`) and the privacy-policy button reopen preferences with stored values; the legacy `window` event `consent-open` still opens it. Reopened view has `Cancel` and Escape closes without changing the stored choice; the first-run banner cannot be dismissed with Escape.
+- `role="region"`, `aria-label="Cookie consent"`, `id="consent-region"`, `tabIndex={-1}`. Initial display does not steal focus; reopen focuses the region.
+- Marketing is forced off when `navigator.globalPrivacyControl === true`; the toggle is disabled and the choice is clamped in the cookie.
 
 Drawer:
 - One `<dialog>` always in the layout; content mounts on first open. `data-phase` sequence: `closed → opening → open → closing → closed` (measured 15ms opening→open).
@@ -50,7 +52,8 @@ Harness: components bundled with the real React 19 + full ported `design-system.
 
 Desktop 1568:
 - Consent rect `x=64, y=744.40625, w=400, h=139.59375`, radius 32, fixed/left/bottom 16, dark surface token, source opening animation. Exact match to live source. Dismiss computes `0.22s cubic-bezier(0.4,0,1,1) forwards wire-consent-close`; `closing` → removed after 220ms.
-- Reject → `localStorage=rejected`, `data-phase=closing`, gone after transition; reload renders no banner. Footer reopen → present + focused; Accept → `localStorage=accepted`.
+- Reject → `kaplun_consent` with both flags false, `data-phase=closing`, gone after 220ms; reload renders no banner. Footer reopen → preferences with stored values; Accept → both flags true. `npm run verify:consent` covers these flows against a production server.
+- The rect and animation measurements above remain from the source-parity pass; the storage contract and preferences view are the 2026-12-02 superseding behavior.
 - Drawer sheet rect `x=528, y=132.5158, w=512, h=634.96875`, radius 28, white sheet; URL stayed `/`; 13 form controls with all source names; initial focus close button; `body`/`html` overflow hidden while open, restored to visible on close.
 - 16-Tab trace never left the dialog; Shift+Tab from Close wraps to Continue. Escape → closing → closed, focus returns to `.wire-nav-action`, overflow restored. Backdrop and close-button close both verified.
 

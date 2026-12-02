@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { getOtherCaseStudies } from "@/components/media/case-studies";
 import { CaseBannerDeck } from "@/components/sections/case-banners";
 import { ClosingBand } from "@/components/sections/closing-band";
@@ -45,7 +46,7 @@ export function CapturedBody() {
               <p className="body-para-md wire-ink-soft">
                 Bloom &amp; Wild’s seasonal products create a constant need to reach customers with
                 fresh, relevant creative. Its brand team worked with creators through monthly
-                gifting, while performance marketers wanted creator partnerships that could drive
+                gifting, while performance marketers wanted <Link className="wire-contact-link" href="/use-cases/drive-revenue">creator partnerships</Link> that could drive
                 orders. The opportunity was to connect those activities into one acquisition
                 programme.
               </p>
@@ -189,6 +190,7 @@ export function CapturedBody() {
                 <img
                   alt=""
                   fetchPriority="auto"
+                  loading="lazy"
                   decoding="async"
                   style={{
                     position: "absolute",
@@ -343,13 +345,16 @@ export function CapturedBody() {
             >
               <h2 className="display-xs">Make creators part of your acquisition strategy</h2>
               <p className="body-para-md wire-ink-soft">
-                Build a creator programme that supports affiliate revenue and paid-media
-                performance—not just a folder of content.
+                Build a creator programme that supports affiliate revenue and{" "}
+                <Link className="wire-contact-link" href="/guides/creator-ads">
+                  paid-media performance
+                </Link>
+                —not just a folder of content.
               </p>
               <p className="body-para-md wire-ink-soft">
-                <a className="wire-contact-link" href="https://www.kaplun.tech/talk-to-us">
+                <Link className="wire-contact-link" href="/talk-to-us">
                   Talk to Kaplun
-                </a>
+                </Link>
               </p>
             </section>
       </LegalLayout>

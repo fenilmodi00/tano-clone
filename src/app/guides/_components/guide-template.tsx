@@ -7,6 +7,8 @@ import { ClosingBand } from "@/components/sections/closing-band";
 import { FaqSection } from "@/components/sections/faq-section";
 import { UseCaseHero } from "@/components/sections/use-case-hero";
 import { PageShell } from "@/components/page-shell";
+import { JsonLd } from "@/components/seo/json-ld";
+import { faqPage, pageGraph } from "@/lib/structured-data";
 
 type GuideCardItem = { title: string; body?: string };
 type GuideStatItem = { value: string; label: string };
@@ -473,6 +475,12 @@ export function GuideTemplate({ page }: { page: GuideContent }) {
       )
       .map((item) => ({ q: item.title, a: item.body ?? "" })) ??
     [];
+  const graph = pageGraph({
+    route: page.route,
+    title: page.hero.title,
+    description: page.hero.paragraphs[0] ?? "",
+  });
+  const faqJsonLd = faqPage(page.faq ?? []);
   const quoteSection = page.sections.find((section) => section.variant === "quote");
   const stat = quoteSection?.blocks
     .flatMap((block) => (block.type === "stats" ? (block.items ?? []) : []))
@@ -516,6 +524,8 @@ export function GuideTemplate({ page }: { page: GuideContent }) {
 
   return (
     <PageShell>
+      <JsonLd data={graph} />
+      {faqJsonLd ? <JsonLd data={faqJsonLd} /> : null}
       <main id="main">
         <UseCaseHero paragraphs={page.hero.paragraphs} titleLines={[page.hero.title]} />
 

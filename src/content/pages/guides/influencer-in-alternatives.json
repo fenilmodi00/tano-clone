@@ -1,0 +1,258 @@
+{
+  "route": "/guides/influencer-in-alternatives",
+  "family": "guide",
+  "meta": {
+    "title": "Influencer.in Alternatives for Indian Brands | Kaplun",
+    "description": "Influencer.in is an Indian platform-plus-agency. Compare its creator lists and campaign model with Kaplun's managed, AI-led, results-paid programme."
+  },
+  "hero": {
+    "title": "Influencer.in alternatives for Indian D2C brands",
+    "paragraphs": [
+      "Influencer.in is an Indian platform-plus-agency: a creator platform and network combined with an agency team that plans and runs campaigns. Kaplun is a managed, AI-led creator programme with a fee linked to live posts and creator-driven sales.",
+      "Both can be right for an Indian D2C brand, depending on how much operating work you want to own. This guide compares the models fairly, with dated sources."
+    ],
+    "actions": []
+  },
+  "sections": [
+    {
+      "heading": "What does Influencer.in do, and who is it for?",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Influencer.in describes itself as the “Best Influencer Marketing Platform &amp; Agency In India”: a creator platform for discovery, vetting and campaign analytics, plus an agency that plans and runs campaigns."
+        },
+        {
+          "type": "prose",
+          "html": "Its public pages, observed 2026-12-02, set out city and niche creator lists, vernacular campaign work, case studies and guides. The live site did not respond from our network, so details come from its <a href=\"https://www.influencer.in/\" target=\"_blank\" rel=\"noreferrer noopener\">homepage</a> and <a href=\"https://www.influencer.in/case-studies/\" target=\"_blank\" rel=\"noreferrer noopener\">case-studies page</a> as captured in the <a href=\"https://web.archive.org/web/20260714195104/https://www.influencer.in/\" target=\"_blank\" rel=\"noreferrer noopener\">14 July 2026 Wayback snapshot</a>."
+        },
+        {
+          "type": "prose",
+          "html": "It tends to fit brands that:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Want an Indian agency to own strategy, creator selection and campaign delivery.",
+            "Want a creator network and dashboard behind the service.",
+            "Need city, niche or language coverage a global platform may not prioritise.",
+            "Run brand or multi-month campaigns where narrative matters."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "That model suits teams that would rather approve a plan than operate it; if the brand should own the operating system, the choice changes."
+        }
+      ]
+    },
+    {
+      "heading": "Where does a list-plus-agency model differ?",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "The split is not software versus service. The agency carries the weekly work: lists, outreach, briefs, approvals, product sends and reporting. Your team sets direction and approves the key calls."
+        },
+        {
+          "type": "prose",
+          "html": "Three differences matter when you compare providers:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Who does the work.</strong> The agency’s account team carries the load, so you need less internal capacity but depend on its responsiveness and priorities.",
+            "<strong>What the incentive is.</strong> Agency revenue usually comes from a project or retainer fee agreed up front, so it is paid whether or not every post sells. That leaves more sales risk with the brand.",
+            "<strong>How continuity works.</strong> Campaigns have a start and an end; always-on sourcing and seeding depend on the scope you buy."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "None of this makes the model worse, only different: you are buying judgement and hands, not an operating system. Our guide to <a href=\"/guides/influencer-agency-or-platform\">an influencer agency versus a platform</a> goes further."
+        }
+      ]
+    },
+    {
+      "heading": "How is Kaplun different?",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Kaplun runs a managed, AI-led creator programme. Agents source creators, score fit, write personal outreach, match gifts, book delivery, track posts and sales, and report; in-house strategists approve the decisions that matter. Brands do not operate a dashboard."
+        },
+        {
+          "type": "prose",
+          "html": "The fee is results-linked: a fee per live post plus 20% of the sales creators drive. Programmes start at 100 seeded products a month, typically about $3,000. Product, shipping, creator commissions, rewards, content rights and media sit outside that. There are no seats or annual contract, and the fee per post falls with volume."
+        },
+        {
+          "type": "prose",
+          "html": "Kaplun is India-first, built for Indian D2C brands in beauty, personal care, food and drink, fashion, wellness and home. One caveat: its published case studies are from the UK, US and EMEA; as of 2026-12-02 it publishes no Indian customer results. The <a href=\"/influencer-marketing-india\">India hub</a> sets out the full model."
+        }
+      ]
+    },
+    {
+      "heading": "How do the two models compare?",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "This compares public positioning, not a private quote."
+        },
+        {
+          "type": "table",
+          "head": ["Dimension", "Influencer.in", "Kaplun"],
+          "rows": [
+            [
+              "Model",
+              "Platform plus agency: network, analytics and agency-run campaigns",
+              "Managed AI-led programme: agents operate, strategists approve"
+            ],
+            [
+              "Discovery",
+              "India creator network with city and niche lists",
+              "AI sourcing, fit scoring and personal outreach"
+            ],
+            [
+              "Campaign execution",
+              "Agency plans and runs campaigns; the brand briefs and approves",
+              "Sourcing, seeding, posting and tracking in one process"
+            ],
+            [
+              "Creator relationships",
+              "Usually held by the agency account team",
+              "Brand keeps relationships and content rights"
+            ],
+            [
+              "Payment",
+              "Typically a campaign or retainer fee; creator pay runs through it",
+              "A fee per live post plus 20% of creator-driven sales"
+            ],
+            [
+              "Reporting",
+              "Platform dashboards and agency reporting",
+              "Post, sales and programme reporting"
+            ],
+            [
+              "Pricing model",
+              "Quoted per engagement; no public rate card observed",
+              "From 100 seeded products a month, typically about $3,000"
+            ],
+            [
+              "Best for",
+              "Brands wanting Indian agency strategy and campaign delivery",
+              "Brands wanting always-on seeding paid on results"
+            ]
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "Sources: Influencer.in public pages, observed 2026-12-02; Kaplun’s published information."
+        }
+      ]
+    },
+    {
+      "heading": "Who should choose which?",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Choose Influencer.in if you want an Indian agency to own strategy and the campaign calendar, value city, niche and vernacular lists, and want a dashboard alongside an account team."
+        },
+        {
+          "type": "prose",
+          "html": "Choose Kaplun if you want an always-on seeded programme, are comfortable with AI doing repeat work under human approval, and want fees tied to live posts and sales. It also fits brands that want to keep creator relationships and content rights."
+        },
+        {
+          "type": "prose",
+          "html": "The two can coexist: Kaplun can run alongside an agency, and separate programmes can use cross-referenced creator lists. See <a href=\"/guides/creator-programme-cost\">what a creator programme costs</a> and <a href=\"/compare\">all comparisons</a>."
+        },
+        {
+          "type": "prose",
+          "html": "For the wider market, read our <a href=\"/guides/influencer-marketing-india\">guide to influencer marketing in India</a>."
+        }
+      ]
+    },
+    {
+      "heading": "What should I check before choosing?",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Whichever shortlist you have, ask these questions:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Who does the weekly work, and how many hours must your team commit?",
+            "How is the fee built, what is excluded, and what happens if a creator does not post?",
+            "Is discovery India-specific across your cities, languages and categories?",
+            "Who owns the creator relationship and content rights after the engagement?",
+            "Can reporting connect posts to sales, not just reach and engagement?",
+            "Does the model stay economic at 500 or 1,000 creators?",
+            "What Indian proof exists in your category, not borrowed logos?"
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "A good provider answers in writing. If an answer is “it depends”, ask what it depends on."
+        }
+      ]
+    },
+    {
+      "heading": "Related guides",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Influencer agency or platform",
+            "What does a creator programme cost?",
+            "Outgrown your influencer agency?"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Common questions",
+      "variant": "faq",
+      "blocks": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Influencer.in a platform or an agency?",
+      "a": "Both, by its own positioning: a creator network and discovery tools, plus an agency team that runs campaigns."
+    },
+    {
+      "q": "What is the main difference between Influencer.in and Kaplun?",
+      "a": "Influencer.in pairs an India creator platform with agency-run campaigns; Kaplun runs a managed, AI-led programme and earns a fee per live post plus 20% of creator-driven sales."
+    },
+    {
+      "q": "Is Kaplun cheaper than Influencer.in?",
+      "a": "We cannot say: Influencer.in does not publish a rate card on the pages we checked. Kaplun starts at 100 seeded products a month, typically about $3,000, plus a fee per live post and 20% of creator-driven sales, with product, shipping, commissions, rewards, rights and media excluded."
+    },
+    {
+      "q": "Can Kaplun work alongside an agency?",
+      "a": "Yes. It can run alongside an agency, and separate programmes can use cross-referenced creator lists, so an agency can own a brand campaign while Kaplun handles always-on seeding."
+    },
+    {
+      "q": "Does Kaplun have Indian case studies?",
+      "a": "Not published ones as of 2026-12-02. Its proof comes from the UK, US and EMEA; the product is India-first, but Indian results are still being built."
+    },
+    {
+      "q": "Who owns the creators and content?",
+      "a": "With Kaplun, the brand keeps creator relationships and content rights. In an agency model, day-to-day relationships usually sit with the account team, so put ownership in the contract."
+    }
+  ],
+  "closing": {
+    "title": "See if Kaplun fits your India programme.",
+    "body": "Tell us your category, monthly creator volume and what you want to own. We’ll come back with how a managed, results-linked programme would run for your brand.",
+    "cta": {
+      "label": "Talk to us about your India programme",
+      "href": "/talk-to-us"
+    }
+  }
+}

@@ -6,7 +6,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { ROUTES } from "../src/content/routes.ts";
 
-const EXPECTED_ROUTES = 45;
+const EXPECTED_ROUTES = 50;
+const SITEMAP_EXCLUDED = { "/partners": true };
 const routes = ROUTES.map((route) => route.path);
 if (routes.length !== EXPECTED_ROUTES) {
   console.error(`Expected ${EXPECTED_ROUTES} routes; found ${routes.length}.`);
@@ -52,8 +53,9 @@ for (const file of [
 
 const sitemap = fs.readFileSync(".next/server/app/sitemap.xml.body", "utf8");
 const locCount = (sitemap.match(/<loc>/g) ?? []).length;
-if (locCount !== routes.length) {
-  console.error(`Sitemap has ${locCount} URLs; expected ${routes.length}.`);
+const expectedSitemapCount = routes.filter((route) => !SITEMAP_EXCLUDED[route]).length;
+if (locCount !== expectedSitemapCount) {
+  console.error(`Sitemap has ${locCount} URLs; expected ${expectedSitemapCount}.`);
   process.exit(1);
 }
 

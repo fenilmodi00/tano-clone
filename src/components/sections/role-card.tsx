@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { RoleTags } from "./role-hero";
@@ -69,6 +70,9 @@ export type TeamPrintProps = {
 
 /** One offsite photo in the careers "Life at Kaplun" print strip. */
 export function TeamPrint({ src, alt, delayMs = 0 }: TeamPrintProps) {
+  // The first print spans the whole 1040px grid (`.hp-team-print:first-child`);
+  // the component cannot know its position, so every print requests the wide
+  // size to keep the first card sharp. The optimizer downsamples the rest.
   return (
     <div
       className="hp-reveal hp-team-print"
@@ -76,20 +80,12 @@ export function TeamPrint({ src, alt, delayMs = 0 }: TeamPrintProps) {
       data-shown="false"
       style={{ "--hp-reveal-delay": `${delayMs}ms` } as CSSProperties}
     >
-      <img
+      <Image
+        fill
         alt={alt}
         decoding="async"
         className="hp-team-shot"
-        style={{
-          position: "absolute",
-          height: "100%",
-          width: "100%",
-          left: 0,
-          top: 0,
-          right: 0,
-          bottom: 0,
-          color: "transparent",
-        }}
+        sizes="(max-width: 767px) min(396px, calc(100vw - 32px)), (max-width: 1023px) 704px, (max-width: 1439px) 896px, 1040px"
         src={src}
         loading="lazy"
       />

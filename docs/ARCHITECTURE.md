@@ -7,7 +7,7 @@ removed or restructured, and the remaining route-migration path.
 
 | Layer        | Choice                                                                      | Notes                                                                                             |
 | ------------ | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Framework    | Next.js 16.4 App Router, React 19.3, TypeScript strict                      | All 45 routes are static server components.                                                       |
+| Framework    | Next.js 16.4 App Router, React 19.3, TypeScript strict                      | All 50 routes are static server components.                                                       |
 | Styling      | Ported design-system CSS, cascade layers, 129 keyframes                     | Tailwind is not used by the clone; see the decision below.                                        |
 | Motion       | Small DOM-query hooks + CSS keyframes                                       | Lenis for smooth scroll; no GSAP.                                                                 |
 | Components   | Server components + small client islands                                    | Shell, drawer, consent, forms and behaviours are the client surface.                              |
@@ -39,6 +39,22 @@ removed or restructured, and the remaining route-migration path.
   `not-found.tsx`, `error.tsx`, `global-error.tsx`, `loading.tsx`.
 - Production shell: security headers, explicit cache policy per asset class, build-time env,
   font preloads, no-JS reveal fallback, static-output assertion, CI runtime job.
+- Consent runtime (2026-12-02): first-party `kaplun_consent` cookie (180 days, host-only,
+  `SameSite=Lax`, `Secure` on HTTPS) with strictly-necessary/analytics/marketing categories,
+  a granular preferences view, legacy `localStorage` migration, cross-tab updates and Global
+  Privacy Control denial for marketing. GA4, Google Ads, Meta, RB2B, Vercel Analytics and Speed
+  Insights load only after their category is granted; withdrawal expires the matching cookies
+  and reloads once. The privacy policy lists every cookie and the banner/footer expose
+  `[data-consent-open]`. Tests: `src/lib/__tests__/consent.test.ts`,
+  `src/components/layout/__tests__/consent-banner.test.tsx`,
+  `src/app/_runtime/__tests__/consent-analytics.test.tsx`; runtime gate:
+  `npm run verify:consent`.
+- Cache policy (2026-12-02): HTML is browser `max-age=0, must-revalidate` and edge
+  `max-age=600, stale-while-revalidate=86400`; content-hashed `_next/static` and brand assets are
+  one-year immutable; unhashed images/media/video are seven days with one day SWR and seven days
+  stale-if-error; metadata files are one hour; `next/image` uses AVIF/WebP with a 31-day
+  `minimumCacheTTL`. `public/_headers` (retired Workers path) was removed so `next.config.ts` is
+  the only host policy source. Runtime gate: `npm run verify:cache`.
 - Shared components: `Button`/`ButtonLink` (50 call sites), `FaqRow` (14),
   `ReelCard` (235), `LogoBand` (5).
 - `PlaybookTemplate` data-driven template for five routes; the five generated playbook replicas
@@ -155,7 +171,7 @@ would break the delegated runtime rather than remove duplication.
    (Lenis, JS-built markup, inline SVG strings), put it in `src/styles/runtime.css` so a
    future purge cannot drop it.
 6. `npm run check` is the merge gate; it runs the Zod content validation and Vitest suites, and
-   `npm run assert:static` must report 45 routes and zero dynamic routes.
+   `npm run assert:static` must report 50 routes and zero dynamic routes.
 7. Keep the no-JS reveal fallback when touching `reveal.css` or the reveal hooks.
 8. Client navigation owns the scroll position: `useRouteScrollReset` commits every pathname
    change at the top (Lenis-aware, hash links excepted). Do not remove it or re-add a

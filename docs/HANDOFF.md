@@ -11,8 +11,9 @@ npm run dev
 npm run check                 # format + content + lint + typecheck + build + static assert
 ```
 
-Production: set `NEXT_PUBLIC_SITE_URL` (and optionally `NEXT_PUBLIC_ALLOW_INDEXING=true`) before
-`npm run build`; `NEXT_PUBLIC_*` is inlined at build time. See `.env.example` and `Dockerfile`.
+Production: set `NEXT_PUBLIC_SITE_URL=https://kaplun.tech` before `npm run build`;
+`NEXT_PUBLIC_*` is inlined at build time. Production is indexable by default; set
+`NEXT_PUBLIC_ALLOW_INDEXING=false` only as the kill switch. See `.env.example` and `Dockerfile`.
 
 ## Current architecture
 

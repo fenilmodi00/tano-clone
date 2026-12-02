@@ -1,0 +1,228 @@
+{
+  "domain": "partners.kaplun.tech",
+  "homepage": {
+    "status": 200,
+    "final_url": "https://partners.kaplun.tech/partners",
+    "raw_html_text_chars": 1292,
+    "schema_types": [],
+    "canonical": "https://partners.kaplun.tech/partners"
+  },
+  "robots_txt": {
+    "status": 200,
+    "paths_checked": [
+      "/",
+      "/blog/",
+      "/docs/",
+      "/pricing"
+    ],
+    "blocked_paths": {
+      "GPTBot": [
+        "/",
+        "/blog/",
+        "/docs/",
+        "/pricing"
+      ],
+      "ClaudeBot": [
+        "/",
+        "/blog/",
+        "/docs/",
+        "/pricing"
+      ],
+      "Google-Extended": [
+        "/",
+        "/blog/",
+        "/docs/",
+        "/pricing"
+      ],
+      "Meta-ExternalAgent": [
+        "/",
+        "/blog/",
+        "/docs/",
+        "/pricing"
+      ],
+      "Amazonbot": [
+        "/",
+        "/blog/",
+        "/docs/",
+        "/pricing"
+      ],
+      "Applebot-Extended": [
+        "/",
+        "/blog/",
+        "/docs/",
+        "/pricing"
+      ]
+    }
+  },
+  "crawler_fetch": {
+    "OAI-SearchBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "ChatGPT-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "GPTBot": {
+      "status": 403,
+      "challenged": true
+    },
+    "PerplexityBot": {
+      "status": 403,
+      "challenged": true
+    },
+    "Perplexity-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "ClaudeBot": {
+      "status": 403,
+      "challenged": true
+    },
+    "Claude-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "Googlebot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Bingbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Meta-ExternalAgent": {
+      "status": 200,
+      "challenged": false
+    },
+    "Amazonbot": {
+      "status": 403,
+      "challenged": true
+    },
+    "DuckAssistBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "MistralAI-User": {
+      "status": 200,
+      "challenged": false
+    }
+  },
+  "crawler_fetch_caveat": "The CDN test sends each crawler's user agent from your own IP address. Cloudflare and other CDNs verify real bots by their IP addresses, so this can be wrong both ways: a CDN may block the fake bot while letting the real one in (common for Googlebot and Bingbot), or let the fake one in while blocking the real one. Confirm a block in the CDN's bot settings or server logs before fixing it.",
+  "llms_txt": {
+    "status": 404,
+    "present": false,
+    "lines": 0
+  },
+  "pricing_page": {
+    "url": "https://partners.kaplun.tech/pricing",
+    "status": 404,
+    "raw_html_text_chars": 0,
+    "prices_in_raw_html": []
+  },
+  "sitemap": {
+    "sitemaps_found": [
+      "https://partners.kaplun.tech/sitemap.xml"
+    ],
+    "fetch_errors": [],
+    "urls_counted": 45,
+    "urls_with_lastmod": 45,
+    "newest_lastmod": "2026-11-27",
+    "distinct_lastmod_dates": 1,
+    "note": ""
+  },
+  "subdomain_robots_txt": {},
+  "crawl": [
+    {
+      "url": "https://partners.kaplun.tech/",
+      "status": 200,
+      "text_chars": 1292,
+      "canonical": "https://partners.kaplun.tech/partners",
+      "noindex": true
+    },
+    {
+      "url": "https://partners.kaplun.tech/pricing",
+      "status": 404,
+      "text_chars": 0,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "url": "https://partners.kaplun.tech/guides",
+      "status": 200,
+      "text_chars": 5034,
+      "canonical": "https://partners.kaplun.tech/guides",
+      "noindex": true
+    },
+    {
+      "url": "https://partners.kaplun.tech/compare",
+      "status": 200,
+      "text_chars": 3282,
+      "canonical": "https://partners.kaplun.tech/compare",
+      "noindex": true
+    },
+    {
+      "url": "https://partners.kaplun.tech/use-cases/drive-revenue",
+      "status": 200,
+      "text_chars": 8487,
+      "canonical": "https://partners.kaplun.tech/use-cases/drive-revenue",
+      "noindex": true
+    },
+    {
+      "url": "https://partners.kaplun.tech/guides/creator-ads",
+      "status": 200,
+      "text_chars": 13281,
+      "canonical": "https://partners.kaplun.tech/guides/creator-ads",
+      "noindex": true
+    },
+    {
+      "url": "https://partners.kaplun.tech/compare/ltk-vs-kaplun",
+      "status": 200,
+      "text_chars": 18202,
+      "canonical": "https://partners.kaplun.tech/compare/ltk-vs-kaplun",
+      "noindex": true
+    },
+    {
+      "url": "https://partners.kaplun.tech/use-cases/creative-velocity",
+      "status": 200,
+      "text_chars": 9765,
+      "canonical": "https://partners.kaplun.tech/use-cases/creative-velocity",
+      "noindex": true
+    },
+    {
+      "url": "https://partners.kaplun.tech/guides/trybe-alternatives",
+      "status": 200,
+      "text_chars": 10820,
+      "canonical": "https://partners.kaplun.tech/guides/trybe-alternatives",
+      "noindex": true
+    },
+    {
+      "url": "https://partners.kaplun.tech/compare/grin-vs-kaplun",
+      "status": 200,
+      "text_chars": 14660,
+      "canonical": "https://partners.kaplun.tech/compare/grin-vs-kaplun",
+      "noindex": true
+    }
+  ],
+  "problems": [
+    "No JSON-LD schema on the homepage (Organization / SoftwareApplication).",
+    "The site's robots.txt blocks Google-Extended from /, /blog/, /docs/, /pricing. That also stops Gemini apps and Vertex AI grounding from using those pages, which can remove the site from Gemini's citations.",
+    "Homepage loads for a browser but GPTBot gets status 403 or a challenge page. The CDN or firewall may be blocking it even if robots.txt allows it (see the CDN caveat).",
+    "Homepage loads for a browser but PerplexityBot gets status 403 or a challenge page. The CDN or firewall may be blocking it even if robots.txt allows it (see the CDN caveat).",
+    "Homepage loads for a browser but ClaudeBot gets status 403 or a challenge page. The CDN or firewall may be blocking it even if robots.txt allows it (see the CDN caveat).",
+    "Homepage loads for a browser but Amazonbot gets status 403 or a challenge page. The CDN or firewall may be blocking it even if robots.txt allows it (see the CDN caveat).",
+    "/pricing returned 404. If pricing lives elsewhere, rerun with --pricing <path>.",
+    "Every sitemap URL has the same last-modified date, so the dates carry no information.",
+    "https://partners.kaplun.tech/ has a noindex tag, so search engines and AI search won't show it.",
+    "https://partners.kaplun.tech/pricing returned 404.",
+    "https://partners.kaplun.tech/guides has a noindex tag, so search engines and AI search won't show it.",
+    "https://partners.kaplun.tech/compare has a noindex tag, so search engines and AI search won't show it.",
+    "https://partners.kaplun.tech/use-cases/drive-revenue has a noindex tag, so search engines and AI search won't show it.",
+    "https://partners.kaplun.tech/guides/creator-ads has a noindex tag, so search engines and AI search won't show it.",
+    "https://partners.kaplun.tech/compare/ltk-vs-kaplun has a noindex tag, so search engines and AI search won't show it.",
+    "https://partners.kaplun.tech/use-cases/creative-velocity has a noindex tag, so search engines and AI search won't show it.",
+    "https://partners.kaplun.tech/guides/trybe-alternatives has a noindex tag, so search engines and AI search won't show it.",
+    "https://partners.kaplun.tech/compare/grin-vs-kaplun has a noindex tag, so search engines and AI search won't show it."
+  ],
+  "could_not_fetch": []
+}

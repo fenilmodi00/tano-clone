@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${site.name} — The Creator Advertising Platform`,
+    name: `${site.name} — ${site.tagline}`,
     short_name: site.shortName,
     description: site.description,
     start_url: "/",
@@ -12,6 +12,11 @@ export default function manifest(): MetadataRoute.Manifest {
     background_color: site.backgroundColor,
     theme_color: site.themeColor,
     icons: [
+      {
+        src: "/icon.svg",
+        sizes: "any",
+        type: "image/svg+xml",
+      },
       {
         src: "/favicon.ico",
         sizes: "any",

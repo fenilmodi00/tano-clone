@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { ButtonLink } from "@/components/ui/button"
 import { LogoBand } from "@/components/media/logo-band";
 import { BRAND_BAND_CAPTION, BRAND_MARKS } from "@/components/media/brand-marks";
@@ -569,7 +571,11 @@ export function CapturedBody() {
                     Kaplun finds creators whose audiences buy from you and whose posts already work as
                     ads, working from your creator personas and within your guardrails. Each is
                     scored on how likely they are to post and sell, so the creators you gift to are
-                    the ones whose content is most likely to work in your ads.
+                    the ones whose{" "}
+                    <Link className="wire-contact-link" href="/guides/creator-ads">
+                      content is most likely to work in your ads
+                    </Link>
+                    .
                   </p>
                 </div>
                 <div aria-hidden="true" className="hp-pp-slide" data-live="false">

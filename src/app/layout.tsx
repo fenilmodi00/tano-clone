@@ -7,17 +7,37 @@ import { ConsentBanner } from "@/components/layout/consent-banner";
 import { MobileNav } from "@/components/layout/mobile-nav";
 import { SiteRuntime } from "./_runtime/site-runtime";
 import { GlobalInteractions } from "./_runtime/global-interactions";
+import { ConsentAnalytics } from "./_runtime/consent-analytics";
 import { glyphSvg, wordSvg } from "@/components/layout/logo-svg";
+import { JsonLd } from "@/components/seo/json-ld";
 import { site } from "@/lib/site";
+import { siteGraph } from "@/lib/structured-data";
 import { SCROLL_KEY } from "@/lib/scroll";
+
+const title = `${site.name} — ${site.tagline}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: `${site.name} — The Creator Advertising Platform`,
+  title,
   description: site.description,
   applicationName: site.name,
+  keywords: [
+    "India influencer marketing",
+    "AI influencer marketing",
+    "influencer marketing platform India",
+    "D2C creator marketing",
+  ],
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  publisher: site.name,
+  category: "technology",
+  alternates: { canonical: "/" },
+  other: {
+    "geo.region": site.market,
+    "geo.placename": site.areaServed,
+  },
   openGraph: {
-    title: `${site.name} — The Creator Advertising Platform`,
+    title,
     description: site.description,
     url: "/",
     siteName: site.name,
@@ -27,11 +47,20 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — The Creator Advertising Platform`,
+    title,
     description: site.description,
     images: ["/opengraph-image"],
   },
-  robots: { index: site.allowIndexing, follow: site.allowIndexing },
+  robots: {
+    index: site.allowIndexing,
+    follow: site.allowIndexing,
+    googleBot: {
+      index: site.allowIndexing,
+      follow: site.allowIndexing,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+    },
+  },
 };
 
 export const viewport: Viewport = {
@@ -59,7 +88,7 @@ export default function RootLayout({
 
   return (
     <html
-      lang="en"
+      lang="en-IN"
       data-ground-tone="dark"
       data-ground-ready=""
       suppressHydrationWarning
@@ -79,6 +108,7 @@ export default function RootLayout({
         <div className="wire-boot-mask" aria-hidden="true">
           <span className="wire-boot-bar" />
         </div>
+        <JsonLd data={siteGraph} />
         <div className="page-scope light-ground wire brand wire-veiled rv-scope">
           <div className="wire-chrome-sentinel" aria-hidden="true" />
           <div className="wire-spectrum-rule" data-inview="true" />
@@ -90,6 +120,7 @@ export default function RootLayout({
           <GlobalInteractions />
           <SiteRuntime />
         </div>
+        <ConsentAnalytics />
       </body>
     </html>
   );

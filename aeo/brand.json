@@ -1,0 +1,64 @@
+{
+  "brand": "Kaplun",
+  "aliases": [],
+  "domain": "kaplun.tech",
+  "sells": "managed, AI-led influencer marketing for Indian D2C consumer brands",
+  "description": "Kaplun is India's first AI-led influencer marketing platform. It runs creator programmes for consumer brands as a managed service: AI sources and scores creators, writes personal outreach, matches product gifts, books delivery, tracks posts and sales, and reports. Humans set the guardrails and approve the key decisions; it is not a self-serve dashboard.",
+  "buyers": "founders and heads of growth or marketing at Indian D2C consumer brands in beauty, personal care, food and beverage, fashion, wellness and home, roughly 10-500 people",
+  "market": "IN",
+  "devtool": false,
+  "docs": null,
+  "package": null,
+  "audiences": [
+    {
+      "title": "D2C founders",
+      "blurb": "founders of 10-500 person Indian consumer brands in beauty, food, fashion and wellness"
+    },
+    {
+      "title": "Heads of growth",
+      "blurb": "growth and marketing leads who own the creator budget and need posts and sales, not another dashboard"
+    },
+    {
+      "title": "Agencies",
+      "blurb": "agencies running creator or PR programmes for Indian consumer brands"
+    }
+  ],
+  "not_confused_with": [
+    {
+      "name": "Kaplun Manufacturing",
+      "domain": "kaplunmfg.com",
+      "terms": ["kaplun manufacturing", "kaplun mfg"]
+    },
+    {
+      "name": "Kaplun Construction",
+      "domain": "kaplunconstruction.com",
+      "terms": ["kaplun construction"]
+    }
+  ],
+  "competitors": {
+    "KlugKlug": {
+      "domain": "klugklug.com",
+      "aliases": ["Klug Klug"]
+    },
+    "Influencer.in": {
+      "domain": "influencer.in",
+      "aliases": []
+    },
+    "Chtrbox": {
+      "domain": "chtrbox.com",
+      "aliases": []
+    },
+    "BigBang Social": {
+      "domain": "bigbang.social",
+      "aliases": ["Big Bang Social", "BigBang.Social"]
+    },
+    "Aspire": {
+      "domain": "aspire.io",
+      "aliases": ["AspireIQ", "Aspire IQ"]
+    },
+    "GRIN": {
+      "domain": "grin.co",
+      "aliases": []
+    }
+  }
+}

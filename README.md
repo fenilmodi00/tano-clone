@@ -1,6 +1,6 @@
 # Kaplun — production rebuild
 
-A Next.js 16 rebuild of the Kaplun marketing site: 45 routes, local media, source-faithful layout, motion and interactions. This is a **reference build**, not a deployment of Kaplun and not affiliated with Kaplun Limited. All brand assets and copy belong to their owners; do not publish the clone as Kaplun or use it for impersonation.
+A Next.js 16 rebuild of the Kaplun marketing site: 50 routes, local media, source-faithful layout, motion and interactions. This is a **reference build**, not a deployment of Kaplun and not affiliated with Kaplun Limited. All brand assets and copy belong to their owners; do not publish the clone as Kaplun or use it for impersonation.
 
 ## Run
 
@@ -24,22 +24,27 @@ NEXT_OUTPUT=standalone npm run build
 node .next/standalone/server.js
 ```
 
-The marketing site is hosted on Vercel at <https://partners.kaplun.tech>. Pushing `main` triggers
-the Vercel production deployment; set `NEXT_PUBLIC_SITE_URL=https://partners.kaplun.tech` there.
+The marketing site is hosted on Vercel at <https://kaplun.tech>. Pushing `main` triggers the
+Vercel production deployment; set `NEXT_PUBLIC_SITE_URL=https://kaplun.tech` there. The partner app
+lives on <https://partners.kaplun.tech>; its root redirects to `/partners` and must not be used as
+the marketing canonical.
 The former Cloudflare Workers build path (`vinext`) is retired and must not be deployed: Cloudflare
 now hosts only the creator dashboard Worker, mounted on `partners.kaplun.tech` under the dashboard
 paths (`/auth/*`, `/app/*`, `/api/*`, `/r/*`, `/reports/*`, `/health`). See
 `docs/DEPLOYMENT.md`.
 
 Set `NEXT_PUBLIC_SITE_URL` before a production build; `NEXT_PUBLIC_*` values are inlined at
-build time. Search indexing is opt-in via `NEXT_PUBLIC_ALLOW_INDEXING=true`. See `.env.example`.
+build time. Production marketing is indexable by default; `NEXT_PUBLIC_ALLOW_INDEXING=false` is the
+kill switch, and preview/local builds stay out of the index unless it is `true`. See `.env.example`.
 
 ## What is implemented
 
-- **45 routes**: home, two use cases, case-study hub + four studies, guides hub + 14 data-driven
-  guides, compare hub + four data-driven comparisons, playbooks hub + five data-driven playbooks,
-  careers hub + three roles, news hub + article, webinars, privacy, for creators, talk to us, and
-  the partner sign-in chooser at `/partners`.
+- **50 routes**: home, two use cases, case-study hub + four studies, guides hub + 17 data-driven
+  guides (including three India alternatives guides), compare hub + four data-driven comparisons,
+  playbooks hub + five data-driven playbooks,
+  careers hub + three roles, news hub + article, webinars, privacy, for creators, talk to us,
+  the partner sign-in chooser at `/partners`, and two India AEO pages
+  (`/influencer-marketing-india` and `/guides/influencer-marketing-india`).
 - **Design system** in `src/styles/`: the captured token/keyframe/responsive system, split
   into the purged vendor stylesheet plus a runtime-only stylesheet for Lenis and inline-SVG classes.
   Fonts are the real ABC Whyte files, preloaded with `font-display: swap`.
@@ -115,10 +120,10 @@ unless you intend to replace them.
 
 ```bash
 npm run check                 # format, content manifest, content validation, lint, typecheck, tests, build, static assertion
-npm run verify:visibility     # 45 routes: above-fold content, hydration, console errors
-npm run verify:client-nav     # 45 routes: client navigation + browser history
+npm run verify:visibility     # 50 routes: above-fold content, hydration, console errors
+npm run verify:client-nav     # 50 routes: client navigation + browser history
 npm run verify:links          # internal link/404 audit
-npm run verify:smoke          # 45-route status/console/missing-image smoke
+npm run verify:smoke          # 50-route status/console/missing-image smoke
 npm run verify                # pixel/geometry matrix against the live source
 npm run verify:motion         # motion scenes against the live source
 ```

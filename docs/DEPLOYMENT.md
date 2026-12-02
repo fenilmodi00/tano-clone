@@ -2,19 +2,24 @@
 
 | Surface           | Host                 | Platform               |
 | ----------------- | -------------------- | ---------------------- |
-| Marketing site    | partners.kaplun.tech | Vercel (GitHub `main`) |
+| Marketing site    | kaplun.tech          | Vercel (GitHub `main`) |
 | Creator dashboard | partners.kaplun.tech | Cloudflare Worker      |
 
 ## Marketing site (Vercel)
 
-The marketing site, including the `/partners` chooser, is deployed from
-`fenilmodi00/tano-clone` on Vercel. A push to `main` triggers the production build; Vercel
-runs `npm run build` (Next.js) and serves the prerendered routes.
+The marketing site is deployed from `fenilmodi00/tano-clone` on Vercel at `kaplun.tech`; the
+`/partners` chooser is served on `partners.kaplun.tech`. A push to `main` triggers the production
+build; Vercel runs `npm run build` (Next.js) and serves the prerendered routes.
+
+`partners.kaplun.tech/` is an app host: it 307s to `/partners`. Do not set
+`NEXT_PUBLIC_SITE_URL` to that host for the marketing build, or every canonical, sitemap URL and
+JSON-LD `@id` points at the sign-in chooser.
 
 Set these project environment variables in Vercel:
 
-- `NEXT_PUBLIC_SITE_URL=https://partners.kaplun.tech` — canonicals, sitemap and structured data.
-- `NEXT_PUBLIC_ALLOW_INDEXING=true` — only when indexing is intended.
+- `NEXT_PUBLIC_SITE_URL=https://kaplun.tech` — canonicals, sitemap and structured data.
+- `NEXT_PUBLIC_ALLOW_INDEXING=true` — production default; set `false` only as an explicit kill
+  switch. Preview/local builds stay out of the index unless it is `true`.
 
 `output: "standalone"` is Docker-only (`NEXT_OUTPUT=standalone`); Vercel uses the normal
 Next.js build.
@@ -23,11 +28,59 @@ The former Cloudflare Workers build path (`vinext`, `cloudflare.config.ts`, `wor
 The `tano-clone` Worker has no custom domain and must not be deployed again: Cloudflare hosts only
 the creator dashboard Worker.
 
+There is no `vercel.json`: Vercel auto-detects Next.js, runs `npm run build`, and its install cache
+works best with the default install command (forcing `npm ci` would discard the cached
+`node_modules`). `engines.node` is pinned to `24.x` to match the project's Node setting. Hosting
+policy (CSP, security and cache headers, redirects) stays in `next.config.ts` so the same rules
+apply to `next dev`, `next start`, Docker and Vercel.
+
+`.vercelignore` keeps CLI uploads to what `next build` reads: capture evidence (`docs/`), AEO audit
+output (`aeo/`), the separate `creator-dashboard/` checkout and the retired Cloudflare build
+(`.cloudflare/`, `.vinext/`, `dist/`) would otherwise add about 2 GB to every `vercel deploy`.
+
+### Analytics and Speed Insights
+
+Both packages are mounted by the consent-gated loader in
+`src/app/_runtime/consent-analytics.tsx`: nothing is sent until the visitor accepts analytics in
+the cookie banner, and withdrawing consent reloads the page so no further events are queued.
+The scripts and endpoints are first-party (`/_vercel/insights/*`,
+`/_vercel/speed-insights/*`), which is why the production CSP needs no third-party script origin.
+
+Web Analytics is enabled for `kaplun-web`; if the project is recreated, enable it once under
+Project → Analytics → **Enable**. Speed Insights has no dashboard toggle on Hobby; the free tier
+activates when the consent-gated component ships with the next deploy.
+
+Both tools are cookieless; consent is still respected by the loader above. Only consenting
+visitors appear in the reports. Hobby meters 50K Web Analytics events per team per month (one-month
+window; preview traffic counts, so the consent gate is the only filter) and 10K Speed Insights
+events per 30 days, so its Core Web Vitals sample is biased toward consenting visitors.
+
+Preview comments and the Vercel Toolbar are unavailable under the shipped CSP
+(`frame-ancestors 'none'`, self-only `script-src`/`connect-src`); production does not need them.
+
+### Static delivery
+
+Every marketing route is prerendered, including `/opengraph-image` (`dynamic = "force-static"`),
+so Vercel serves HTML, sitemap, robots, manifest and the OG image from the CDN without invoking a
+function. Images, fonts, video and captured extras carry long-lived `Cache-Control` headers from
+`next.config.ts`; build output under `/_next/static` keeps Next's immutable policy.
+
+Shared section images use `next/image` with Vercel Image Optimization (AVIF/WebP, 31-day variant
+TTL). Hobby includes 5K transformations/month and 300K cache reads; the migrated call sites
+generate a few hundred variants. Reel posters and CSS-mask logos stay plain `<img>`/CSS on
+purpose: their source pixels are already close to the rendered size, so optimization would only
+add quota traffic.
+
+Vercel Functions, ISR, Cron, Middleware, Edge Config, KV and Blob are intentionally unused: the
+marketing site has no server-side data, so they would only add cold starts, quotas or another
+store to operate.
+
 ## Creator dashboard (Cloudflare)
 
-The dashboard lives in its own repository, `fenilmodi00/creator-dashboard`. It runs as a
-Cloudflare Worker on zone routes under `partners.kaplun.tech`; Vercel keeps the marketing site and
-the `/partners` chooser on the same hostname. The Worker owns only the dashboard paths:
+The creator dashboard lives in its own repository, `fenilmodi00/creator-dashboard`. It runs as a
+Cloudflare Worker on zone routes under `partners.kaplun.tech`; Vercel serves the marketing site on
+`kaplun.tech` and the `/partners` chooser on `partners.kaplun.tech`. The Worker owns only the
+dashboard paths:
 
 - `/auth/*`, `/app` and `/app/*`, `/api/*`
 - `/assets/*`, `/fonts/*`
@@ -35,7 +88,20 @@ the `/partners` chooser on the same hostname. The Worker owns only the dashboard
 - `/partner/*` and `/merchant/*` (legacy login redirects)
 - `/r/*`, `/reports/*`, `/health`
 
-Every other request falls through to Vercel. Its GitHub Actions workflow, in order:
+Marketing paths are not allowed to fall through to Vercel. A second Worker,
+`partner-host-redirects`, owns the marketing prefixes on the partner host and 308s them to the
+same path on `https://kaplun.tech`; `/partners`, `/app`, `/auth`, `/api` and the app assets stay on
+the partner surface. Its source is versioned at `cloudflare/partner-host-redirects/`; deploy it with:
+
+```bash
+npx wrangler@4 deploy --config cloudflare/partner-host-redirects/wrangler.jsonc
+```
+
+When a new top-level marketing route is added, add its exact path and `/*` pattern to that
+Worker's route list. Otherwise it falls through to Vercel and serves a second copy on the partner
+host.
+
+The creator-dashboard Worker's GitHub Actions workflow, in order:
 
 1. Runs format, lint, typecheck, unit/worker tests, fidelity, build and a Worker bundle dry run.
 2. Runs the Playwright browser smoke suite.

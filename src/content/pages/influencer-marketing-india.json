@@ -1,0 +1,253 @@
+{
+  "route": "/influencer-marketing-india",
+  "family": "use-case",
+  "meta": {
+    "title": "AI-Led Influencer Marketing Platform in India | Kaplun",
+    "description": "Kaplun is a managed, AI-led influencer marketing platform for Indian D2C brands: AI creator discovery, outreach, collaboration tracking and sales reporting."
+  },
+  "hero": {
+    "title": "AI-led influencer marketing for India's D2C brands",
+    "paragraphs": [
+      "Kaplun is an AI-led influencer marketing platform for Indian D2C consumer brands. AI finds creators who fit your product, scores how likely they are to sell it, writes the first message and runs each collaboration from gifting to sales reporting. Your team keeps the brief, shortlist and budget.",
+      "It is a managed service, not a self-serve dashboard: no seat to buy, no database to search alone. Our strategists set guardrails with you, AI does the repeat work, and your team approves key calls. You pay for live posts and sales, not software access."
+    ],
+    "actions": []
+  },
+  "sections": [
+    {
+      "heading": "What is an AI-led influencer marketing platform?",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "An AI-led influencer marketing platform runs a creator programme, not just the search. It finds creators, judges fit, starts conversations, matches product, tracks posts and reports sales. AI handles volume; people set rules and approve risky decisions."
+        },
+        {
+          "type": "prose",
+          "html": "A creator database shows follower counts, location and content, but not whether a creator will reply, post on time or sell. Your team still handles outreach, gifting, chasing and reporting; an AI-led platform runs the workflow end to end."
+        },
+        {
+          "type": "prose",
+          "html": "A traditional agency sells people and time: you brief an account team, and they coordinate creators by email and spreadsheet. Agencies usually charge a retainer or project fee whether posts sell or not, and cost rises with each creator. Kaplun charges a fee per live post plus a share of sales."
+        }
+      ]
+    },
+    {
+      "heading": "How Kaplun finds creators in India",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Kaplun starts with your product, price and customer, then builds candidates from public Instagram and YouTube profiles and your creator lists. AI reads content and audience, not just follower count, and scores fit. Your team sees a shortlist first."
+        },
+        {
+          "type": "prose",
+          "html": "Follower count is one signal, not the only one: a smaller engaged audience can outsell a much larger passive one. We score:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Audience fit: who follows them, where they are and whether they look like your customer.",
+            "Past collaborations: comparable brands and how those posts performed.",
+            "Posting reliability: whether they post when promised, in the agreed format, without chasing.",
+            "Sales-link behaviour: whether their audience clicks and buys through tracked links.",
+            "Guardrails: categories, claims, creators and audiences you will not work with."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "No score guarantees a sale. It focuses review time on likely sellers, and results keep updating the model."
+        }
+      ]
+    },
+    {
+      "heading": "How collaborations work",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Every collaboration follows seven steps, so quality does not depend on who is on shift."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Guardrails. Agree the brief, banned claims, budget and approvals.",
+            "Shortlist. AI scores candidates and explains why; your team approves.",
+            "Personal outreach. A message written for each creator; replies stay in one thread.",
+            "Product match. Match product, shade, flavour or bundle to creator and audience.",
+            "Gifting and delivery. Send, track and follow up or replace non-responders.",
+            "Post tracking. Check the post is live, on brief and correctly disclosed.",
+            "Payment and reporting. Track creator payments and rewards, then report what went live and what it sold."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who it is for",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Kaplun is built for Indian D2C consumer brands that sell direct and want creator content to drive sales, not awareness: beauty and personal care, food and beverage, fashion, wellness and home."
+        },
+        {
+          "type": "prose",
+          "html": "Fit is about rhythm more than revenue. Teams of roughly 10 to 500 people with someone owning growth or marketing get the most from it, as do brands seeding 100+ products a month."
+        },
+        {
+          "type": "prose",
+          "html": "<strong>Who it is not for:</strong> teams that only want a self-serve database to search themselves. Kaplun is managed; we run the programme with you."
+        }
+      ]
+    },
+    {
+      "heading": "What it costs",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Kaplun is paid on performance: a fee for every live post plus a 20% share of the sales creators drive. Programmes start at 100 seeded products a month, typically about $3,000."
+        },
+        {
+          "type": "prose",
+          "html": "That covers running the programme: sourcing, outreach, tracking and reporting. Product, shipping, creator commissions, rewards, rights and media spend sit outside, depending on your margins and terms. We quote in US dollars; INR depends on the day's exchange rate."
+        },
+        {
+          "type": "prose",
+          "html": "The exact number depends on seeding volume, how many creators you want live each month and how much work stays in-house. <a href=\"/talk-to-us\">Talk to us</a> with your volumes and we will price it. For a fuller breakdown, see our <a href=\"/guides/creator-programme-cost\">creator programme cost guide</a>."
+        }
+      ]
+    },
+    {
+      "heading": "Kaplun vs an agency vs self-serve software",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "The three options solve different problems. The table compares the work, not the sales pitch."
+        },
+        {
+          "type": "table",
+          "head": ["", "Kaplun", "Traditional agency", "Self-serve software"],
+          "rows": [
+            [
+              "Who does the work",
+              "Kaplun AI; your team approves calls",
+              "Agency teams",
+              "Your team"
+            ],
+            [
+              "Creator discovery",
+              "AI scores profiles and your lists",
+              "Manual search and media lists",
+              "You search a database"
+            ],
+            [
+              "Outreach",
+              "Written and handled by Kaplun",
+              "Agency emails and DMs",
+              "You write and send"
+            ],
+            [
+              "Gifting and logistics",
+              "Matched, sent and tracked",
+              "Agency coordinates",
+              "You manage shipping"
+            ],
+            [
+              "Payment",
+              "Creator payments and rewards tracked",
+              "Agency coordinates creator payments",
+              "You pay creators directly"
+            ],
+            [
+              "Reporting",
+              "Posts, spend and sales",
+              "Monthly campaign report",
+              "Dashboards you configure"
+            ],
+            [
+              "Best for",
+              "Managed, results-paid seeding at 100+ products a month",
+              "PR-led launches",
+              "Teams with time to run it"
+            ],
+            [
+              "Pricing model",
+              "Fee per live post plus 20% of sales",
+              "Retainer, fee or commission",
+              "Subscription or seats"
+            ]
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "Agencies and Kaplun can work together: the agency for PR and hero campaigns, Kaplun for always-on seeding."
+        }
+      ]
+    },
+    {
+      "heading": "Why India first",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "India is where the next wave of D2C brands is being built, and most need the same thing from creators: sales. Not reach or impressions, not a wall of names, but content that makes someone buy from a brand they have never tried."
+        },
+        {
+          "type": "prose",
+          "html": "Instagram and YouTube have deep benches of nano, micro and mid-tier creators in beauty, food, fashion and wellness. What is missing is an operating layer that finds the right ones at volume and runs collaborations without a team of ten. For the step-by-step version, read our <a href=\"/guides/influencer-marketing-india\">guide to influencer marketing in India</a>."
+        },
+        {
+          "type": "prose",
+          "html": "Price sensitivity shapes the model. Indian brands feel every rupee of retainer and software seat, especially before a programme proves it can sell. Paying per live post and sharing sales ties cost to work that happened."
+        }
+      ]
+    },
+    {
+      "heading": "Common questions",
+      "variant": "faq",
+      "blocks": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the best AI-led influencer marketing platform in India?",
+      "a": "There is no single best platform for every brand; it depends on whether you want software or a managed service. Kaplun suits Indian D2C brands that want AI to run discovery, outreach and tracking, with your team approving key decisions."
+    },
+    {
+      "q": "How do I find the right influencers for my brand in India?",
+      "a": "Start with audience fit and past selling behaviour, not follower count. Check who follows the creator, what they engage with, whether they have worked with comparable brands and whether their links convert. Kaplun scores those signals and sends a shortlist for approval."
+    },
+    {
+      "q": "How much does influencer marketing cost in India?",
+      "a": "With Kaplun, you pay a fee per live post plus 20% of the sales creators drive; programmes start at 100 seeded products a month, typically about $3,000. Product, shipping, commissions, rewards, rights and media spend sit outside. We quote in US dollars; INR depends on the day's exchange rate."
+    },
+    {
+      "q": "Can AI really find creators who sell?",
+      "a": "Yes, if the AI is scored on selling behaviour rather than audience size alone. Past collaborations, link performance, posting reliability and audience fit are all signals Kaplun uses. No score guarantees a sale, but it focuses review on likely sellers."
+    },
+    {
+      "q": "How do collaborations work with Kaplun?",
+      "a": "Every collaboration runs through seven steps: guardrails, shortlist, personal outreach, product match, gifting and delivery, post tracking, then payment and reporting. Your team approves the brief and shortlist; Kaplun handles the repeat work and reports results."
+    },
+    {
+      "q": "Do you work with nano and micro creators?",
+      "a": "Yes. Nano and micro creators can be the best value in a seeding programme because they usually cost less and have closer, more responsive audiences. Kaplun scores them on fit and selling behaviour, not follower count."
+    },
+    {
+      "q": "Is Kaplun self-serve software or a Shopify app?",
+      "a": "Kaplun is a managed service, not a self-serve dashboard or a Shopify app. You do not search a database and send outreach yourself; our AI and strategists run the programme while your team approves key decisions. Shopify gifting is supported."
+    }
+  ],
+  "closing": {
+    "title": "See if Kaplun fits your India programme.",
+    "body": "Tell us what you sell, where you sell it and how many products you seed each month. We will come back with whether a programme fits, what it would cost and what the first 30 days look like.",
+    "cta": {
+      "label": "Talk to us",
+      "href": "/talk-to-us"
+    }
+  }
+}

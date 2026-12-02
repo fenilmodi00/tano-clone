@@ -1,0 +1,1507 @@
+{
+  "generatedAt": "2026-12-02T08:42:08.024Z",
+  "base": "https://kaplun.tech",
+  "routeCount": 50,
+  "summary": {
+    "critical": 0,
+    "warnings": 18,
+    "noindexRoutes": 1,
+    "sitemapUrls": 49,
+    "robotsDisallowAll": false
+  },
+  "robots": {
+    "disallowAll": false,
+    "hasSitemap": true
+  },
+  "sitemap": {
+    "ok": true,
+    "status": 200,
+    "missing": []
+  },
+  "routes": [
+    {
+      "route": "/",
+      "url": "https://kaplun.tech/",
+      "status": 200,
+      "title": "Kaplun — The Creator Advertising Platform",
+      "titleLength": 41,
+      "description": "Kaplun runs creator programmes for consumer brands like a performance channel: sourcing, outreach, gifting, payment and reporting, all handled for you.",
+      "descriptionLength": 151,
+      "canonical": "https://kaplun.tech",
+      "robots": "index, follow",
+      "h1": ["The CreatorAdvertising Platform"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 44,
+      "imageAlts": 44,
+      "issues": []
+    },
+    {
+      "route": "/careers",
+      "url": "https://kaplun.tech/careers",
+      "status": 200,
+      "title": "Careers at Kaplun: engineering and creator growth roles | Kaplun",
+      "titleLength": 64,
+      "description": "Join Kaplun. We build AI agents that run influencer marketing end-to-end for global consumer brands. See open engineering and creator roles in London.",
+      "descriptionLength": 150,
+      "canonical": "https://kaplun.tech/careers",
+      "robots": "index, follow",
+      "h1": ["Careers at Kaplun"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 6,
+      "imageAlts": 6,
+      "issues": []
+    },
+    {
+      "route": "/careers/product-engineer",
+      "url": "https://kaplun.tech/careers/product-engineer",
+      "status": 200,
+      "title": "Product Engineer | Kaplun Careers | Kaplun",
+      "titleLength": 42,
+      "description": "Product Engineer at Kaplun, in person in central London: own the agent that runs influencer marketing end-to-end, in production, for paying brands.",
+      "descriptionLength": 147,
+      "canonical": "https://kaplun.tech/careers/product-engineer",
+      "robots": "index, follow",
+      "h1": ["Product Engineer"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    },
+    {
+      "route": "/careers/product-security-engineer",
+      "url": "https://kaplun.tech/careers/product-security-engineer",
+      "status": 200,
+      "title": "Product Security Engineer | Kaplun Careers | Kaplun",
+      "titleLength": 51,
+      "description": "Product Security Engineer at Kaplun, in person in central London: own security for agents that talk to tens of thousands of people and spend live brand budgets.",
+      "descriptionLength": 160,
+      "canonical": "https://kaplun.tech/careers/product-security-engineer",
+      "robots": "index, follow",
+      "h1": ["Product Security Engineer"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    },
+    {
+      "route": "/careers/senior-account-manager",
+      "url": "https://kaplun.tech/careers/senior-account-manager",
+      "status": 200,
+      "title": "Senior Account Manager, Creator Growth | Kaplun Careers | Kaplun",
+      "titleLength": 64,
+      "description": "Own a portfolio of creator programmes as growth channels in their own right: part strategist, part operator, part account manager, with agentic AI doing the work that used to need a team.",
+      "descriptionLength": 187,
+      "canonical": "https://kaplun.tech/careers/senior-account-manager",
+      "robots": "index, follow",
+      "h1": ["Senior Account Manager, Creator Growth"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "description-length",
+          "message": "187 characters"
+        }
+      ]
+    },
+    {
+      "route": "/case-studies",
+      "url": "https://kaplun.tech/case-studies",
+      "status": 200,
+      "title": "Case Studies | Kaplun",
+      "titleLength": 21,
+      "description": "Consumer brands across the US, the UK and EMEA run their creator programmes with Kaplun, and have the numbers to show for it.",
+      "descriptionLength": 125,
+      "canonical": "https://kaplun.tech/case-studies",
+      "robots": "index, follow",
+      "h1": ["Readaboutourcasestudies"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 88,
+      "imageAlts": 88,
+      "issues": []
+    },
+    {
+      "route": "/case-studies/bloom-and-wild",
+      "url": "https://kaplun.tech/case-studies/bloom-and-wild",
+      "status": 200,
+      "title": "Bloom & Wild: Creator Acquisition Case Study | Kaplun",
+      "titleLength": 53,
+      "description": "How Bloom & Wild drives monthly revenue through creator partnerships across brands and markets with Kaplun.",
+      "descriptionLength": 107,
+      "canonical": "https://kaplun.tech/case-studies/bloom-and-wild",
+      "robots": "index, follow",
+      "h1": ["How Bloom & Wild made creators a revenue channel"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "Article"
+      ],
+      "imageCount": 111,
+      "imageAlts": 111,
+      "issues": []
+    },
+    {
+      "route": "/case-studies/hellofresh",
+      "url": "https://kaplun.tech/case-studies/hellofresh",
+      "status": 200,
+      "title": "HelloFresh Case Study | Kaplun",
+      "titleLength": 30,
+      "description": "How HelloFresh lifted conversion rate by 93% with a hybrid creator model run by Kaplun, without adding manual work.",
+      "descriptionLength": 115,
+      "canonical": "https://kaplun.tech/case-studies/hellofresh",
+      "robots": "index, follow",
+      "h1": ["How HelloFresh lifted CVR 93% with a hybrid creator model"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "Article"
+      ],
+      "imageCount": 88,
+      "imageAlts": 88,
+      "issues": []
+    },
+    {
+      "route": "/case-studies/papier",
+      "url": "https://kaplun.tech/case-studies/papier",
+      "status": 200,
+      "title": "Papier: 22% Lower CPA, 34% Higher ROAS With Creators | Kaplun",
+      "titleLength": 61,
+      "description": "How Papier cut CPA by 22% and lifted ROAS by 34% with seeded creator Partnership Ads, while affiliate revenue covers platform costs.",
+      "descriptionLength": 132,
+      "canonical": "https://kaplun.tech/case-studies/papier",
+      "robots": "index, follow",
+      "h1": ["How Papier cut CPA by 22%"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "Article"
+      ],
+      "imageCount": 85,
+      "imageAlts": 85,
+      "issues": []
+    },
+    {
+      "route": "/case-studies/skin-and-me",
+      "url": "https://kaplun.tech/case-studies/skin-and-me",
+      "status": 200,
+      "title": "Skin+Me: Creator-Led Customer Acquisition | Kaplun",
+      "titleLength": 50,
+      "description": "How Skin+Me finds overlooked creators and turns partnerships into customer acquisition with Kaplun, giving its team more time for personal relationships.",
+      "descriptionLength": 153,
+      "canonical": "https://kaplun.tech/case-studies/skin-and-me",
+      "robots": "index, follow",
+      "h1": ["How Skin+Me unlocked acquisition with overlooked creators"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "Article"
+      ],
+      "imageCount": 111,
+      "imageAlts": 111,
+      "issues": []
+    },
+    {
+      "route": "/compare",
+      "url": "https://kaplun.tech/compare",
+      "status": 200,
+      "title": "Compare Kaplun With Creator Marketing Alternatives | Kaplun",
+      "titleLength": 59,
+      "description": "Compare Kaplun with ShopMy, LTK, Agentio and GRIN: how each one runs creator marketing, for brands weighing up how to run their own creator programme.",
+      "descriptionLength": 150,
+      "canonical": "https://kaplun.tech/compare",
+      "robots": "index, follow",
+      "h1": ["Compare Kaplun with the alternatives"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 4,
+      "imageAlts": 4,
+      "issues": []
+    },
+    {
+      "route": "/compare/agentio-vs-kaplun",
+      "url": "https://kaplun.tech/compare/agentio-vs-kaplun",
+      "status": 200,
+      "title": "Agentio vs Kaplun: Buy Creator Placements, or Build a Creator Programme? | Kaplun",
+      "titleLength": 81,
+      "description": "Agentio automates the media buy: creator placements run as ads. Kaplun runs the programme: creators who stay with your brand. A placement or a relationship?",
+      "descriptionLength": 156,
+      "canonical": "https://kaplun.tech/compare/agentio-vs-kaplun",
+      "robots": "index, follow",
+      "h1": [
+        "Agentio vs Kaplun:buy creator placements, or build a creator programme?"
+      ],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 11,
+      "imageAlts": 11,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "81 characters"
+        }
+      ]
+    },
+    {
+      "route": "/compare/grin-vs-kaplun",
+      "url": "https://kaplun.tech/compare/grin-vs-kaplun",
+      "status": 200,
+      "title": "GRIN vs Kaplun: Software You Run, or a Programme Run for You? | Kaplun",
+      "titleLength": 70,
+      "description": "GRIN is creator software your own team runs. Kaplun runs an always-on creator programme for you. Compare the models, pricing, AI agents and fit.",
+      "descriptionLength": 144,
+      "canonical": "https://kaplun.tech/compare/grin-vs-kaplun",
+      "robots": "index, follow",
+      "h1": ["GRIN vs Kaplun:software you run, or a programme run for you?"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 11,
+      "imageAlts": 11,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "70 characters"
+        }
+      ]
+    },
+    {
+      "route": "/compare/ltk-vs-kaplun",
+      "url": "https://kaplun.tech/compare/ltk-vs-kaplun",
+      "status": 200,
+      "title": "LTK vs Kaplun: Marketplace Reach, or Your Own Creator Programme? | Kaplun",
+      "titleLength": 73,
+      "description": "LTK gives you reach into a creator shopping marketplace. Kaplun builds a creator programme that compounds on your own site. Plenty of brands run both.",
+      "descriptionLength": 150,
+      "canonical": "https://kaplun.tech/compare/ltk-vs-kaplun",
+      "robots": "index, follow",
+      "h1": [
+        "LTK vs Kaplun:marketplace reach, or a creator programme that compounds on your site?"
+      ],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 10,
+      "imageAlts": 10,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "73 characters"
+        }
+      ]
+    },
+    {
+      "route": "/compare/shopmy-vs-kaplun",
+      "url": "https://kaplun.tech/compare/shopmy-vs-kaplun",
+      "status": 200,
+      "title": "ShopMy vs Kaplun: Creator Discovery or a Compounding Programme? | Kaplun",
+      "titleLength": 72,
+      "description": "ShopMy and Kaplun both help brands work with creators and drive affiliate sales, but they are built for different creator operating models. Compare the fit.",
+      "descriptionLength": 156,
+      "canonical": "https://kaplun.tech/compare/shopmy-vs-kaplun",
+      "robots": "index, follow",
+      "h1": [
+        "ShopMy vs Kaplun:creator discovery for today, or a programme that compounds over time?"
+      ],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 11,
+      "imageAlts": 11,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "72 characters"
+        }
+      ]
+    },
+    {
+      "route": "/for-creators",
+      "url": "https://kaplun.tech/for-creators",
+      "status": 200,
+      "title": "For Creators | Kaplun",
+      "titleLength": 21,
+      "description": "Work with brands that fit your life. Clear briefs, real products, paid on time, and support from Kaplun’s strategists on every post.",
+      "descriptionLength": 132,
+      "canonical": "https://kaplun.tech/for-creators",
+      "robots": "index, follow",
+      "h1": ["There’s a brand story waitingthat only you can tell."],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 95,
+      "imageAlts": 95,
+      "issues": []
+    },
+    {
+      "route": "/guides",
+      "url": "https://kaplun.tech/guides",
+      "status": 200,
+      "title": "Guides for Brands Running Creator Programmes | Kaplun",
+      "titleLength": 53,
+      "description": "Practical guides for brands running a creator programme: agency or platform, scaling without hiring, and keeping your best creators posting.",
+      "descriptionLength": 140,
+      "canonical": "https://kaplun.tech/guides",
+      "robots": "index, follow",
+      "h1": ["Guides"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 4,
+      "imageAlts": 4,
+      "issues": []
+    },
+    {
+      "route": "/guides/chtrbox-alternatives",
+      "url": "https://kaplun.tech/guides/chtrbox-alternatives",
+      "status": 200,
+      "title": "Chtrbox Alternatives for Indian D2C Brands | Kaplun",
+      "titleLength": 51,
+      "description": "Chtrbox is a Mumbai campaign agency; Kaplun is a managed, AI-led always-on programme. Compare models, discovery, gifting, payment and pricing.",
+      "descriptionLength": 142,
+      "canonical": "https://kaplun.tech/guides/chtrbox-alternatives",
+      "robots": "index, follow",
+      "h1": ["Chtrbox alternatives for Indian D2C brands"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 4,
+      "imageAlts": 4,
+      "issues": []
+    },
+    {
+      "route": "/guides/creator-ads",
+      "url": "https://kaplun.tech/guides/creator-ads",
+      "status": 200,
+      "title": "How to Run Creator Content as Ads | Kaplun",
+      "titleLength": 42,
+      "description": "How to run creator content as paid ads on Meta and TikTok: usage rights, Partnership Ads and Spark Ads codes, briefing creators, and a steady monthly supply.",
+      "descriptionLength": 157,
+      "canonical": "https://kaplun.tech/guides/creator-ads",
+      "robots": "index, follow",
+      "h1": ["How to run creator content as ads"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": []
+    },
+    {
+      "route": "/guides/creator-programme-cost",
+      "url": "https://kaplun.tech/guides/creator-programme-cost",
+      "status": 200,
+      "title": "What Does a Creator Programme Cost? | Kaplun",
+      "titleLength": 44,
+      "description": "What a creator programme costs in-house, through an agency or with a managed partner, and why the gap widens as you grow from 100 to 1,000 creators.",
+      "descriptionLength": 148,
+      "canonical": "https://kaplun.tech/guides/creator-programme-cost",
+      "robots": "index, follow",
+      "h1": ["What does a creator programme cost?"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": []
+    },
+    {
+      "route": "/guides/influencer-agency-or-platform",
+      "url": "https://kaplun.tech/guides/influencer-agency-or-platform",
+      "status": 200,
+      "title": "Influencer Agency or Platform: Which Model Fits Your Brand? | Kaplun",
+      "titleLength": 68,
+      "description": "Growing a creator programme past what your team can run by hand? Compare platforms, agencies and creator programme partners on workload and cost.",
+      "descriptionLength": 145,
+      "canonical": "https://kaplun.tech/guides/influencer-agency-or-platform",
+      "robots": "index, follow",
+      "h1": ["Influencer agency or platform: which model fits your brand?"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "68 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/influencer-in-alternatives",
+      "url": "https://kaplun.tech/guides/influencer-in-alternatives",
+      "status": 200,
+      "title": "Influencer.in Alternatives for Indian Brands | Kaplun",
+      "titleLength": 53,
+      "description": "Influencer.in is an Indian platform-plus-agency. Compare its creator lists and campaign model with Kaplun's managed, AI-led, results-paid programme.",
+      "descriptionLength": 148,
+      "canonical": "https://kaplun.tech/guides/influencer-in-alternatives",
+      "robots": "index, follow",
+      "h1": ["Influencer.in alternatives for Indian D2C brands"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 4,
+      "imageAlts": 4,
+      "issues": []
+    },
+    {
+      "route": "/guides/influencer-marketing-india",
+      "url": "https://kaplun.tech/guides/influencer-marketing-india",
+      "status": 200,
+      "title": "Influencer Marketing in India: D2C Brand Guide | Kaplun",
+      "titleLength": 55,
+      "description": "A practical guide for Indian D2C brands: finding the right creators, nano vs micro, real costs, ASCI disclosure and measuring sales rather than likes.",
+      "descriptionLength": 150,
+      "canonical": "https://kaplun.tech/guides/influencer-marketing-india",
+      "robots": "index, follow",
+      "h1": ["Influencer marketing in India: a practical guide"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 4,
+      "imageAlts": 4,
+      "issues": []
+    },
+    {
+      "route": "/guides/keep-creators-long-term",
+      "url": "https://kaplun.tech/guides/keep-creators-long-term",
+      "status": 200,
+      "title": "How to Keep Creators for the Long Term | Kaplun",
+      "titleLength": 47,
+      "description": "Why creators drift away from brand programmes, why long-running creators are worth more than new ones, and how to keep more of them posting.",
+      "descriptionLength": 140,
+      "canonical": "https://kaplun.tech/guides/keep-creators-long-term",
+      "robots": "index, follow",
+      "h1": ["How to keep creators for the long term"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": []
+    },
+    {
+      "route": "/guides/klugklug-alternatives",
+      "url": "https://kaplun.tech/guides/klugklug-alternatives",
+      "status": 200,
+      "title": "KlugKlug Alternatives for Indian D2C Brands | Kaplun",
+      "titleLength": 52,
+      "description": "KlugKlug is influencer discovery software. Kaplun is a managed, AI-led alternative that runs outreach, gifting, payments and reporting for Indian D2C brands.",
+      "descriptionLength": 157,
+      "canonical": "https://kaplun.tech/guides/klugklug-alternatives",
+      "robots": "index, follow",
+      "h1": ["KlugKlug alternatives for Indian D2C brands"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 4,
+      "imageAlts": 4,
+      "issues": []
+    },
+    {
+      "route": "/guides/meta-creator-marketing-hub",
+      "url": "https://kaplun.tech/guides/meta-creator-marketing-hub",
+      "status": 200,
+      "title": "Meta Creator Marketing Hub: Do You Still Need an Influencer Platform? | Kaplun",
+      "titleLength": 78,
+      "description": "What Meta's free Creator Marketing Hub does, the two gaps it leaves (TikTok and YouTube, and running the programme), and when you still need a platform.",
+      "descriptionLength": 152,
+      "canonical": "https://kaplun.tech/guides/meta-creator-marketing-hub",
+      "robots": "index, follow",
+      "h1": [
+        "Meta Creator Marketing Hub: do you still need an influencer platform?"
+      ],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 7,
+      "imageAlts": 7,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "78 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/meta-muse-creator-marketing",
+      "url": "https://kaplun.tech/guides/meta-muse-creator-marketing",
+      "status": 200,
+      "title": "What Is Meta Muse, and What Does It Mean for DTC Creator Marketing? | Kaplun",
+      "titleLength": 76,
+      "description": "Meta Muse, Meta's personal AI agent, is now live in the UK. What it changes about shopping, and what it means for DTC brands and their creator programmes.",
+      "descriptionLength": 154,
+      "canonical": "https://kaplun.tech/guides/meta-muse-creator-marketing",
+      "robots": "index, follow",
+      "h1": ["What does Meta Muse mean for DTC creator marketing?"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "76 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/meta-muse-creators-brief",
+      "url": "https://kaplun.tech/guides/meta-muse-creators-brief",
+      "status": 200,
+      "title": "What DTC Brands Should Tell Their Creators About Meta Muse | Kaplun",
+      "titleLength": 67,
+      "description": "What Meta Muse means for creators, what DTC brands should tell them, how to label posts, and a ready-made brief and creator pack to send today.",
+      "descriptionLength": 143,
+      "canonical": "https://kaplun.tech/guides/meta-muse-creators-brief",
+      "robots": "index, follow",
+      "h1": ["What DTC brands should tell their creators about Meta Muse"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "67 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/meta-muse-nano-micro-creators",
+      "url": "https://kaplun.tech/guides/meta-muse-nano-micro-creators",
+      "status": 200,
+      "title": "Do Follower Counts Matter on Meta Muse? A Guide for DTC Brands | Kaplun",
+      "titleLength": 71,
+      "description": "What early evidence says about creator size on Meta Muse, and why DTC brands still gain from a broad base of nano and micro creators.",
+      "descriptionLength": 133,
+      "canonical": "https://kaplun.tech/guides/meta-muse-nano-micro-creators",
+      "robots": "index, follow",
+      "h1": ["Do follower counts matter on Meta Muse? A guide for DTC brands"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "71 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/outgrown-influencer-agency",
+      "url": "https://kaplun.tech/guides/outgrown-influencer-agency",
+      "status": 200,
+      "title": "Outgrown Your Influencer Agency? How to Choose Your Next One | Kaplun",
+      "titleLength": 69,
+      "description": "Why an influencer agency that suits you at 100 creators can struggle at 1,000, what to look for in your next one, and how to switch without losing your creators.",
+      "descriptionLength": 161,
+      "canonical": "https://kaplun.tech/guides/outgrown-influencer-agency",
+      "robots": "index, follow",
+      "h1": ["Outgrown your influencer agency? How to choose your next one"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "69 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/scale-creator-programme-without-headcount",
+      "url": "https://kaplun.tech/guides/scale-creator-programme-without-headcount",
+      "status": 200,
+      "title": "How to Scale a Creator Programme Without Adding Headcount | Kaplun",
+      "titleLength": 66,
+      "description": "One person can look after about 100 creators. See where a creator programme's time goes and four ways to scale it past a few hundred without hiring.",
+      "descriptionLength": 148,
+      "canonical": "https://kaplun.tech/guides/scale-creator-programme-without-headcount",
+      "robots": "index, follow",
+      "h1": ["How to scale a creator programme without adding headcount"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "66 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/trybe-alternatives",
+      "url": "https://kaplun.tech/guides/trybe-alternatives",
+      "status": 200,
+      "title": "Trybe Alternatives: When DTC Brands Outgrow It and Where They Go | Kaplun",
+      "titleLength": 73,
+      "description": "What Trybe is good at, the signs a brand has outgrown it, and the three paths brands take next: Aspire or GRIN, ShopMy Spotlights, or a partner like Kaplun.",
+      "descriptionLength": 156,
+      "canonical": "https://kaplun.tech/guides/trybe-alternatives",
+      "robots": "index, follow",
+      "h1": [
+        "Trybe alternatives: when DTC brands outgrow it and where they go"
+      ],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "73 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/ugc-ai-shopping-agents",
+      "url": "https://kaplun.tech/guides/ugc-ai-shopping-agents",
+      "status": 200,
+      "title": "Is Your DTC Brand's UGC Ready for AI Shopping Agents Like Meta Muse? | Kaplun",
+      "titleLength": 77,
+      "description": "DTC UGC that only runs as ads misses what Meta Muse works from: posts shoppers save. How to add organic creator posts, then amplify the winners.",
+      "descriptionLength": 144,
+      "canonical": "https://kaplun.tech/guides/ugc-ai-shopping-agents",
+      "robots": "index, follow",
+      "h1": [
+        "Is your DTC brand's UGC ready for AI shopping agents like Meta Muse?"
+      ],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "77 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/usage-rights-pricing",
+      "url": "https://kaplun.tech/guides/usage-rights-pricing",
+      "status": 200,
+      "title": "How to Price Whitelisting and Usage Rights Fees for Creators | Kaplun",
+      "titleLength": 69,
+      "description": "How to price usage rights and whitelisting for a winning creator post: whether to license it, what you pay for, typical rates, product-paid creators and renewals.",
+      "descriptionLength": 162,
+      "canonical": "https://kaplun.tech/guides/usage-rights-pricing",
+      "robots": "index, follow",
+      "h1": ["How to price whitelisting and usage rights fees for creators"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "69 characters"
+        }
+      ]
+    },
+    {
+      "route": "/guides/win-on-meta-muse-with-creators",
+      "url": "https://kaplun.tech/guides/win-on-meta-muse-with-creators",
+      "status": 200,
+      "title": "How DTC Brands Should Change Their Creator Programme for Meta Muse | Kaplun",
+      "titleLength": 75,
+      "description": "Muse is live in the UK after early lessons in North America. Six changes for DTC brands, from always-on seeding to the product facts agents check.",
+      "descriptionLength": 146,
+      "canonical": "https://kaplun.tech/guides/win-on-meta-muse-with-creators",
+      "robots": "index, follow",
+      "h1": [
+        "How DTC brands should change their creator programme for Meta Muse"
+      ],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 8,
+      "imageAlts": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "75 characters"
+        }
+      ]
+    },
+    {
+      "route": "/influencer-marketing-india",
+      "url": "https://kaplun.tech/influencer-marketing-india",
+      "status": 200,
+      "title": "AI-Led Influencer Marketing Platform in India | Kaplun",
+      "titleLength": 54,
+      "description": "Kaplun is a managed, AI-led influencer marketing platform for Indian D2C brands: AI creator discovery, outreach, collaboration tracking and sales reporting.",
+      "descriptionLength": 156,
+      "canonical": "https://kaplun.tech/influencer-marketing-india",
+      "robots": "index, follow",
+      "h1": ["AI-led influencer marketing for India's D2C brands"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "imageCount": 4,
+      "imageAlts": 4,
+      "issues": []
+    },
+    {
+      "route": "/news",
+      "url": "https://kaplun.tech/news",
+      "status": 200,
+      "title": "News From Kaplun | Kaplun",
+      "titleLength": 25,
+      "description": "Announcements from the Kaplun team, starting with our seed round led by Cherry Ventures.",
+      "descriptionLength": 88,
+      "canonical": "https://kaplun.tech/news",
+      "robots": "index, follow",
+      "h1": ["News"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 2,
+      "imageAlts": 2,
+      "issues": []
+    },
+    {
+      "route": "/news/kaplun-raises-4m-seed-round",
+      "url": "https://kaplun.tech/news/kaplun-raises-4m-seed-round",
+      "status": 200,
+      "title": "Kaplun Has Raised $5M to Make Creators a True Advertising Channel. | Kaplun",
+      "titleLength": 75,
+      "description": "Kaplun has raised $4.8m, a $4M seed led by Cherry Ventures, to make creators a performance advertising channel brands can buy like Meta or Google ads.",
+      "descriptionLength": 150,
+      "canonical": "https://kaplun.tech/news/kaplun-raises-4m-seed-round",
+      "robots": "index, follow",
+      "h1": [
+        "Kaplun has raised $5m to make creators a true advertising channel."
+      ],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "NewsArticle"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "title-length",
+          "message": "75 characters"
+        }
+      ]
+    },
+    {
+      "route": "/partners",
+      "url": "https://kaplun.tech/partners",
+      "status": 200,
+      "title": "Partners | Kaplun",
+      "titleLength": 17,
+      "description": "Choose how you'd like to sign in to Kaplun.",
+      "descriptionLength": 43,
+      "canonical": "https://kaplun.tech/partners",
+      "robots": "noindex, nofollow",
+      "h1": ["What brings you to Kaplun?"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": [
+        {
+          "severity": "warning",
+          "type": "description-length",
+          "message": "43 characters"
+        }
+      ]
+    },
+    {
+      "route": "/playbooks",
+      "url": "https://kaplun.tech/playbooks",
+      "status": 200,
+      "title": "Free creator marketing playbooks and AI frameworks | Kaplun",
+      "titleLength": 59,
+      "description": "Free playbooks for brands running creator programmes: finding the creators who drive revenue, seeding and affiliate, and rebriefing creators for paid ads.",
+      "descriptionLength": 154,
+      "canonical": "https://kaplun.tech/playbooks",
+      "robots": "index, follow",
+      "h1": ["Frameworks for creator-led growth."],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    },
+    {
+      "route": "/playbooks/content-analysis-framework",
+      "url": "https://kaplun.tech/playbooks/content-analysis-framework",
+      "status": 200,
+      "title": "Free AI Content Analysis Framework | Kaplun",
+      "titleLength": 43,
+      "description": "Use Claude Skills and Gemini to analyse your best-performing content in under an hour. Free AI Content Analysis Framework from Kaplun.",
+      "descriptionLength": 134,
+      "canonical": "https://kaplun.tech/playbooks/content-analysis-framework",
+      "robots": "index, follow",
+      "h1": ["The AI Content Analysis Framework"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    },
+    {
+      "route": "/playbooks/creator-discovery",
+      "url": "https://kaplun.tech/playbooks/creator-discovery",
+      "status": 200,
+      "title": "Free Creator Discovery Guide | Kaplun",
+      "titleLength": 37,
+      "description": "Find the 3–5 creators who drive 80% of revenue. A free guide from Kaplun with a creator tiering framework, a sourcing checklist and a Bloom & Wild case study.",
+      "descriptionLength": 158,
+      "canonical": "https://kaplun.tech/playbooks/creator-discovery",
+      "robots": "index, follow",
+      "h1": ["The Creator Discovery Guide."],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    },
+    {
+      "route": "/playbooks/creator-partnership-ads",
+      "url": "https://kaplun.tech/playbooks/creator-partnership-ads",
+      "status": 200,
+      "title": "Free Creator Partnership Ads Playbook | Kaplun",
+      "titleLength": 46,
+      "description": "The complete guide to creator partnership ads on Meta: choosing creators, briefing, pricing, reporting and timelines, plus a Bloom & Wild case study.",
+      "descriptionLength": 149,
+      "canonical": "https://kaplun.tech/playbooks/creator-partnership-ads",
+      "robots": "index, follow",
+      "h1": ["The complete guide to creator partnership ads."],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    },
+    {
+      "route": "/playbooks/rebriefing",
+      "url": "https://kaplun.tech/playbooks/rebriefing",
+      "status": 200,
+      "title": "Free Rebriefing Playbook | Kaplun",
+      "titleLength": 33,
+      "description": "How to turn your best organic creators into a high-converting paid ads engine — without cold outreach, guesswork, or wasted spend. Free from Kaplun.",
+      "descriptionLength": 148,
+      "canonical": "https://kaplun.tech/playbooks/rebriefing",
+      "robots": "index, follow",
+      "h1": ["Turn Organic Creators Into a Paid Ads Engine"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    },
+    {
+      "route": "/playbooks/self-funding-seeding-affiliate",
+      "url": "https://kaplun.tech/playbooks/self-funding-seeding-affiliate",
+      "status": 200,
+      "title": "Free Seeding → Affiliate Playbook | Kaplun",
+      "titleLength": 42,
+      "description": "How to build a creator programme that pays for itself — from gifting to affiliates to whitelisted ads. Free from Kaplun.",
+      "descriptionLength": 120,
+      "canonical": "https://kaplun.tech/playbooks/self-funding-seeding-affiliate",
+      "robots": "index, follow",
+      "h1": ["The seeding programme that pays for itself."],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    },
+    {
+      "route": "/privacy-policy",
+      "url": "https://kaplun.tech/privacy-policy",
+      "status": 200,
+      "title": "Privacy Policy | Kaplun",
+      "titleLength": 23,
+      "description": "How Kaplun collects, uses, shares and protects your personal data, and the choices you have about it.",
+      "descriptionLength": 101,
+      "canonical": "https://kaplun.tech/privacy-policy",
+      "robots": "index, follow",
+      "h1": ["Privacy policy"],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    },
+    {
+      "route": "/talk-to-us",
+      "url": "https://kaplun.tech/talk-to-us",
+      "status": 200,
+      "title": "Get Started | Kaplun",
+      "titleLength": 20,
+      "description": "Tell us about your brand and your goals, and we’ll show you what a creator programme run by Kaplun could do for you.",
+      "descriptionLength": 116,
+      "canonical": "https://kaplun.tech/talk-to-us",
+      "robots": "index, follow",
+      "h1": ["Tell us about your brand, and we’ll tell you how we can help."],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 2,
+      "imageAlts": 2,
+      "issues": []
+    },
+    {
+      "route": "/use-cases/creative-velocity",
+      "url": "https://kaplun.tech/use-cases/creative-velocity",
+      "status": 200,
+      "title": "Creative Velocity: Creator Ads at Scale | Kaplun",
+      "titleLength": 48,
+      "description": "Ship hundreds of new creator ads a month. Kaplun sources creators, clears usage rights and surfaces the best-performing posts for your paid media.",
+      "descriptionLength": 146,
+      "canonical": "https://kaplun.tech/use-cases/creative-velocity",
+      "robots": "index, follow",
+      "h1": ["Run hundreds of new ads a month,with no two the same."],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 45,
+      "imageAlts": 45,
+      "issues": []
+    },
+    {
+      "route": "/use-cases/drive-revenue",
+      "url": "https://kaplun.tech/use-cases/drive-revenue",
+      "status": 200,
+      "title": "Drive Revenue With Creators | Kaplun",
+      "titleLength": 36,
+      "description": "Turn creators into a revenue channel. Kaplun recruits, gifts and rewards creators on performance, and tracks every first-time order to the post behind it.",
+      "descriptionLength": 154,
+      "canonical": "https://kaplun.tech/use-cases/drive-revenue",
+      "robots": "index, follow",
+      "h1": ["Creators can be your best revenue channel.We make them one."],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 44,
+      "imageAlts": 44,
+      "issues": []
+    },
+    {
+      "route": "/webinars",
+      "url": "https://kaplun.tech/webinars",
+      "status": 200,
+      "title": "Webinars: lessons from creator programme operators | Kaplun",
+      "titleLength": 59,
+      "description": "Conversations with the marketers and founders building the most profitable creator programmes in consumer, including how Runna's ambassador team scaled.",
+      "descriptionLength": 152,
+      "canonical": "https://kaplun.tech/webinars",
+      "robots": "index, follow",
+      "h1": ["Lessons from the operators."],
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "Service",
+        "Audience"
+      ],
+      "imageCount": 1,
+      "imageAlts": 1,
+      "issues": []
+    }
+  ],
+  "issues": [
+    {
+      "route": "/careers/senior-account-manager",
+      "severity": "warning",
+      "type": "description-length",
+      "message": "187 characters"
+    },
+    {
+      "route": "/compare/agentio-vs-kaplun",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "81 characters"
+    },
+    {
+      "route": "/compare/grin-vs-kaplun",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "70 characters"
+    },
+    {
+      "route": "/compare/ltk-vs-kaplun",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "73 characters"
+    },
+    {
+      "route": "/compare/shopmy-vs-kaplun",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "72 characters"
+    },
+    {
+      "route": "/guides/influencer-agency-or-platform",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "68 characters"
+    },
+    {
+      "route": "/guides/meta-creator-marketing-hub",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "78 characters"
+    },
+    {
+      "route": "/guides/meta-muse-creator-marketing",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "76 characters"
+    },
+    {
+      "route": "/guides/meta-muse-creators-brief",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "67 characters"
+    },
+    {
+      "route": "/guides/meta-muse-nano-micro-creators",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "71 characters"
+    },
+    {
+      "route": "/guides/outgrown-influencer-agency",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "69 characters"
+    },
+    {
+      "route": "/guides/scale-creator-programme-without-headcount",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "66 characters"
+    },
+    {
+      "route": "/guides/trybe-alternatives",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "73 characters"
+    },
+    {
+      "route": "/guides/ugc-ai-shopping-agents",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "77 characters"
+    },
+    {
+      "route": "/guides/usage-rights-pricing",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "69 characters"
+    },
+    {
+      "route": "/guides/win-on-meta-muse-with-creators",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "75 characters"
+    },
+    {
+      "route": "/news/kaplun-raises-4m-seed-round",
+      "severity": "warning",
+      "type": "title-length",
+      "message": "75 characters"
+    },
+    {
+      "route": "/partners",
+      "severity": "warning",
+      "type": "description-length",
+      "message": "43 characters"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { getOtherCaseStudies } from "@/components/media/case-studies";
 import { CaseBannerDeck } from "@/components/sections/case-banners";
 import { ClosingBand } from "@/components/sections/closing-band";
@@ -52,7 +53,7 @@ export function CapturedBody() {
             <section className="wire-legal-section wire-study-section" id="the-problem">
               <h2 className="display-xs">The Problem</h2>
               <p className="body-para-lg">
-                Skin+Me wanted creator partnerships to drive customer acquisition, but manual work
+                Skin+Me wanted <Link className="wire-contact-link" href="/use-cases/drive-revenue">creator partnerships</Link> to drive customer acquisition, but manual work
                 limited both discovery and the time available to develop promising relationships.
               </p>
               <div className="wire-legal-clauses">
@@ -84,7 +85,7 @@ export function CapturedBody() {
             <section className="wire-legal-section wire-study-section" id="the-solution">
               <h2 className="display-xs">The Solution</h2>
               <p className="body-para-lg">
-                Kaplun combines broader creator discovery with managed sourcing, outreach and
+                Kaplun combines <Link className="wire-contact-link" href="/playbooks/creator-discovery">broader creator discovery</Link> with managed sourcing, outreach and
                 onboarding. Katie keeps the judgement and personal relationships that turn promising
                 creators into productive ambassadors.
               </p>
@@ -154,6 +155,7 @@ export function CapturedBody() {
                 <img
                   alt=""
                   fetchPriority="auto"
+                  loading="lazy"
                   decoding="async"
                   style={{
                     position: "absolute",
@@ -567,9 +569,9 @@ export function CapturedBody() {
                 that turn partnerships into customer acquisition.
               </p>
               <p className="body-para-md wire-ink-soft">
-                <a className="wire-contact-link" href="https://www.kaplun.tech/talk-to-us">
+                <Link className="wire-contact-link" href="/talk-to-us">
                   Talk to Kaplun
-                </a>
+                </Link>
               </p>
             </section>
       </LegalLayout>

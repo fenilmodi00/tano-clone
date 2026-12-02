@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useId } from "react";
 import type { CSSProperties, ReactElement } from "react";
 import { ButtonLink } from "@/components/ui/button";
@@ -25,17 +26,6 @@ export type BrandQuoteBandProps = {
   };
   tabs: readonly BrandQuoteTab[];
   revealDelayMs?: number;
-};
-
-const ABSOLUTE_IMAGE_STYLE: CSSProperties = {
-  position: "absolute",
-  height: "100%",
-  width: "100%",
-  left: 0,
-  top: 0,
-  right: 0,
-  bottom: 0,
-  color: "transparent",
 };
 
 /** Animates the live quote one word at a time; `--d` is the per-word reveal delay. */
@@ -125,25 +115,27 @@ export function BrandQuoteBand({
           <div className="hp-brand-stage" data-rv-skip>
             <div className="hp-brand-media hp-behind wire-glass-edge" data-rim="true">
               <span aria-hidden="true" className="wire-glass-sheen" />
-              <img
+              <Image
+                fill
                 alt={media.live.alt}
                 className="hp-brand-shot"
                 data-live="true"
                 decoding="async"
                 loading="lazy"
+                sizes="(max-width: 767px) calc(min(396px, 100vw - 32px) / 2), (max-width: 1023px) 352px, (max-width: 1439px) 448px, 656px"
                 src={media.live.src}
-                style={ABSOLUTE_IMAGE_STYLE}
               />
               {media.still ? (
-                <img
+                <Image
+                  fill
                   alt=""
                   aria-hidden="true"
                   className="hp-brand-shot"
                   data-live="false"
                   decoding="async"
                   loading="lazy"
+                  sizes="(max-width: 767px) calc(min(396px, 100vw - 32px) / 2), (max-width: 1023px) 352px, (max-width: 1439px) 448px, 656px"
                   src={media.still.src}
-                  style={ABSOLUTE_IMAGE_STYLE}
                 />
               ) : null}
               <span aria-hidden="true" className="hp-brand-media-dim" />

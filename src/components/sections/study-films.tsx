@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import Image from "next/image";
 
 import { ReelCard } from "@/components/media/reel-card";
 import type { ReelCardProps } from "@/components/media/reel-card";
@@ -18,17 +18,6 @@ export type StudyFilm = {
 export type StudyFilmsProps = {
   backdropSrc: string;
   films: readonly StudyFilm[];
-};
-
-const BACKDROP_STYLE: CSSProperties = {
-  position: "absolute",
-  height: "100%",
-  width: "100%",
-  left: 0,
-  top: 0,
-  right: 0,
-  bottom: 0,
-  color: "transparent",
 };
 
 /** The runtime tracks five copies of the reel so the marquee can loop. */
@@ -63,15 +52,17 @@ export function StudyFilms({ backdropSrc, films }: StudyFilmsProps) {
   return (
     <section className="wire-study-films" data-ground="light">
       <div className="wire-study-film">
-        <img
+        <Image
           alt=""
           aria-hidden="true"
           className="wire-study-film-backdrop"
           data-rv-skip
           decoding="async"
           fetchPriority="auto"
+          fill
+          sizes="(max-width: 767px) min(396px, calc(100vw - 32px)), (max-width: 1023px) 704px, (max-width: 1439px) 896px, 1312px"
           src={backdropSrc}
-          style={BACKDROP_STYLE}
+          loading="lazy"
         />
         <span aria-hidden="true" className="wire-study-film-veil" />
         <div className="wire-reel" data-rv-skip>

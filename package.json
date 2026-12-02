@@ -11,7 +11,7 @@
     "reverse-engineering"
   ],
   "engines": {
-    "node": ">=24"
+    "node": "24.x"
   },
   "scripts": {
     "dev": "next dev",
@@ -34,13 +34,19 @@
     "content:validate": "tsx scripts/validate-content.ts",
     "verify:smoke": "node scripts/smoke-routes.mjs",
     "verify:links": "node scripts/audit-links.mjs",
+    "seo:audit": "node scripts/audit-seo.mjs",
+    "seo:indexnow": "node scripts/indexnow.mjs",
     "verify:failsafe": "node scripts/check-failsafe.mjs",
     "verify:remote": "node scripts/check-motion-origin.mjs https://dev.kaplun.tech",
     "assert:static": "node scripts/assert-static-output.mjs",
     "verify:reload": "node scripts/check-reload-scroll.mjs",
-    "verify:nav-tone": "node scripts/check-nav-tone.mjs"
+    "verify:nav-tone": "node scripts/check-nav-tone.mjs",
+    "verify:cache": "node scripts/check-cache-headers.mjs",
+    "verify:consent": "node scripts/check-consent.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.1.1",
     "@vinext/cloudflare": "^1.5.0",
     "lenis": "^1.3.29",
     "next": "16.4.6",

@@ -1,0 +1,180 @@
+{
+  "route": "/guides/klugklug-alternatives",
+  "family": "guide",
+  "meta": {
+    "title": "KlugKlug Alternatives for Indian D2C Brands | Kaplun",
+    "description": "KlugKlug is influencer discovery software. Kaplun is a managed, AI-led alternative that runs outreach, gifting, payments and reporting for Indian D2C brands."
+  },
+  "hero": {
+    "title": "KlugKlug alternatives for Indian D2C brands",
+    "paragraphs": [
+      "KlugKlug is an influencer discovery and analytics SaaS with a global creator database. Kaplun is a managed, AI-led programme that runs sourcing, outreach, gifting, payments and reporting for Indian D2C brands.",
+      "KlugKlug sells software your team uses; Kaplun runs the programme and is paid partly on results. This guide compares the two models fairly."
+    ],
+    "actions": []
+  },
+  "sections": [
+    {
+      "heading": "What KlugKlug does and who it fits",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "KlugKlug describes itself as an influencer discovery and analytics SaaS with a global creator database. Its strongest public pages cover <a href=\"https://klugklug.com/influencer-discovery\" target=\"_blank\" rel=\"noreferrer noopener\">influencer discovery</a> and <a href=\"https://klugklug.com/detect-fake-followers\" target=\"_blank\" rel=\"noreferrer noopener\">fake-follower detection</a>, and it publishes India-focused blog content such as a <a href=\"https://klugklug.com/blog/lifestyle-influencers-in-india\" target=\"_blank\" rel=\"noreferrer noopener\">lifestyle-influencer list</a>. Those pages were observed on 2026-12-02."
+        },
+        {
+          "type": "prose",
+          "html": "It fits brands that have someone to run creator programmes and want better discovery and vetting: a founder or marketing lead doing outreach personally, or a small in-house team. It is a sensible first buy for a brand testing influencer marketing before paying for a managed programme."
+        }
+      ]
+    },
+    {
+      "heading": "Where a SaaS discovery tool stops",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Discovery is the first step, not the whole programme. After a shortlist, someone still has to write outreach, agree fees, brief the creator, collect addresses, ship product, chase the post, check disclosure, pay the creator, record rights and report on sales."
+        },
+        {
+          "type": "prose",
+          "html": "A discovery and analytics subscription covers the research layer. KlugKlug's public pages observed on 2026-12-02 show no managed-service positioning: the software supports a team that runs the programme. The brand either staffs those steps or brings in an agency or managed partner. That is a boundary, not a flaw. Ask what happens after the shortlist, and who owns outreach, gifting, payment and reporting."
+        }
+      ]
+    },
+    {
+      "heading": "How Kaplun differs",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Kaplun is a managed programme, not a self-serve dashboard. AI agents source creators, score fit, write outreach, match gifts, book delivery, track posts and sales, and report. Humans set the guardrails and approve key decisions."
+        },
+        {
+          "type": "prose",
+          "html": "Kaplun charges a fee per live post plus 20% of the sales creators drive. Programmes start at 100 seeded products a month, typically about $3,000; product, shipping, commissions, rewards, rights and media are extra. For the full model, see <a href=\"/guides/creator-programme-cost\">what a creator programme costs</a>."
+        },
+        {
+          "type": "prose",
+          "html": "Kaplun is built for Indian D2C consumer brands of roughly 10 to 500 people in beauty, personal care, food and drink, fashion, wellness and home. Its published proof is from the UK, US and EMEA; no Indian customer results are claimed. It also works alongside agencies and other creator programmes."
+        }
+      ]
+    },
+    {
+      "heading": "KlugKlug and Kaplun compared",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["Dimension", "KlugKlug", "Kaplun"],
+          "rows": [
+            ["Who does the work", "Your team runs the programme", "Kaplun's AI agents and strategists run it; you approve key decisions"],
+            ["Discovery", "Creator search, database and analytics; fake-follower detection", "AI sourcing and fit scoring, run for you"],
+            ["Outreach", "Your team writes and sends it", "AI writes personal outreach within your guardrails"],
+            ["Gifting", "Your team arranges product and shipping", "Kaplun matches gifts and books delivery; product and shipping billed to you"],
+            ["Payment", "Your team pays creators", "Kaplun handles creator payouts"],
+            ["Reporting", "Whatever your team builds from the analytics", "Monthly CAC, ROAS and CPA, fee included"],
+            ["Pricing model", "Software pricing; no public pricing page observed on 2026-12-02", "Per live post plus 20% of the sales creators drive; from 100 seeded products a month, typically about $3,000"],
+            ["Best for", "In-house teams that want software and control", "Brands that want the programme run and pay partly on results"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who should choose KlugKlug",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Choose KlugKlug-style discovery software if you have an operator who wants control: a founder or marketing lead who runs outreach personally, or an in-house team with about 100 creators. If discovery and fake-follower checks are the bottleneck and the rest of the workflow is under control, software is the lighter choice, and you keep every decision."
+        }
+      ]
+    },
+    {
+      "heading": "Who should choose Kaplun",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Choose Kaplun if the bottleneck is execution, not discovery. A brand with no creator operator, or a team at capacity, gets sourcing, outreach, gifting, payments and reporting run for it, with humans approving key calls. It suits brands that want to pay partly on results and start with a defined programme."
+        },
+        {
+          "type": "prose",
+          "html": "It also suits Indian D2C brands that want an India-first partner and accept published proof from the UK, US and EMEA; Indian case studies are not yet published. Still deciding? Read <a href=\"/guides/influencer-agency-or-platform\">influencer agency or platform</a> and the <a href=\"/guides/influencer-marketing-india\">India guide</a>, or start from the <a href=\"/influencer-marketing-india\">India hub</a> and <a href=\"/compare\">comparison hub</a>."
+        }
+      ]
+    },
+    {
+      "heading": "How to evaluate both",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Use the same checklist for either model."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Map every step from shortlist to paid post, then mark who does it.",
+            "Price the whole programme: software or fee, product, shipping, commission, rewards, rights and media.",
+            "Ask what happens after discovery: who writes outreach, chases posts, pays creators and reports sales.",
+            "Check the contract: term, notice, minimum spend and exit.",
+            "Ask for CAC, ROAS and CPA by creator, not impressions alone.",
+            "Check India fit: category and language coverage, plus ASCI disclosure support.",
+            "Run a paid pilot: 20 to 50 creators, one category, one sales measure."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sources",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "KlugKlug pages relied on here, all observed 2026-12-02: the <a href=\"https://klugklug.com/\" target=\"_blank\" rel=\"noreferrer noopener\">homepage</a>, <a href=\"https://klugklug.com/influencer-discovery\" target=\"_blank\" rel=\"noreferrer noopener\">influencer discovery</a>, <a href=\"https://klugklug.com/detect-fake-followers\" target=\"_blank\" rel=\"noreferrer noopener\">fake-follower detection</a> and the <a href=\"https://klugklug.com/blog/lifestyle-influencers-in-india\" target=\"_blank\" rel=\"noreferrer noopener\">India lifestyle-influencer post</a>. No public pricing page was observed on 2026-12-02. Competitor pages change; re-check before you sign."
+        }
+      ]
+    },
+    {
+      "heading": "Common questions",
+      "variant": "faq",
+      "blocks": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is KlugKlug a managed agency?",
+      "a": "No. KlugKlug's public pages position it as discovery and analytics software, not a managed agency, as observed on 2026-12-02. Your team still runs outreach, gifting, payment and reporting."
+    },
+    {
+      "q": "Does KlugKlug publish pricing?",
+      "a": "No public pricing page was observed on 2026-12-02; klugklug.com/pricing returned 404. Ask for a written quote covering users, creator limits, onboarding and contract length."
+    },
+    {
+      "q": "What is the main difference between KlugKlug and Kaplun?",
+      "a": "KlugKlug sells discovery and analytics software your team operates; Kaplun runs a managed, AI-led programme for a fee per live post plus 20% of the sales creators drive."
+    },
+    {
+      "q": "Is Kaplun a drop-in replacement for KlugKlug?",
+      "a": "Only if you want the programme run rather than a dashboard. Kaplun is not self-serve and does not sell seats; if you need software only, a discovery tool fits better."
+    },
+    {
+      "q": "How much does Kaplun cost?",
+      "a": "Programmes start at 100 seeded products a month, typically about $3,000, plus a fee per live post and 20% of the sales creators drive. Product, shipping, commissions, rewards, rights and media are extra. No INR price is published."
+    },
+    {
+      "q": "Which should an Indian D2C brand choose?",
+      "a": "Choose software like KlugKlug if you have an operator and want control; choose Kaplun if you want the work run for you and paid partly on results. The deciding question is who does the work after the shortlist."
+    }
+  ],
+  "closing": {
+    "title": "See if Kaplun fits your programme.",
+    "body": "Share where your creator programme is today and what you sell. Our strategists will show how a managed, AI-led programme would run for your brand, with relationships and rights staying with you.",
+    "cta": {
+      "label": "Talk to us about your creator programme",
+      "href": "/talk-to-us"
+    }
+  }
+}

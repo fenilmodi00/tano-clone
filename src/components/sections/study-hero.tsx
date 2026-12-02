@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { CSSProperties, ReactNode } from "react";
 
 import { HeroGlow } from "@/components/sections/hero-glow";
@@ -22,17 +23,6 @@ export type StudyHeroProps = {
   backdropSrc?: string;
   /** Stats rendered inside the results panel, after its backdrop image. */
   figures?: ReactNode;
-};
-
-const BACKDROP_STYLE: CSSProperties = {
-  position: "absolute",
-  height: "100%",
-  width: "100%",
-  left: 0,
-  top: 0,
-  right: 0,
-  bottom: 0,
-  color: "transparent",
 };
 
 /** Dark case-study hero: brand mark, title, facts and an optional results panel. */
@@ -75,15 +65,16 @@ export function StudyHero({
         <div className="wire-study-hero-figures">
           <div className="wire-study-results" data-layout="row">
             {backdropSrc != null ? (
-              <img
+              <Image
                 alt=""
                 aria-hidden="true"
                 className="wire-study-results-backdrop hp-behind"
                 data-rv-skip
                 decoding="async"
-                fetchPriority="high"
+                fill
+                priority
+                sizes="(max-width: 767px) min(396px, calc(100vw - 32px)), (max-width: 1023px) 704px, (max-width: 1439px) 896px, 1312px"
                 src={backdropSrc}
-                style={BACKDROP_STYLE}
               />
             ) : null}
             {figures}

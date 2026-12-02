@@ -43,6 +43,7 @@ export function CapturedBody() {
                   <img
                     alt="@lucindachapmanofficial laughs in a pale blue tiered gown, holding a Bloom & Wild bouquet"
                     decoding="async"
+                    fetchPriority="high"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -60,6 +61,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -81,6 +83,7 @@ export function CapturedBody() {
                   <img
                     alt="@jessebuck_ arranges a Bloom & Wild bouquet of lilac gladioli and white roses on a mantelpiece"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -98,6 +101,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -119,6 +123,7 @@ export function CapturedBody() {
                   <img
                     alt="@vickifox_ makes her bed, runs a bath and settles back in a sage robe"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -136,6 +141,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -157,6 +163,7 @@ export function CapturedBody() {
                   <img
                     alt="@flossywaters opens a green Fussy box on a gingham cloth and lifts out an orange case"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -174,6 +181,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -195,6 +203,7 @@ export function CapturedBody() {
                   <img
                     alt="@whiitneylovee sips from a striped mug, then smiles as she answers the door to a delivery"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -212,6 +221,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -233,6 +243,7 @@ export function CapturedBody() {
                   <img
                     alt="@reginafoster.us smiles beside her Papier advent calendar before unboxing it"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -250,6 +261,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -271,6 +283,7 @@ export function CapturedBody() {
                   <img
                     alt="@daria_outfit unboxes a Bloom & Wild Italian gift: olives, pesto, breadsticks and prosecco"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -288,6 +301,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -309,6 +323,7 @@ export function CapturedBody() {
                   <img
                     alt="@milliemae_smith comes in from a walk and rubs in NEOM hand cream"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -326,6 +341,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -347,6 +363,7 @@ export function CapturedBody() {
                   <img
                     alt="A Bloom & Wild bouquet of orange roses and coral dahlias in low afternoon sun"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -364,6 +381,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -385,6 +403,7 @@ export function CapturedBody() {
                   <img
                     alt="@cherrrymyint writes in her Papier planner at 5am, eye patches on"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -402,6 +421,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -423,6 +443,7 @@ export function CapturedBody() {
                   <img
                     alt="@ellewilsonxo_ clicks a new refill into her sage Fussy deodorant case"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -440,6 +461,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -461,6 +483,7 @@ export function CapturedBody() {
                   <img
                     alt="@bealilyearl walks her daughter’s pram through a town square on a summer morning"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -478,6 +501,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -499,6 +523,7 @@ export function CapturedBody() {
                   <img
                     alt="A toddler unpacks red packs of Peachies nappies from the delivery box"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -516,6 +541,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -537,6 +563,7 @@ export function CapturedBody() {
                   <img
                     alt="A mum and her toddler hug a pack of Peachies nappies at the kitchen table"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -554,6 +581,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -575,6 +603,7 @@ export function CapturedBody() {
                   <img
                     alt="A candlelit bedside tray with a NEOM candle, then a spritz of pillow mist before bed"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -592,6 +621,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -613,6 +643,7 @@ export function CapturedBody() {
                   <img
                     alt="@amihenderson_ winds down with tea and a NEOM pillow spray before bed"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -630,6 +661,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -651,6 +683,7 @@ export function CapturedBody() {
                   <img
                     alt="A pale Fussy deodorant case turned in the hand, then a tray of Fussy refills by the window"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -668,6 +701,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -689,6 +723,7 @@ export function CapturedBody() {
                   <img
                     alt="@its.mini.made unwraps a green floral Papier planner on white bedsheets"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -706,6 +741,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -727,6 +763,7 @@ export function CapturedBody() {
                   <img
                     alt="A candlelit bedside table with a Papier notebook beside a cup of herbal tea"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -744,6 +781,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -765,6 +803,7 @@ export function CapturedBody() {
                   <img
                     alt="@miss_csw unpacks the drawers of a Papier advent calendar, one patterned box at a time"
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -782,6 +821,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -805,6 +845,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -822,6 +863,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -843,6 +885,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -860,6 +903,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -881,6 +925,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -898,6 +943,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -919,6 +965,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -936,6 +983,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -957,6 +1005,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -974,6 +1023,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -995,6 +1045,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1012,6 +1063,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1033,6 +1085,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1050,6 +1103,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1071,6 +1125,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1088,6 +1143,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1109,6 +1165,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1126,6 +1183,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1147,6 +1205,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1164,6 +1223,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1185,6 +1245,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1202,6 +1263,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1223,6 +1285,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1240,6 +1303,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1261,6 +1325,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1278,6 +1343,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1299,6 +1365,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1316,6 +1383,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1337,6 +1405,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1354,6 +1423,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1375,6 +1445,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1392,6 +1463,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1413,6 +1485,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1430,6 +1503,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1451,6 +1525,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1468,6 +1543,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1489,6 +1565,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1506,6 +1583,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
@@ -1527,6 +1605,7 @@ export function CapturedBody() {
                   <img
                     alt=""
                     decoding="async"
+                    loading="lazy"
                     style={{
                       position: "absolute",
                       height: "100%",
@@ -1544,6 +1623,7 @@ export function CapturedBody() {
                     <img
                       alt=""
                       decoding="async"
+                      loading="lazy"
                       style={{
                         position: "absolute",
                         height: "100%",
