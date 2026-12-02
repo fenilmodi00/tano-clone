@@ -145,7 +145,7 @@ Ranked by buyer-prompt impact. "Live" means deployed to production on 2026-12-02
 |---|---|---|---|---|
 | 1 | Deploy indexing and canonical env | Audit 1, 4, 8, 13; live deployment `dpl_B5Q…` | All 24 discovery; b01–b05 | Done — live |
 | 2 | Turn off Cloudflare managed robots / allow AI crawlers | Audit 2, 11; live UA matrix 200 | All; Perplexity and Gemini especially | Done — live |
-| 3 | Verify Search Console and Bing, submit sitemap, request the India URLs | Audit 12; verification env + IndexNow script shipped | All discovery | Remaining — tokens |
+| 3 | Verify Search Console and Bing, submit sitemap, request the India URLs | Audit 12; IndexNow 49 URLs accepted (HTTP 202); verification env shipped | All discovery | Partial — IndexNow done; tokens remain |
 | 4 | India landing page | Audit 5 | p01–p05, p07–p10 | Live |
 | 5 | India guide | Audit 5, 6 | p18–p24, p21–p24 | Live |
 | 6 | JSON-LD and `areaServed: India` schema | Audit 7; live JSON-LD | All; entity and branded answers | Live |

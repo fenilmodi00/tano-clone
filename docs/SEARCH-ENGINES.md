@@ -82,6 +82,9 @@ lever for ChatGPT citation as well as Bing itself.
 Run IndexNow after a deploy that changes URLs (new guides, changed slugs), not on every deploy.
 Re-posting the same URLs gains nothing.
 
+**Submitted 2026-12-02:** 49 URLs, HTTP 202. Key file:
+`https://kaplun.tech/63a277ed920b9485eabd20cf34647aab.txt`. Re-run only after the sitemap changes.
+
 ## 4. ChatGPT / OpenAI
 
 - `OAI-SearchBot` fetches pages for ChatGPT search; `ChatGPT-User` fetches when a user asks

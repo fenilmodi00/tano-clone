@@ -31,7 +31,8 @@ NEXT_PUBLIC_ALLOW_INDEXING=true
 
 ## Status
 
-- The changes are **uncommitted** but **deployed** to production `dpl_B5QknfPn4U7c2TuYHmzLMBkCDTBU` on `https://kaplun.tech`.
+- The changes are **committed** (`6062ef5`, plus `4e12fc3` for the IndexNow key/live note) and **deployed** to production `dpl_B5QknfPn4U7c2TuYHmzLMBkCDTBU` on `https://kaplun.tech`.
 - Live: 50 routes, 49 sitemap URLs, home/India/alternatives indexable and self-canonical; `/partners` noindex; `llms.txt`/`llms-full.txt` 200; Googlebot/OAI-SearchBot/ChatGPT-User/PerplexityBot/Claude-SearchBot/Google-Extended/GPTBot 200; Cloudflare managed robots off.
 - Vercel Analytics and SpeedInsights are mounted through the consent-gated `ConsentAnalytics` loader; Web Analytics is enabled. Live `verify:cache` 11/11 and `verify:consent` 27/27 passed. No AI-referral baseline exists yet (fix 12).
-- Remaining: Search Console/Bing verification tokens and sitemap submission; IndexNow key file + `npm run seo:indexnow`; live SEO audit doc update; `/pricing`; third-party lists and authority.
+- IndexNow: 49 URLs submitted on 2026-12-02, HTTP 202. Key file live at `https://kaplun.tech/63a277ed920b9485eabd20cf34647aab.txt`.
+- Remaining: Search Console/Bing verification tokens and console sitemap submission; live SEO audit doc update; `/pricing`; third-party lists and authority.

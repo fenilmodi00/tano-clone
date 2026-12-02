@@ -60,9 +60,11 @@ Upfluence, HypeAuditor. Domains, positioning and pricing must be checked and sou
 - Existing marketing copy is preserved: home H1, hero paragraph, footer tagline, default title,
   OG image and existing page titles are unchanged. India-first lives in the additive AEO
   surfaces above.
-- Remaining: Search Console/Bing verification tokens and sitemap submission, IndexNow key and
-  submission (script + docs ready), content/authority work, and the `/pricing` page. No live
-  AI-engine answers were collected (Claude CLI not authenticated); `aeo/paste-pack.md` is ready.
+- IndexNow: 49 URLs submitted to `api.indexnow.org` on 2026-12-02, HTTP 202. Key file live at
+  `https://kaplun.tech/63a277ed920b9485eabd20cf34647aab.txt`.
+- Remaining: Search Console/Bing verification tokens and console sitemap submission, content and
+  authority work, and the `/pricing` page. No live AI-engine answers were collected (Claude CLI
+  not authenticated); `aeo/paste-pack.md` is ready.
 
 ## Rules
 
