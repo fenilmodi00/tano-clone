@@ -1,12 +1,19 @@
 {
-  "version": 2,
   "skills": {
+    "openaeo": {
+      "commit": "c2ceed6613c58da37aea4b5e1e4df97f8fb3d659",
+      "computedHash": "d12c20a4c5371f9078dee7a199c2da2fcaa5c73b6c9e8548cb6fdccb30cf178d",
+      "skillPath": "skills/openaeo/SKILL.md",
+      "source": "wespreadjam/openaeo",
+      "sourceType": "github"
+    },
     "refactor": {
-      "source": "github/awesome-copilot",
       "commit": "c6c7ee0fccacd621aa968a4aa2a486caafe6e794",
-      "sourceType": "github",
+      "computedHash": "135501448a53aa6515fe0e1b72496947e5a24eb9493c3df4c929692fc4753da0",
       "skillPath": "skills/refactor/SKILL.md",
-      "computedHash": "135501448a53aa6515fe0e1b72496947e5a24eb9493c3df4c929692fc4753da0"
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
