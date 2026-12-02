@@ -6,7 +6,9 @@
 **Method:** OpenAEO `site_check.py`, `curl` with real crawler user agents, raw-HTML text extraction, repo inspection. No site files were edited.
 **Commands:** `python3 .claude/skills/openaeo/scripts/site_check.py kaplun.tech --crawl 40 --out aeo/site-check.json`; `python3 .claude/skills/openaeo/scripts/site_check.py partners.kaplun.tech --crawl 10 --out aeo/site-check-partners.json`.
 
-**Verdict:** the live build is still closed to AI search. Every 200 page returns `noindex, nofollow`, `robots.txt` ends with a blanket `Disallow: /`, Cloudflare returns `403` to PerplexityBot, every canonical points at the partner app, and no India-first AEO surface is live. The working tree now has the fixes — production indexing on by default, the `kaplun.tech` fallback, `/partners` noindex, the two India pages, footer links and `areaServed: India` JSON-LD — but none of it is deployed. The home H1, hero, footer and title are intentionally unchanged; India-first is additive.
+**Verdict at crawl time:** the live build was closed to AI search. Every 200 page returned `noindex, nofollow`, `robots.txt` ended with a blanket `Disallow: /`, Cloudflare returned `403` to PerplexityBot, every canonical pointed at the partner app, and no India-first AEO surface was live.
+
+> **Live update, 2026-12-02 (wave 2):** the 50-route build is now deployed on `kaplun.tech`: home `index, follow`, canonical `https://kaplun.tech`, 49 sitemap URLs, `/partners` noindex and excluded, `llms.txt`/`llms-full.txt` 200, both India pages and three `/guides/*-alternatives` pages 200 with WebPage/Breadcrumb/FAQPage JSON-LD. Cloudflare managed robots is off; Googlebot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Google-Extended and GPTBot return 200. The checks below are the pre-deploy baseline; see `aeo/fixes/shipped.md` for current evidence.
 
 ## Checks, worst first
 
