@@ -3,9 +3,18 @@
   "homepage": {
     "status": 200,
     "final_url": "https://kaplun.tech/",
-    "raw_html_text_chars": 13467,
-    "schema_types": [],
-    "canonical": "https://partners.kaplun.tech"
+    "raw_html_text_chars": 13594,
+    "schema_types": [
+      "Answer",
+      "Audience",
+      "ContactPoint",
+      "FAQPage",
+      "Organization",
+      "Question",
+      "Service",
+      "WebSite"
+    ],
+    "canonical": "https://kaplun.tech"
   },
   "robots_txt": {
     "status": 200,
@@ -15,44 +24,7 @@
       "/docs/",
       "/pricing"
     ],
-    "blocked_paths": {
-      "GPTBot": [
-        "/",
-        "/blog/",
-        "/docs/",
-        "/pricing"
-      ],
-      "ClaudeBot": [
-        "/",
-        "/blog/",
-        "/docs/",
-        "/pricing"
-      ],
-      "Google-Extended": [
-        "/",
-        "/blog/",
-        "/docs/",
-        "/pricing"
-      ],
-      "Meta-ExternalAgent": [
-        "/",
-        "/blog/",
-        "/docs/",
-        "/pricing"
-      ],
-      "Amazonbot": [
-        "/",
-        "/blog/",
-        "/docs/",
-        "/pricing"
-      ],
-      "Applebot-Extended": [
-        "/",
-        "/blog/",
-        "/docs/",
-        "/pricing"
-      ]
-    }
+    "blocked_paths": {}
   },
   "crawler_fetch": {
     "OAI-SearchBot": {
@@ -64,20 +36,20 @@
       "challenged": false
     },
     "GPTBot": {
-      "status": 403,
-      "challenged": true
+      "status": 200,
+      "challenged": false
     },
     "PerplexityBot": {
-      "status": 403,
-      "challenged": true
+      "status": 200,
+      "challenged": false
     },
     "Perplexity-User": {
       "status": 200,
       "challenged": false
     },
     "ClaudeBot": {
-      "status": 403,
-      "challenged": true
+      "status": 200,
+      "challenged": false
     },
     "Claude-User": {
       "status": 200,
@@ -96,8 +68,8 @@
       "challenged": false
     },
     "Amazonbot": {
-      "status": 403,
-      "challenged": true
+      "status": 200,
+      "challenged": false
     },
     "DuckAssistBot": {
       "status": 200,
@@ -110,9 +82,9 @@
   },
   "crawler_fetch_caveat": "The CDN test sends each crawler's user agent from your own IP address. Cloudflare and other CDNs verify real bots by their IP addresses, so this can be wrong both ways: a CDN may block the fake bot while letting the real one in (common for Googlebot and Bingbot), or let the fake one in while blocking the real one. Confirm a block in the CDN's bot settings or server logs before fixing it.",
   "llms_txt": {
-    "status": 404,
-    "present": false,
-    "lines": 0
+    "status": 200,
+    "present": true,
+    "lines": 61
   },
   "pricing_page": {
     "url": "https://kaplun.tech/pricing",
@@ -125,9 +97,9 @@
       "https://kaplun.tech/sitemap.xml"
     ],
     "fetch_errors": [],
-    "urls_counted": 45,
-    "urls_with_lastmod": 45,
-    "newest_lastmod": "2026-11-27",
+    "urls_counted": 49,
+    "urls_with_lastmod": 49,
+    "newest_lastmod": "2026-12-02",
     "distinct_lastmod_dates": 1,
     "note": ""
   },
@@ -136,9 +108,9 @@
     {
       "url": "https://kaplun.tech/",
       "status": 200,
-      "text_chars": 13467,
-      "canonical": "https://partners.kaplun.tech",
-      "noindex": true
+      "text_chars": 13594,
+      "canonical": "https://kaplun.tech",
+      "noindex": false
     },
     {
       "url": "https://kaplun.tech/pricing",
@@ -148,322 +120,276 @@
       "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides",
+      "url": "https://kaplun.tech/guides",
       "status": 200,
-      "text_chars": 5034,
-      "canonical": "https://partners.kaplun.tech/guides",
-      "noindex": true
+      "text_chars": 5161,
+      "canonical": "https://kaplun.tech/guides",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/compare",
+      "url": "https://kaplun.tech/compare",
       "status": 200,
-      "text_chars": 3282,
-      "canonical": "https://partners.kaplun.tech/compare",
-      "noindex": true
+      "text_chars": 3409,
+      "canonical": "https://kaplun.tech/compare",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/use-cases/drive-revenue",
+      "url": "https://kaplun.tech/use-cases/drive-revenue",
       "status": 200,
-      "text_chars": 8487,
-      "canonical": "https://partners.kaplun.tech/use-cases/drive-revenue",
-      "noindex": true
+      "text_chars": 8614,
+      "canonical": "https://kaplun.tech/use-cases/drive-revenue",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/creator-ads",
+      "url": "https://kaplun.tech/guides/creator-ads",
       "status": 200,
-      "text_chars": 13281,
-      "canonical": "https://partners.kaplun.tech/guides/creator-ads",
-      "noindex": true
+      "text_chars": 13408,
+      "canonical": "https://kaplun.tech/guides/creator-ads",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/compare/ltk-vs-kaplun",
+      "url": "https://kaplun.tech/compare/ltk-vs-kaplun",
       "status": 200,
-      "text_chars": 18202,
-      "canonical": "https://partners.kaplun.tech/compare/ltk-vs-kaplun",
-      "noindex": true
+      "text_chars": 18329,
+      "canonical": "https://kaplun.tech/compare/ltk-vs-kaplun",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/use-cases/creative-velocity",
+      "url": "https://kaplun.tech/use-cases/creative-velocity",
       "status": 200,
-      "text_chars": 9765,
-      "canonical": "https://partners.kaplun.tech/use-cases/creative-velocity",
-      "noindex": true
+      "text_chars": 9893,
+      "canonical": "https://kaplun.tech/use-cases/creative-velocity",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/trybe-alternatives",
+      "url": "https://kaplun.tech/guides/trybe-alternatives",
       "status": 200,
-      "text_chars": 10820,
-      "canonical": "https://partners.kaplun.tech/guides/trybe-alternatives",
-      "noindex": true
+      "text_chars": 10947,
+      "canonical": "https://kaplun.tech/guides/trybe-alternatives",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/compare/grin-vs-kaplun",
+      "url": "https://kaplun.tech/compare/grin-vs-kaplun",
       "status": 200,
-      "text_chars": 14660,
-      "canonical": "https://partners.kaplun.tech/compare/grin-vs-kaplun",
-      "noindex": true
+      "text_chars": 14787,
+      "canonical": "https://kaplun.tech/compare/grin-vs-kaplun",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/usage-rights-pricing",
+      "url": "https://kaplun.tech/guides/chtrbox-alternatives",
       "status": 200,
-      "text_chars": 10458,
-      "canonical": "https://partners.kaplun.tech/guides/usage-rights-pricing",
-      "noindex": true
+      "text_chars": 8576,
+      "canonical": "https://kaplun.tech/guides/chtrbox-alternatives",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/compare/shopmy-vs-kaplun",
+      "url": "https://kaplun.tech/compare/shopmy-vs-kaplun",
       "status": 200,
-      "text_chars": 18946,
-      "canonical": "https://partners.kaplun.tech/compare/shopmy-vs-kaplun",
-      "noindex": true
+      "text_chars": 19073,
+      "canonical": "https://kaplun.tech/compare/shopmy-vs-kaplun",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/creator-programme-cost",
+      "url": "https://kaplun.tech/guides/usage-rights-pricing",
       "status": 200,
-      "text_chars": 10397,
-      "canonical": "https://partners.kaplun.tech/guides/creator-programme-cost",
-      "noindex": true
+      "text_chars": 10585,
+      "canonical": "https://kaplun.tech/guides/usage-rights-pricing",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/compare/agentio-vs-kaplun",
+      "url": "https://kaplun.tech/compare/agentio-vs-kaplun",
       "status": 200,
-      "text_chars": 12870,
-      "canonical": "https://partners.kaplun.tech/compare/agentio-vs-kaplun",
-      "noindex": true
+      "text_chars": 12997,
+      "canonical": "https://kaplun.tech/compare/agentio-vs-kaplun",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/ugc-ai-shopping-agents",
+      "url": "https://kaplun.tech/guides/klugklug-alternatives",
       "status": 200,
-      "text_chars": 10161,
-      "canonical": "https://partners.kaplun.tech/guides/ugc-ai-shopping-agents",
-      "noindex": true
+      "text_chars": 8633,
+      "canonical": "https://kaplun.tech/guides/klugklug-alternatives",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/keep-creators-long-term",
+      "url": "https://kaplun.tech/guides/creator-programme-cost",
       "status": 200,
-      "text_chars": 8939,
-      "canonical": "https://partners.kaplun.tech/guides/keep-creators-long-term",
-      "noindex": true
+      "text_chars": 10524,
+      "canonical": "https://kaplun.tech/guides/creator-programme-cost",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/meta-muse-creators-brief",
+      "url": "https://kaplun.tech/guides/ugc-ai-shopping-agents",
       "status": 200,
-      "text_chars": 11258,
-      "canonical": "https://partners.kaplun.tech/guides/meta-muse-creators-brief",
-      "noindex": true
+      "text_chars": 10288,
+      "canonical": "https://kaplun.tech/guides/ugc-ai-shopping-agents",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/meta-creator-marketing-hub",
+      "url": "https://kaplun.tech/guides/keep-creators-long-term",
       "status": 200,
-      "text_chars": 10696,
-      "canonical": "https://partners.kaplun.tech/guides/meta-creator-marketing-hub",
-      "noindex": true
+      "text_chars": 9066,
+      "canonical": "https://kaplun.tech/guides/keep-creators-long-term",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/outgrown-influencer-agency",
+      "url": "https://kaplun.tech/guides/meta-muse-creators-brief",
       "status": 200,
-      "text_chars": 11596,
-      "canonical": "https://partners.kaplun.tech/guides/outgrown-influencer-agency",
-      "noindex": true
+      "text_chars": 11385,
+      "canonical": "https://kaplun.tech/guides/meta-muse-creators-brief",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/meta-muse-creator-marketing",
+      "url": "https://kaplun.tech/guides/influencer-in-alternatives",
       "status": 200,
-      "text_chars": 12195,
-      "canonical": "https://partners.kaplun.tech/guides/meta-muse-creator-marketing",
-      "noindex": true
+      "text_chars": 9077,
+      "canonical": "https://kaplun.tech/guides/influencer-in-alternatives",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/influencer-agency-or-platform",
+      "url": "https://kaplun.tech/guides/influencer-marketing-india",
       "status": 200,
-      "text_chars": 10738,
-      "canonical": "https://partners.kaplun.tech/guides/influencer-agency-or-platform",
-      "noindex": true
+      "text_chars": 12977,
+      "canonical": "https://kaplun.tech/guides/influencer-marketing-india",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/meta-muse-nano-micro-creators",
+      "url": "https://kaplun.tech/guides/meta-creator-marketing-hub",
       "status": 200,
-      "text_chars": 9272,
-      "canonical": "https://partners.kaplun.tech/guides/meta-muse-nano-micro-creators",
-      "noindex": true
+      "text_chars": 10823,
+      "canonical": "https://kaplun.tech/guides/meta-creator-marketing-hub",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/win-on-meta-muse-with-creators",
+      "url": "https://kaplun.tech/guides/outgrown-influencer-agency",
       "status": 200,
-      "text_chars": 9669,
-      "canonical": "https://partners.kaplun.tech/guides/win-on-meta-muse-with-creators",
-      "noindex": true
+      "text_chars": 11723,
+      "canonical": "https://kaplun.tech/guides/outgrown-influencer-agency",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/guides/scale-creator-programme-without-headcount",
+      "url": "https://kaplun.tech/guides/meta-muse-creator-marketing",
       "status": 200,
-      "text_chars": 7911,
-      "canonical": "https://partners.kaplun.tech/guides/scale-creator-programme-without-headcount",
-      "noindex": true
+      "text_chars": 12322,
+      "canonical": "https://kaplun.tech/guides/meta-muse-creator-marketing",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/",
+      "url": "https://kaplun.tech/guides/influencer-agency-or-platform",
       "status": 200,
-      "text_chars": 1292,
-      "canonical": "https://partners.kaplun.tech/partners",
-      "noindex": true
+      "text_chars": 10865,
+      "canonical": "https://kaplun.tech/guides/influencer-agency-or-platform",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/news",
+      "url": "https://kaplun.tech/guides/meta-muse-nano-micro-creators",
       "status": 200,
-      "text_chars": 1470,
-      "canonical": "https://partners.kaplun.tech/news",
-      "noindex": true
+      "text_chars": 9399,
+      "canonical": "https://kaplun.tech/guides/meta-muse-nano-micro-creators",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/partners",
+      "url": "https://kaplun.tech/guides/win-on-meta-muse-with-creators",
       "status": 200,
-      "text_chars": 1292,
-      "canonical": "https://partners.kaplun.tech/partners",
-      "noindex": true
+      "text_chars": 9796,
+      "canonical": "https://kaplun.tech/guides/win-on-meta-muse-with-creators",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/webinars",
+      "url": "https://kaplun.tech/guides/scale-creator-programme-without-headcount",
       "status": 200,
-      "text_chars": 2057,
-      "canonical": "https://partners.kaplun.tech/webinars",
-      "noindex": true
+      "text_chars": 8038,
+      "canonical": "https://kaplun.tech/guides/scale-creator-programme-without-headcount",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/playbooks",
+      "url": "https://kaplun.tech/news",
       "status": 200,
-      "text_chars": 2589,
-      "canonical": "https://partners.kaplun.tech/playbooks",
-      "noindex": true
+      "text_chars": 1597,
+      "canonical": "https://kaplun.tech/news",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/talk-to-us",
+      "url": "https://kaplun.tech/webinars",
       "status": 200,
-      "text_chars": 2156,
-      "canonical": "https://partners.kaplun.tech/talk-to-us",
-      "noindex": true
+      "text_chars": 2184,
+      "canonical": "https://kaplun.tech/webinars",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/case-studies",
+      "url": "https://kaplun.tech/playbooks",
       "status": 200,
-      "text_chars": 6045,
-      "canonical": "https://partners.kaplun.tech/case-studies",
-      "noindex": true
+      "text_chars": 2717,
+      "canonical": "https://kaplun.tech/playbooks",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/for-creators",
+      "url": "https://kaplun.tech/talk-to-us",
       "status": 200,
-      "text_chars": 5542,
-      "canonical": "https://partners.kaplun.tech/for-creators",
-      "noindex": true
+      "text_chars": 2283,
+      "canonical": "https://kaplun.tech/talk-to-us",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/news/kaplun-raises-4m-seed-round",
+      "url": "https://kaplun.tech/case-studies",
       "status": 200,
-      "text_chars": 7652,
-      "canonical": "https://partners.kaplun.tech/news/kaplun-raises-4m-seed-round",
-      "noindex": true
+      "text_chars": 6172,
+      "canonical": "https://kaplun.tech/case-studies",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/playbooks/rebriefing",
+      "url": "https://kaplun.tech/for-creators",
       "status": 200,
-      "text_chars": 1769,
-      "canonical": "https://partners.kaplun.tech/playbooks/rebriefing",
-      "noindex": true
+      "text_chars": 5669,
+      "canonical": "https://kaplun.tech/for-creators",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/case-studies/papier",
+      "url": "https://kaplun.tech/influencer-marketing-india",
       "status": 200,
-      "text_chars": 7639,
-      "canonical": "https://partners.kaplun.tech/case-studies/papier",
-      "noindex": true
+      "text_chars": 10035,
+      "canonical": "https://kaplun.tech/influencer-marketing-india",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/playbooks/creator-discovery",
+      "url": "https://kaplun.tech/news/kaplun-raises-4m-seed-round",
       "status": 200,
-      "text_chars": 1678,
-      "canonical": "https://partners.kaplun.tech/playbooks/creator-discovery",
-      "noindex": true
+      "text_chars": 7780,
+      "canonical": "https://kaplun.tech/news/kaplun-raises-4m-seed-round",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/case-studies/hellofresh",
+      "url": "https://kaplun.tech/playbooks/rebriefing",
       "status": 200,
-      "text_chars": 4895,
-      "canonical": "https://partners.kaplun.tech/case-studies/hellofresh",
-      "noindex": true
+      "text_chars": 1896,
+      "canonical": "https://kaplun.tech/playbooks/rebriefing",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/playbooks/creator-partnership-ads",
+      "url": "https://kaplun.tech/case-studies/papier",
       "status": 200,
-      "text_chars": 1697,
-      "canonical": "https://partners.kaplun.tech/playbooks/creator-partnership-ads",
-      "noindex": true
+      "text_chars": 7767,
+      "canonical": "https://kaplun.tech/case-studies/papier",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/case-studies/skin-and-me",
+      "url": "https://kaplun.tech/playbooks/creator-discovery",
       "status": 200,
-      "text_chars": 7422,
-      "canonical": "https://partners.kaplun.tech/case-studies/skin-and-me",
-      "noindex": true
+      "text_chars": 1805,
+      "canonical": "https://kaplun.tech/playbooks/creator-discovery",
+      "noindex": false
     },
     {
-      "url": "https://partners.kaplun.tech/playbooks/content-analysis-framework",
+      "url": "https://kaplun.tech/case-studies/hellofresh",
       "status": 200,
-      "text_chars": 1544,
-      "canonical": "https://partners.kaplun.tech/playbooks/content-analysis-framework",
-      "noindex": true
+      "text_chars": 5022,
+      "canonical": "https://kaplun.tech/case-studies/hellofresh",
+      "noindex": false
     }
   ],
   "problems": [
-    "No JSON-LD schema on the homepage (Organization / SoftwareApplication).",
-    "The site's robots.txt blocks Google-Extended from /, /blog/, /docs/, /pricing. That also stops Gemini apps and Vertex AI grounding from using those pages, which can remove the site from Gemini's citations.",
-    "Homepage loads for a browser but GPTBot gets status 403 or a challenge page. The CDN or firewall may be blocking it even if robots.txt allows it (see the CDN caveat).",
-    "Homepage loads for a browser but PerplexityBot gets status 403 or a challenge page. The CDN or firewall may be blocking it even if robots.txt allows it (see the CDN caveat).",
-    "Homepage loads for a browser but ClaudeBot gets status 403 or a challenge page. The CDN or firewall may be blocking it even if robots.txt allows it (see the CDN caveat).",
-    "Homepage loads for a browser but Amazonbot gets status 403 or a challenge page. The CDN or firewall may be blocking it even if robots.txt allows it (see the CDN caveat).",
     "/pricing returned 404. If pricing lives elsewhere, rerun with --pricing <path>.",
     "Every sitemap URL has the same last-modified date, so the dates carry no information.",
-    "https://kaplun.tech/ has a noindex tag, so search engines and AI search won't show it.",
-    "https://kaplun.tech/ has a canonical pointing to a different page (https://partners.kaplun.tech).",
-    "https://kaplun.tech/pricing returned 404.",
-    "https://partners.kaplun.tech/guides has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/compare has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/use-cases/drive-revenue has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/creator-ads has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/compare/ltk-vs-kaplun has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/use-cases/creative-velocity has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/trybe-alternatives has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/compare/grin-vs-kaplun has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/usage-rights-pricing has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/compare/shopmy-vs-kaplun has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/creator-programme-cost has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/compare/agentio-vs-kaplun has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/ugc-ai-shopping-agents has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/keep-creators-long-term has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/meta-muse-creators-brief has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/meta-creator-marketing-hub has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/outgrown-influencer-agency has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/meta-muse-creator-marketing has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/influencer-agency-or-platform has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/meta-muse-nano-micro-creators has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/win-on-meta-muse-with-creators has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/guides/scale-creator-programme-without-headcount has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/ has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/news has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/partners has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/webinars has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/playbooks has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/talk-to-us has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/case-studies has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/for-creators has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/news/kaplun-raises-4m-seed-round has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/playbooks/rebriefing has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/case-studies/papier has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/playbooks/creator-discovery has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/case-studies/hellofresh has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/playbooks/creator-partnership-ads has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/case-studies/skin-and-me has a noindex tag, so search engines and AI search won't show it.",
-    "https://partners.kaplun.tech/playbooks/content-analysis-framework has a noindex tag, so search engines and AI search won't show it."
+    "https://kaplun.tech/pricing returned 404."
   ],
   "could_not_fetch": []
 }

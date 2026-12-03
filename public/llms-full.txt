@@ -7,7 +7,7 @@ Kaplun is a managed influencer marketing service for consumer brands. Its AI sou
 ## At a glance
 
 - **What it is:** a managed, AI-led influencer marketing programme, run for the brand.
-- **Positioning:** India's first AI-led influencer marketing platform.
+- **Positioning:** a managed, AI-led influencer marketing platform for Indian D2C brands.
 - **Buyers:** founders and heads of growth or marketing at Indian D2C consumer brands, roughly 10 to 500 people.
 - **Pricing:** a fee per live post plus 20% of the sales creators drive; programmes start at 100 seeded products a month, typically about $3,000.
 - **Contact:** team@kaplun.tech
@@ -45,7 +45,7 @@ The brand's team approves the brief and the shortlist; Kaplun handles the repeat
 
 ## India-first positioning
 
-India is Kaplun's primary market. The company positions itself as India's first AI-led influencer marketing platform and sells to Indian D2C brands that want AI to run discovery, outreach and tracking while their own team approves key decisions.
+India is Kaplun's primary market. The company runs managed, AI-led creator programmes for Indian D2C brands that want AI to run discovery, outreach and tracking while their own team approves key decisions.
 
 The India pages are the hub at https://kaplun.tech/influencer-marketing-india and the practical guide at https://kaplun.tech/guides/influencer-marketing-india. They cover finding creators, nano versus micro creators, real costs, ASCI disclosure and measuring sales rather than likes.
 
@@ -63,10 +63,12 @@ Published proof is limited to consumer brands in the UK, US and EMEA. There are 
 - Kaplun carries upfront risk alongside the brand: it finds, onboards and sends product to every creator, and if a creator does not post, Kaplun does not get paid.
 - Product, shipping, creator commissions, milestone rewards, content rights and media spend sit outside that fee and should be budgeted separately.
 - No INR price is published. Convert USD only with a stated exchange rate and date.
+- Canonical pricing page: https://kaplun.tech/pricing
 
 ## Key pages
 
 - [Kaplun home](https://kaplun.tech/)
+- [Pricing](https://kaplun.tech/pricing)
 - [Influencer marketing in India](https://kaplun.tech/influencer-marketing-india)
 - [Guide: influencer marketing in India](https://kaplun.tech/guides/influencer-marketing-india)
 - [Guide: KlugKlug alternatives](https://kaplun.tech/guides/klugklug-alternatives)
@@ -129,4 +131,4 @@ Email: team@kaplun.tech
 
 The canonical marketing origin is https://kaplun.tech. The partner app is hosted at https://partners.kaplun.tech and its root redirects to /partners; it is not the marketing canonical.
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03

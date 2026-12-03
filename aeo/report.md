@@ -1,173 +1,172 @@
 # OpenAEO report — Kaplun, India
 
-**Run date:** 2026-12-02. **Market:** India. **Canonical marketing origin:** https://kaplun.tech. **Partner app:** partners.kaplun.tech (not the marketing site). **AI-engine answers collected:** 0.
+**Run date:** 2026-12-03. **Market:** India. **Canonical marketing origin:** https://kaplun.tech. **Partner app:** partners.kaplun.tech (not the marketing site). **AI-engine answers collected:** 0. **Web-search backtest:** 10 prompts.
 
 ## 1. Verdict
 
-The site was closed to AI search on 2026-12-02, then the 50-route AEO build was deployed. Live checks now show home `index, follow`, canonical `https://kaplun.tech`, 49 sitemap URLs, `/partners` noindex and excluded, `llms.txt`/`llms-full.txt` 200, and both India pages plus the three `/guides/*-alternatives` pages 200 with Organization/WebSite/Service, WebPage, BreadcrumbList and FAQPage JSON-LD. `npm run check` is green (50 routes, 149 tests).
+Google and ChatGPT can now crawl the site, but a search-backed answer engine still cannot find it for the buyer's question: `kaplun.tech` appeared in **0 of the top 10 results for all 10 prompts tested**, including the three alternatives queries its own guides target. No AI-engine answer was collected (0 of 29), so no mention or recommendation rate exists. The gap is selection and corroboration, not crawlability.
 
-Cloudflare managed robots is off (`is_robots_txt_managed=false`); the origin robots is authoritative. Googlebot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Google-Extended and GPTBot return 200. The old pre-deploy failures were 39/39 noindex pages, a blanket `Disallow: /`, 39/39 canonicals on the partner host, no JSON-LD, no `llms.txt`, no India page and a Cloudflare 403 for PerplexityBot.
-
-No live AI-engine answers were collected, so this report still contains no mention, citation or recommendation score. The remaining listing gates are Search Console/Bing verification tokens and sitemap submission, plus IndexNow (script and runbook ready); Googlebot and ChatGPT can crawl now, but verification is what lets you request indexing.
+In the working tree, `/pricing` now exists with plain-text prices, every route allows full snippets, and the unverified "first" claim is gone from the machine-readable copy. None of it is deployed yet.
 
 ## 2. Where you stand
 
-No scoreboard is possible without answers. The plan is 24 discovery prompts and 5 branded prompts in `aeo/prompts.md`, with a manual collection pack in `aeo/paste-pack.md`. No answer files exist on disk. Claude CLI was unauthenticated; the other engines were left for manual collection.
+No AI-engine answers, so the visibility numbers cannot be computed. The only measured proxy is the web-search backtest.
 
-The pack covers ChatGPT, Gemini, Perplexity, Google AI Mode and Copilot, uses temporary chats and one prompt per chat, and collects three samples for the ten commercial prompts p11–p20. Results go to `aeo/answers/<engine>/`. Until those files exist, every visibility number would be invented. This report applies no benchmark rates from other brands.
+| Measure | Result | Basis |
+| --- | --- | --- |
+| Pages a search-backed engine can retrieve | Brand query: home + one guide | `"Kaplun" influencer marketing india`, 2026-12-03 |
+| Buyer prompts where `kaplun.tech` ranks top 10 | 0 of 10 | p01, p04, p11, p12, p13, p15, p18, p19, p21, p24 |
+| Discovery prompts with an AI answer | 0 of 24 | No engine answers collected |
+| Branded prompts with an AI answer | 0 of 5 | Same |
+
+For scale, Jam's published case studies describe a category leader named in about 29% of tracked answers, a strong niche brand at 16.7%, a rarely-named brand at 8.9%, and a new brand at 0 of 720. Those are examples from Jam's audits, not targets, and they are mention rates. This run cannot place Kaplun on that scale because it has no answers.
 
 ## 3. Assumptions
 
 | Item | Assumption |
-|---|---|
+| --- | --- |
 | Brand | Kaplun. No verified aliases. |
 | Market | India first. |
 | Domain | `kaplun.tech` is the marketing origin; `partners.kaplun.tech` is the partner app. |
-| Buyers | Founders and heads of growth or marketing at Indian D2C consumer brands, roughly 10–500 people, in beauty, personal care, food and beverage, fashion, wellness and home. Agencies can partner on larger or PR-led programmes. |
+| Buyers | Founders and heads of growth or marketing at Indian D2C consumer brands, roughly 10–500 people, in beauty, personal care, food and beverage, fashion, wellness and home. |
 | Offer | Managed, AI-led influencer marketing. Not self-serve. Published proof is UK, US and EMEA; no Indian customers, logos or results are claimed. |
-| Date | 2026-12-02. External pages are cited at that access date. |
-| Engines | ChatGPT, Gemini, Perplexity, Google AI Mode and Copilot. None collected. |
+| Date | 2026-12-03. External pages are cited at that access date. |
+| Engines | ChatGPT, Gemini, Perplexity, Google AI Mode, Copilot and Claude. None collected. |
+| Backtest | Firecrawl web search (a third-party index), not Google and not an AI answer. |
 
 ## 4. Scoreboard
 
 | Measure | Result | Basis |
-|---|---|---|
-| Discovery prompts with an answer | 0 of 24 | No answer files; collection not run |
-| Branded prompts with an answer | 0 of 5 | Same |
-| Recommended for a discovery prompt | not collected | No engine answers |
-| Kaplun mentioned | not collected | No engine answers |
-| Kaplun URL cited | not collected | No engine answers |
-| First place / top recommendation | not collected | No engine answers |
-| Share of voice | not collected | No engine answers; requires a full answer set |
+| --- | --- | --- |
+| Recommended in a discovery answer | not collected | 0 answers |
+| Mentioned in a discovery answer | not collected | 0 answers |
+| Own site cited in an answer | not collected | 0 answers |
+| First place | not collected | 0 answers |
+| Share of voice | not collected | 0 answers |
+| Top-10 web presence, 10 buyer prompts | **0 of 10** | Backtest, 2026-12-03 |
+| Live pages indexable | 39 of 40 crawled returned 200; 0 noindex | Site check, 2026-12-03 |
+| Own site cited in a search result for those prompts | 0 of 10 | Backtest |
 
-A single mention would not be a score either. Answers vary between chats, which is why the pack asks for three samples on p11–p20 and reports "named in 2 of 3", never a bare yes or no.
+The words gap cannot be computed without answers. On the web index it is visible in another form: the home page contains 0 occurrences of "India", "influencer" and "D2C", so it shares no query terms with the questions buyers type.
 
 ## 5. Why you lost
 
-These are hypotheses from `aeo/site-audit.md` and `aeo/competitors.md`, not measured engine behaviour.
+AI-answer labels need answers, so none are assigned. The measured causes are below.
 
-| # | Hypothesis | Evidence |
-|---|---|---|
-| 1 | No indexable page | 39/39 marketing 200 pages `noindex`; robots `Disallow: /`; 39/39 canonicals point at the partner app (audit 1, 4). An engine cannot cite a page it cannot index. |
-| 2 | Off-query entity copy | Live home has 13,467 characters and 0× "India", 0× "influencer", 0× "D2C"; the title is "Kaplun — The Creator Advertising Platform" (audit 5). This is the user's frozen-copy decision, not an oversight. The additive India pages carry the missing words but were not live. |
-| 3 | No structured entity | 0 `application/ld+json` tags on the live home and comparison pages; `schema_types: []` (audit 7). No Organization, Service or `areaServed: India` fact for an engine to quote. |
-| 4 | No compact definition | `llms.txt` returned 404 on both hosts (audit 9). Chat engines had no short, machine-readable statement of what Kaplun is. |
-| 5 | No pricing URL | `/pricing` returned 404; the sitemap had zero pricing URLs (audit 6). Cost answers have no canonical page to cite. |
-| 6 | No third-party India corroboration | No Indian list entry or profile was found in this pass; Grynow, Brandzeals and Xley publish first-claim pages, and Indian Startup Times lists Socialveins and Social Tweebs (`aeo/competitors.md`). |
+| Cause | Label it would become | Count | Evidence |
+| --- | --- | --- | --- |
+| The site does not rank for the buyer question | Not in the running | 10 of 10 | Backtest, 2026-12-03 |
+| No canonical price URL live | Cited, not picked (price pages) | 1 live page | `/pricing` 404; p18–p20, b02 |
+| No third-party India corroboration | Not in the running | 10 of 10 result sets | Top 10s are lists, Reddit, Quora, press; no Kaplun |
+| Competitor/owned comparison pages outrank it | Not in the running | 1 of 10 | KlugKlug at #4 for its own vs query |
+| Sitemap dates carry no information | Technical | 49 of 49 URLs | One `lastmod` date, 2026-12-02 |
+
+The largest single cause is **not in the running**. The pages exist; the retrieval layer does not pick them.
 
 ## 6. Who AI recommends instead
 
-No engine was queried, so this is not a measured recommendation set. It is the first-claim and category-label landscape.
+Not measured. This is who **ranks** for the same questions, not who an engine recommends ([backtest](backtest-2026-12-03.md)):
 
-| Company | What its page says | Source (accessed 2026-12-02) |
-|---|---|---|
-| Grynow | "India's First AI Powered Influencer Marketing Platform Developed By Grynow" | https://www.grynow.in/ai-influencer-marketing-platform-in-india.html |
-| Brandzeals | "We've built India's first AI-powered influencer marketing platform" | https://ai.brandzeals.com/about |
-| Xley | "India's first AI powered multicultural creator marketing platform" | https://xley.ai/brand |
-| Socialveins | "an AI-led influencer marketing platform" — a descriptor, not a first claim | https://www.indianstartuptimes.com/news/trailblazing-founders-powering-influencer-agencies-2026-edition/ |
-| Tano | "The Creator Advertising Platform" — shares Kaplun's current label | https://www.tano.ai/ |
-| Agentio | "creator advertising platform" | https://www.beanstalkevents.com/partners/agentio |
-| Discovr | "the AI-native platform for creator advertising" | https://getdiscovr.ai/ |
+| Query type | Pages that ranked | Note |
+| --- | --- | --- |
+| Category best (p01) | kofluence.com, revenuebase.ai list, vitaay.ai, influish, modash, upfluence, opa.marketing, pickmyad, influcollabs | A listicle and vendor blogs own the result set |
+| Buyer persona (p04) | modash finder, influencermetric, castclue, Reddit, Feedspot, collabstr | Creator-finding pages, not managed-service pages |
+| Alternatives (p11–p13) | Reddit, G2 alternatives pages, Quora, agency blogs, the competitor's own site | Influencer.in did not rank for its own alternatives query either |
+| Versus (p15) | KlugKlug LinkedIn, storyboard18, **klugklug.com (#4)**, netinfluencer | No vendor-neutral comparison |
+| Price (p18–p19) | Cost guides, Reddit, Quora | No platform owns the answer |
+| How-to (p21, p24) | Guides, LinkedIn, Instagram, charm.io/agilitypr | No managed-service vendor |
 
-These are claims on the companies' own pages, or one publisher list for Socialveins. They are evidence of the claim, not of its truth and not of an AI answer.
+Untracked names that appear repeatedly and are worth watching: qoruz, swaykart, hypee, influencerbazaar, creloai, modash, upfluence, kofluence. None is in `brand.json` yet.
 
 ## 7. Up for grabs
 
-Unknown. With zero answers there is no measured open ground. The paste pack is the instrument: run p01–p24, record who is named, cited and first, and keep branded answers out of the score.
-
-The likely opening is the buyer-word and price prompts (p04–p10, p18–p24), because the incumbents lead with product-category and creator-list pages. That is a hypothesis, not a finding. The pack decides it.
+No AI-answer set, so open ground is measured only on the web index. Price and how-to queries have no vendor-owned answer in the top 10: the results are cost guides, Reddit and Quora. That is the opening the new `/pricing` page and the existing India guide are aimed at. A vendor that publishes the clearest answer to "what should I budget" and "how do I track which creators drive sales" has a page nobody else has built for India.
 
 ## 8. Engines compared
 
-Not done.
-
 | Engine | Answers collected | Note |
-|---|---|---|
-| ChatGPT | 0 | Manual, temporary chat |
-| Gemini | 0 | Manual, temporary chat |
-| Perplexity | 0 | Also blocked by Cloudflare at the edge (audit 2) |
-| Google AI Mode | 0 | Manual; optional AI Overview capture |
-| Copilot | 0 | Manual |
+| --- | --- | --- |
+| ChatGPT | 0 | Manual temporary chat; not run |
+| Gemini | 0 | Manual; not run |
+| Perplexity | 0 | Manual; not run |
+| Google AI Mode | 0 | Manual; not run |
+| Copilot | 0 | Manual; not run |
+| Claude | 0 | `claude` CLI installed but not logged in; no API key |
 
-One sample rule: one answer per prompt, except p11–p20 where three fresh-chat samples are required. Report those as "named in 2 of 3". Branded prompts b01–b05 are accuracy diagnostics only and never scored for visibility.
+No app-vs-API or country spot checks were possible. The backtest is a web index, not an engine answer; it is reported as a proxy and never as a mention rate.
 
 ## 9. Wrong facts
 
-No branded answers were collected, so no engine statement can be graded. This is a live-site fact check and a claim-risk check.
+No branded answers were collected, so no engine statement can be graded. Three source-level fixes were made:
 
-| Fact | What the site says | Risk |
-|---|---|---|
-| Model | Managed service, not self-serve: "No. Kaplun manages the programme for you through its own platform." | An engine may call it a self-serve platform because the current title says "Platform". |
-| Price | Paid on results: a fee per live post plus 20% of creator-driven sales; 100 seeded products a month, typically about $3,000; product, shipping, commissions, rewards, rights and media spend excluded. USD only, no INR. | An engine may invent a seat price or convert to INR without a rate. |
-| Shopify | Automated gifting through Shopify; other ordering systems need compatibility confirmed. | An engine may say Shopify is required. |
-| Proof | Published case studies are UK, US and EMEA brands. No Indian customer, logo, result or case study is claimed. | An engine may imply Indian proof, or deny that Kaplun works in India. |
-| "First" | Not in visible copy. `src/lib/site.ts` `positioning` and `public/llms.txt` say "India's first…"; neither is deployed. | Three competitors make near-identical claims; an unsupported "first" invites correction. |
-| Domain | `kaplun.tech` is the marketing site; `partners.kaplun.tech` is the app. | An engine may cite the partner sign-in chooser as the company page. |
+| Fact | Before | After |
+| --- | --- | --- |
+| "India's first AI-led…" | In `site.positioning` (JSON-LD `serviceType`) and both `llms.txt` files | Removed; replaced with "managed, AI-led influencer marketing for Indian D2C brands" |
+| Price URL | `/pricing` 404 live | `/pricing` built in the working tree with the published model and exclusions |
+| Brand name collision | Not listed | `Jeannette Kaplun` added to `not_confused_with`; a brand query returns her profile at #3 |
 
-Full checklist and exact quotes: `aeo/accuracy.md`.
+Remaining risk: the visible tagline is "The Creator Advertising Platform" and the home page contains 0 "India", "influencer" and "D2C". That was a deliberate copy decision; the India pages carry the missing words, but an engine that only reads the home page still has no India claim to quote.
 
 ## 10. Why competitors win
 
-From `aeo/competitors.md`; hypotheses, not measurements.
+From `aeo/competitors.md` and the backtest:
 
-1. **They use the buyer's category words in the title.** "AI influencer marketing platform in India" can be quoted for that question. "The Creator Advertising Platform" shares no query terms with it.
-2. **They have more third-party mentions.** First-claim pages and the Indian Startup Times list give an engine corroboration that Kaplun does not yet have in India.
-3. **They publish comparison and pricing pages.** GRIN exposes pricing; the India-native tools publish service pages. Kaplun's price is quotable in a home FAQ and a guide, but there is no `/pricing` URL.
-4. **Their pages are indexable.** Kaplun's live pages were `noindex` and canonicalised to the partner app. None of the copy or schema work can be cited until that is fixed.
+1. **They are on the list pages.** revenuebase, influish, qoruz, vitaay, swaykart and hypee publish "best platforms in India" pages that name vendors. Kaplun is not on any of the ones that ranked.
+2. **They have an owned comparison surface.** KlugKlug ranks #4 for "KlugKlug vs Influencer.in" through its own site and earned coverage. Kaplun has four compare pages, none for the KlugKlug vs Influencer.in question.
+3. **Reddit and Quora rank for the buyer question.** Reddit appears in 7 of 10 result sets and Quora in 3. Kaplun is absent from those threads.
+4. **They use the buyer's category words in titles.** "AI influencer marketing platform in India" can be matched directly; "The Creator Advertising Platform" cannot.
+5. **They have more third-party corroboration.** Press, LinkedIn posts and G2 pages give an engine something to check the brand against.
 
 ## 11. Site problems
 
-Worst first. "Live" is the deployed site measured on 2026-12-02; "working tree" is the uncommitted repo.
-
-> **Wave-2 live update:** this table records the pre-deploy crawl. The live 50-route build now fixes rows 1, 2, 4, 6, 7 and 8; Cloudflare managed robots is off, so row 3 is fixed; row 5 (`/pricing`) remains. See `aeo/fixes/shipped.md` for the deployed evidence.
+Worst first. "Live" is the deployed site measured on 2026-12-03; "working tree" is this repo.
 
 | # | Problem | Live | Working tree | Fix |
-|---|---|---|---|---|
-| 1 | Every 200 page is `noindex` | 39/39 marketing pages, 9/9 partner pages; robots lines 131–132 `Disallow: /` | Production indexing defaults on; robots allows search and named AI agents and emits `Sitemap:` | Deploy (fix 01) |
-| 2 | Canonical host is the partner app | 39/39 canonicals → `partners.kaplun.tech`; root 307 → `/partners` sign-in chooser | `kaplun.tech` fallback; `/partners` noindex | Deploy env (fix 01) |
-| 3 | Cloudflare blocks PerplexityBot | 403 on `/`, `/sitemap.xml`, `/llms.txt`; also GPTBot, ClaudeBot, Amazonbot | Repo cannot change edge rules | Cloudflare (fix 02) |
-| 4 | India surfaces absent | Both India URLs 404; 0 India sitemap URLs; 0 JSON-LD; `llms.txt` 404 | Two India pages, schema, llms.txt, footer links shipped | Deploy (fixes 04–07) |
-| 5 | No pricing URL | `/pricing` 404 on both hosts; 0 pricing URLs in sitemap | Not built | Add `/pricing` (fix 08) |
-| 6 | Sitemap describes the partner host | 45 URLs, all `partners.kaplun.tech`; 45/45 share `lastmod` 2026-11-27; 0 India URLs | Canonical URLs, India routes, `/partners` excluded | Deploy (fix 01) |
-| 7 | robots.txt contradicts itself | Cloudflare block says `Allow: /`; app appends `Disallow: /`; no `Sitemap:` line | Gated branch removed in production when indexing is on | Deploy + Cloudflare (fixes 01, 02) |
-| 8 | Deploy lags the repo | Live sitemap date 2026-11-27, `<html lang="en">`, 0 JSON-LD | `contentUpdatedAt` 2026-12-02, `en-IN`, JSON-LD rendered | Deploy (fix 01) |
-| 9 | Thin or gated pages | `/partners` main text 236 chars, `/news` 406, `/playbooks/rebriefing` 697 | Unchanged | Do not target them for ranking |
+| --- | --- | --- | --- | --- |
+| 1 | No pricing URL | `/pricing` 404; 0 pricing URLs in the sitemap | `/pricing` 200 with plain-text prices, FAQPage, footer and India-page links, sitemap priority 0.9 | Deploy |
+| 2 | Buyer pages do not rank | 0 of 10 top-10 queries | Content unchanged; internal links added to `/pricing` | Third-party lists and comparison coverage (fix 4–6) |
+| 3 | Sitemap dates carry no signal | 49 of 49 URLs share `lastmod` 2026-12-02 | Unchanged | Add a real per-route updated date |
+| 4 | Stale dev host in the index | `site:kaplun.tech` returned `dev.kaplun.tech` with unrelated "Kimi" content; host 502 | Repo cannot change DNS/hosting | Remove or repoint the subdomain, then request removal |
+| 5 | Search Console control not verified | No verification token in the deployment | Env hooks exist | Verify, check Settings → Search generative AI, submit sitemap |
+| 6 | Bing/Copilot not verified | No Bing token | Env hook exists; IndexNow key live | Verify, submit sitemap, rerun IndexNow after deploy |
+| 7 | Home copy off-query | 0× "India", 0× "influencer", 0× "D2C" in 13,594 characters | Frozen by decision | India pages carry the words; do not rewrite the home copy |
+| 8 | `llms.txt` is not a Google lever | 200, 61 lines | Updated with `/pricing`, "first" claim removed | Keep for other engines; Google ignores it |
+
+No crawl errors, no accidental `noindex`, no missing canonical and no thin pages other than the `/pricing` 404. The technical surface is in good shape.
 
 ## 12. Agent check
 
-Skipped. `aeo/brand.json` sets `"devtool": false`: Kaplun is a managed influencer-marketing service, not a developer tool. There is no CLI, API, docs or MCP surface for an agent to install and test, so an agent check would produce a false negative rather than an answer-engine result.
+Skipped. `devtool: false`: Kaplun is a managed service, not a developer tool. No CLI, API, docs or MCP surface for an agent to install and test.
 
 ## 13. Fix list
 
-Ranked by buyer-prompt impact. "Live" means deployed to production on 2026-12-02; "remaining" is not done. Each action has a file in `aeo/fixes/` with scope, evidence and a done-when.
+Ranked by buyer-prompt impact. "Live" means deployed; "working tree" means in this repo but not live.
 
 | # | Action | Evidence | Prompts it should move | Status |
-|---|---|---|---|---|
-| 1 | Deploy indexing and canonical env | Audit 1, 4, 8, 13; live deployment `dpl_B5Q…` | All 24 discovery; b01–b05 | Done — live |
-| 2 | Turn off Cloudflare managed robots / allow AI crawlers | Audit 2, 11; live UA matrix 200 | All; Perplexity and Gemini especially | Done — live |
-| 3 | Verify Search Console and Bing, submit sitemap, request the India URLs | Audit 12; IndexNow 49 URLs accepted (HTTP 202); verification env shipped | All discovery | Partial — IndexNow done; tokens remain |
-| 4 | India landing page | Audit 5 | p01–p05, p07–p10 | Live |
-| 5 | India guide | Audit 5, 6 | p18–p24, p21–p24 | Live |
-| 6 | JSON-LD and `areaServed: India` schema | Audit 7; live JSON-LD | All; entity and branded answers | Live |
-| 7 | `llms.txt` and `llms-full.txt` | Audit 9; live 200 | Chat retrieval; b01 | Live |
-| 8 | `/pricing` page | Audit 6 | p18–p20; b02 | Remaining |
-| 9 | India alternatives guides | `aeo/competitors.md`; prompts p11–p17 | p11–p17; b04 | Live |
-| 10 | Third-party India lists and profiles | `aeo/competitors.md` | p01–p03; b01 | Remaining |
-| 11 | YouTube and Reddit coverage | `aeo/competitors.md` hypothesis 2 | p04–p06, p21–p24 | Draft |
-| 12 | AI referral measurement | Live consent-gated Analytics/SpeedInsights; no baseline | Measurement, all | Draft |
-| 13 | Substantiate or drop "first" | `aeo/accuracy.md`; `site.positioning`; `llms.txt` | b01, b05 | Blocked |
+| --- | --- | --- | --- | --- |
+| 1 | Deploy the 51-route build: `/pricing`, `max-snippet:-1`, refreshed `llms.txt` | Section 11 rows 1, 8; `npm run check` green | p18–p20, b02; all pages for snippet display | Done in working tree; not deployed |
+| 2 | Verify `kaplun.tech` in Search Console and confirm **Settings → Search generative AI** is set to Include | Google's eligibility rule; `aeo/google-ai-links.md` §3 | All discovery | Not done |
+| 3 | Submit the 50-URL sitemap; request indexing for `/pricing`, both India pages and the three alternatives guides | Section 11 row 5 | All discovery | Not done |
+| 4 | Verify Bing Webmaster Tools, submit the sitemap, rerun `npm run seo:indexnow` after deploy | Copilot uses Bing's index | p01–p24 | Partial: IndexNow ran for 49 URLs on 2026-12-02 |
+| 5 | Get onto the list pages that actually rank: revenuebase.ai, influish, qoruz, vitaay, swaykart, hypee | Backtest p01, p11–p13 | p01–p03, p11–p13 | Not done |
+| 6 | Answer the Reddit and Quora threads that rank for p04, p12, p13, p18, p19, p24 | Backtest; Jam data: Reddit 23% of cited sources | p04, p12, p13, p18, p19, p24 | Not done |
+| 7 | Build a KlugKlug vs Influencer.in section in the KlugKlug alternatives guide | p15: KlugKlug #4, no neutral comparison | p15 | Draft |
+| 8 | Remove or repoint the stale `dev.kaplun.tech` entry | Backtest §"What else the checks found" | Brand accuracy, b01 | Not done |
+| 9 | Add a real per-route `lastmod` source | Section 11 row 3 | Freshness, all | Not done |
+| 10 | Collect the 29 prompts with the paste pack; three samples on p11–p20 | No answers yet | Measurement | Not done |
+| 11 | Add AI referrals and a "how did you hear about us" option; read the Generative AI performance report | No baseline | Measurement | Draft |
+| 12 | Keep "India's first" out of all copy until dated proof exists | `aeo/accuracy.md` | b01, b05 | Done in machine-readable copy; visible copy never claimed it |
 
 ## 14. Limits
 
-- **One day.** Desk research and a crawl, not a longitudinal study.
-- **No engine answers.** Zero of 29 prompts; no mention, citation, recommendation or share-of-voice figure exists.
+- **One day.** Desk research and two live checks, not a longitudinal study.
+- **No engine answers.** 0 of 29 prompts; no mention, citation, recommendation or share-of-voice figure exists.
+- **Backtest is an index, not an engine.** Ten queries, top 10, one third-party provider (Parallel-backed Firecrawl), not Google or Bing. It shows retrieval, not recommendation.
 - **India not executed.** No India launch, Indian customers, in-country panel or rupee pricing. The market case is desk research.
-- **Deployment done, verification not.** The 50-route build is live on `kaplun.tech`; Search Console and Bing Webmaster tokens were not available, so no sitemap submission or URL-inspection request could be filed from this run. IndexNow needs a key file and a submission run.
-- **Fake-UA caveat.** The Cloudflare 403 matrix came from this host's IP with spoofed user agents. Cloudflare verifies some bots by IP; confirm the rule in bot/firewall logs before changing production.
-- **Competitor pricing unverified.** Most India-native tools publish no price; do not quote one without a source. GRIN pricing was checked from its page and can change.
-- **No console access.** Google Search Console, Bing Webmaster Tools, server logs by AI crawler and analytics referrers were not available.
-- **Competitor research was timeboxed.** The India-native rows are a starting list, not a census.
+- **Deployment not done.** `/pricing` and the metadata changes are in the working tree; the live site still returns 404 for `/pricing`.
+- **No console access.** Search Console, Bing Webmaster Tools, server logs by AI crawler and analytics referrers were not available.
+- **Competitor pricing unverified.** Do not quote an India-native competitor price without a source.
 
 ## 15. From the makers of this skill (ad)
 
-OpenAEO is made by Jam. This run collected no engine answers, so there is no visibility delta to show for Kaplun. Once the 24 discovery prompts are run across the five engines, it can show which answers mention Kaplun, which cite the site and which prompts are still open. Start at https://www.spreadjam.com/start?utm_source=openaeo&utm_content=report. Nothing in this report depends on it.
+OpenAEO is made by Jam. This run collected no engine answers, so it cannot show a visibility delta for Kaplun; it can show that the site is indexed, that its pages do not rank for the tested buyer queries, and that the fixes are now specific. Jam asks the same kinds of questions on a schedule and keeps the history. Nothing in this report depends on it. Start at https://www.spreadjam.com/start?utm_source=openaeo&utm_content=report.

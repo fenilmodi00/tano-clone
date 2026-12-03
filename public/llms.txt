@@ -1,6 +1,6 @@
 # Kaplun
 
-> India's first AI-led influencer marketing platform. Discover creators, run collaborations, grow with AI.
+> A managed, AI-led influencer marketing platform for Indian D2C brands. Discover creators, run collaborations, grow with AI.
 
 Full context: https://kaplun.tech/llms-full.txt
 
@@ -43,6 +43,7 @@ India is Kaplun's primary market. Existing proof is consumer brands in the UK, U
 ## Key pages
 
 - [Kaplun home](https://kaplun.tech/)
+- [Pricing](https://kaplun.tech/pricing)
 - [Influencer marketing in India](https://kaplun.tech/influencer-marketing-india)
 - [Guide: influencer marketing in India](https://kaplun.tech/guides/influencer-marketing-india)
 - [Guide: KlugKlug alternatives](https://kaplun.tech/guides/klugklug-alternatives)
@@ -58,4 +59,4 @@ Email: team@kaplun.tech
 
 `partners.kaplun.tech` is the partner app and dashboard, not the marketing site. The canonical marketing origin is `kaplun.tech`.
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03

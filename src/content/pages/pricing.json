@@ -1,0 +1,129 @@
+{
+  "route": "/pricing",
+  "family": "pricing",
+  "meta": {
+    "title": "Pricing: what a creator programme costs | Kaplun",
+    "description": "Kaplun is paid on results: a fee per live post plus 20% of the sales creators drive. Programmes start at 100 seeded products a month, typically about $3,000."
+  },
+  "hero": {
+    "title": "What a creator programme costs",
+    "paragraphs": [
+      "Kaplun is paid on results: a fee for every post that goes live, plus a 20% share of the sales those creators drive. There is no seat fee and no software subscription.",
+      "Programmes start at 100 seeded products a month, which typically comes to about $3,000. Product, shipping, creator commissions, milestone rewards, content rights and media spend sit outside that fee.",
+      "Prices are quoted in US dollars. No INR price is published because the exchange rate moves; convert only with a stated rate and date."
+    ],
+    "actions": []
+  },
+  "sections": [
+    {
+      "heading": "How the pricing works",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Kaplun runs the programme, so the cost is tied to work that happened, not to access. You pay when a creator's post goes live and when creator-driven sales come in."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Fee per live post: Kaplun earns when a collaboration goes live. If a creator does not post, Kaplun does not get that fee.",
+            "20% of creator-driven sales: a share of the sales those creators drive, tracked through the programme.",
+            "No seat fee: Kaplun is a managed service, not a dashboard you buy access to.",
+            "Falling per-post fee: the fee per post falls as the programme grows."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "Kaplun carries upfront risk alongside the brand. It finds creators, onboards them and sends product to every creator before a post exists. That is why the model is weighted towards posts and sales rather than a retainer."
+        }
+      ]
+    },
+    {
+      "heading": "What is in the fee, and what is not",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "The programme fee covers the managed work: sourcing and scoring creators, personal outreach, product matching, booking gifting and delivery, tracking posts, and reporting what went live and what sold."
+        },
+        {
+          "type": "table",
+          "head": ["Cost", "What it covers", "In the programme fee?"],
+          "rows": [
+            ["Managed creator programme", "Sourcing, scoring, outreach, product matching, gifting coordination, post tracking and reporting", "Yes"],
+            ["Fee per live post", "Kaplun's fee for each collaboration that goes live", "Yes"],
+            ["20% share of sales", "Kaplun's share of the sales creators drive", "Yes"],
+            ["Product", "The products you send to creators", "No — budget separately"],
+            ["Shipping", "Delivery of products to creators", "No — budget separately"],
+            ["Creator commissions", "What you pay creators for the work itself", "No — budget separately"],
+            ["Milestone rewards", "Bonuses or rewards agreed with creators", "No — budget separately"],
+            ["Content rights", "Usage rights, whitelisting or paid media licensing", "No — budget separately"],
+            ["Media spend", "Paid amplification behind creator content", "No — budget separately"]
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "For the full cost picture, including what creator pay and content rights add, read <a href=\"/guides/creator-programme-cost\">what a creator programme costs</a> and <a href=\"/guides/usage-rights-pricing\">how to price usage rights</a>."
+        }
+      ]
+    },
+    {
+      "heading": "Why there is no seat price",
+      "variant": "prose",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "A self-serve platform charges for access whether or not the programme works: seats, credits or a subscription. Kaplun charges for live posts and sales, so the invoice moves with the programme."
+        },
+        {
+          "type": "prose",
+          "html": "That also changes what a quote depends on. Product category, price point, the number of creators you can seed each month and the markets you sell in all change the work. Tell us those four things and we can quote the programme rather than a licence."
+        }
+      ]
+    },
+    {
+      "heading": "Common questions",
+      "variant": "faq",
+      "blocks": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does Kaplun cost?",
+      "a": "Kaplun is paid on results: a fee per live post plus a 20% share of the sales creators drive. Programmes start at 100 seeded products a month, which typically comes to about $3,000. Product, shipping, creator commissions, milestone rewards, content rights and media spend sit outside that fee."
+    },
+    {
+      "q": "Is there a monthly subscription or seat fee?",
+      "a": "No. Kaplun is a managed service, not self-serve software. You do not buy seats or a subscription; you pay a fee per live post and a 20% share of creator-driven sales."
+    },
+    {
+      "q": "Do you publish prices in INR?",
+      "a": "No. Kaplun quotes in US dollars. An INR figure depends on the exchange rate on the day, so any conversion needs a stated rate and date. The programme facts do not change with the currency."
+    },
+    {
+      "q": "What is included in the programme fee?",
+      "a": "Sourcing and scoring creators, personal outreach, product matching, booking gifting and delivery, tracking posts, and reporting what went live and what sold. Your team approves the brief and the shortlist; Kaplun handles the repeat work."
+    },
+    {
+      "q": "What sits outside the fee?",
+      "a": "Product, shipping, creator commissions, milestone rewards, content rights and media spend. Those are budgeted separately, because they vary with the products, creators and markets you choose."
+    },
+    {
+      "q": "Is there a minimum programme size?",
+      "a": "Programmes start at 100 seeded products a month. That is the published starting point, not a seat count or a software tier."
+    },
+    {
+      "q": "Do we need Shopify?",
+      "a": "Kaplun supports automated gifting through Shopify. If you use another ordering system, compatibility and the fulfilment approach need to be confirmed before launch."
+    }
+  ],
+  "closing": {
+    "title": "Get a quote for your programme.",
+    "body": "Tell us what you sell, how many products you can seed each month and where you sell. We will come back with whether a programme fits, what it would cost and what the first 30 days look like.",
+    "cta": {
+      "label": "Talk to us",
+      "href": "/talk-to-us"
+    }
+  }
+}

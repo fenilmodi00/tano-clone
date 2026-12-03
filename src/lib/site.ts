@@ -22,7 +22,7 @@ export const site = {
   name: "Kaplun",
   shortName: "Kaplun",
   tagline: "The Creator Advertising Platform",
-  positioning: "India's first AI-led influencer marketing platform",
+  positioning: "Managed, AI-led influencer marketing for Indian D2C brands",
   description:
     "Kaplun is India's AI-led influencer marketing platform. Discover creators, run collaborations and measure what sells, with AI handling sourcing, outreach and reporting.",
   market: "IN",

@@ -17,6 +17,7 @@ export type RouteFamily =
   | "partners"
   | "playbook"
   | "playbooks-index"
+  | "pricing"
   | "use-case"
   | "webinars";
 
@@ -387,6 +388,14 @@ export const ROUTES = [
     title: "Free Seeding → Affiliate Playbook | Kaplun",
     description:
       "How to build a creator programme that pays for itself — from gifting to affiliates to whitelisted ads. Free from Kaplun.",
+  },
+  {
+    path: "/pricing",
+    slug: "pricing",
+    family: "pricing",
+    title: "Pricing: what a creator programme costs | Kaplun",
+    description:
+      "Kaplun is paid on results: a fee per live post plus 20% of the sales creators drive. Programmes start at 100 seeded products a month, typically about $3,000.",
   },
   {
     path: "/privacy-policy",

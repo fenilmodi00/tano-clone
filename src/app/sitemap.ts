@@ -16,17 +16,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       isHome || route.family === "news-index" || route.path.includes("india") || isAlternatives;
 
     const priority =
-      route.path === "/influencer-marketing-india"
+      route.path === "/pricing"
         ? 0.9
-        : route.path === "/guides/influencer-marketing-india"
-          ? 0.8
-          : isAlternatives
-            ? 0.7
-            : isHome
-              ? 1
-              : isHub
-                ? 0.8
-                : 0.6;
+        : route.path === "/influencer-marketing-india"
+          ? 0.9
+          : route.path === "/guides/influencer-marketing-india"
+            ? 0.8
+            : isAlternatives
+              ? 0.7
+              : isHome
+                ? 1
+                : isHub
+                  ? 0.8
+                  : 0.6;
 
     return {
       url: absoluteUrl(route.path),

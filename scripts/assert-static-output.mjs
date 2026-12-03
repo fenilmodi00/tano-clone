@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ROUTES } from "../src/content/routes.ts";
 
-const EXPECTED_ROUTES = 50;
+const EXPECTED_ROUTES = 51;
 const SITEMAP_EXCLUDED = { "/partners": true };
 const routes = ROUTES.map((route) => route.path);
 if (routes.length !== EXPECTED_ROUTES) {
