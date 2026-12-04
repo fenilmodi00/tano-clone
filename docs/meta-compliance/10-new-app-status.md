@@ -33,6 +33,25 @@
 | Deauthorize callback URL       | `https://partners.kaplun.tech/api/meta/deauthorize`                               |
 | Valid OAuth redirect URI       | `https://partners.kaplun.tech/auth/instagram/callback` (remove every other URI)   |
 
+## 2a. Contact-email verification
+
+Cloudflare Email Routing is healthy:
+
+- MX: `route1/2/3.mx.cloudflare.net`
+- Destination `fenilmodi4820@gmail.com`: verified `2026-12-04T13:16Z`
+- `hello@kaplun.tech` and `privacy@kaplun.tech`: enabled forward rules to that Gmail
+- Catch-all: disabled/drop, so only those two addresses are forwarded
+
+Meta still reports `contact_email_verified:false`. A Nightmail test was sent to
+`hello@kaplun.tech`; if it does not arrive, the likely cause is Facebook's strict DMARC being
+broken by forwarding, not a missing rule. The reliable fix is to set the Meta contact email directly
+to `fenilmodi4820@gmail.com` and click **Verify** — no forwarding hop. Keep `hello@kaplun.tech` for
+public contact.
+
+Nightmail's `kaplun.tech` domain has no DMARC record. Adding `_dmarc.kaplun.tech` TXT
+`v=DMARC1; p=none; rua=mailto:hello@kaplun.tech; fo=1` improves Nightmail outbound deliverability;
+it does not affect Meta's inbound verification.
+
 ## 3. Create the Facebook Login for Business configuration (Dashboard)
 
 The page says “No compatible configurations found”. Create one with these exact values:
