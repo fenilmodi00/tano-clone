@@ -414,6 +414,14 @@ export const ROUTES = [
       "Tell us about your brand and your goals, and we’ll show you what a creator programme run by Kaplun could do for you.",
   },
   {
+    path: "/terms",
+    slug: "terms",
+    family: "legal",
+    title: "Terms of Service | Kaplun",
+    description:
+      "The terms that apply when you use Kaplun, including account rules, acceptable use, content ownership, the Instagram connection and liability.",
+  },
+  {
     path: "/use-cases/creative-velocity",
     slug: "use-cases-creative-velocity",
     family: "use-case",

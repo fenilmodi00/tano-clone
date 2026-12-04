@@ -468,7 +468,111 @@ function enhanceCreatorForm(form: HTMLFormElement): Cleanup {
   return cleanup;
 }
 
+/**
+ * Playbook lead gate: one work email, no talk-form fields. It deliberately
+ * does not use `wire-contact-form`, whose validator requires name, company,
+ * spend and the rest, so the gate used to fail every submit with errors that
+ * had nowhere to render.
+ */
+function enhanceGateForm(form: HTMLFormElement): Cleanup {
+  const existing = boundForms.get(form);
+  if (existing) return existing;
+
+  form.dataset.formsBound = "gate";
+  const input = form.querySelector<HTMLInputElement>('input[name="email"]');
+  const status = form.querySelector<HTMLElement>('[role="status"]');
+  const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+  let invalid = false;
+  let sending = false;
+  let sent = false;
+  let timer = 0;
+
+  const setStatus = (text: string, tone: "error" | null = null) => {
+    if (!status) return;
+    status.textContent = text;
+    if (tone === "error") status.dataset.tone = "error";
+    else delete status.dataset.tone;
+  };
+
+  const setInvalid = (on: boolean) => {
+    invalid = on;
+    if (!input) return;
+    if (on) input.setAttribute("aria-invalid", "true");
+    else input.removeAttribute("aria-invalid");
+  };
+
+  const setBusy = (busy: boolean) => {
+    if (!button) return;
+    button.disabled = busy;
+    if (busy) button.setAttribute("data-disabled", "");
+    else button.removeAttribute("data-disabled");
+  };
+
+  const onSubmit = (event: SubmitEvent) => {
+    event.preventDefault();
+    if (sending || sent) return;
+    const email = input?.value.trim() ?? "";
+    if (!isEmail(email)) {
+      setInvalid(true);
+      setStatus(CREATOR_INVALID_EMAIL, "error");
+      input?.focus();
+      return;
+    }
+    setInvalid(false);
+    sending = true;
+    form.setAttribute("aria-busy", "true");
+    setBusy(true);
+    setStatus("Signing you up");
+    timer = window.setTimeout(() => {
+      sending = false;
+      sent = true;
+      form.removeAttribute("aria-busy");
+      form.dataset.state = "sent";
+      if (input) input.disabled = true;
+      setBusy(true);
+      setStatus(CREATOR_SENT_MESSAGE);
+      if (status && !form.querySelector("[data-forms-demo]")) {
+        const note = document.createElement("p");
+        note.className = "wire-forms-demo-note";
+        note.dataset.formsDemo = "";
+        note.textContent = CREATOR_SENT_NOTE;
+        status.insertAdjacentElement("afterend", note);
+      }
+    }, 450);
+  };
+
+  const onInput = () => {
+    if (sent || !invalid) return;
+    setInvalid(false);
+    setStatus("");
+  };
+
+  form.addEventListener("submit", onSubmit);
+  input?.addEventListener("input", onInput);
+
+  const cleanup = () => {
+    if (timer) window.clearTimeout(timer);
+    form.removeEventListener("submit", onSubmit);
+    input?.removeEventListener("input", onInput);
+    if (input) {
+      input.disabled = false;
+      input.removeAttribute("aria-invalid");
+    }
+    form.querySelector("[data-forms-demo]")?.remove();
+    setBusy(false);
+    setStatus("");
+    delete form.dataset.state;
+    form.removeAttribute("aria-busy");
+    delete form.dataset.formsBound;
+    boundForms.delete(form);
+  };
+  boundForms.set(form, cleanup);
+  return cleanup;
+}
+
 function enhanceForm(form: HTMLFormElement): Cleanup | null {
+  // The playbook gate reuses the contact-form layout but not its validator.
+  if (form.classList.contains("hp-gate-form")) return enhanceGateForm(form);
   if (form.classList.contains("wire-contact-form")) return enhanceTalkForm(form);
   if (form.classList.contains("hp-cl-form")) return enhanceCreatorForm(form);
   return null;
@@ -480,7 +584,9 @@ function scanForms(root: ParentNode, track?: (cleanup: Cleanup) => void) {
     if (cleanup) track?.(cleanup);
   };
   if (root instanceof HTMLFormElement) bind(root);
-  for (const form of root.querySelectorAll<HTMLFormElement>(".wire-contact-form, .hp-cl-form")) {
+  for (const form of root.querySelectorAll<HTMLFormElement>(
+    ".wire-contact-form, .hp-cl-form, .hp-gate-form",
+  )) {
     bind(form);
   }
 }
@@ -677,9 +783,13 @@ export function mountForms(): Cleanup {
       if (record.type === "childList") {
         for (const node of Array.from(record.removedNodes)) {
           if (!(node instanceof Element)) continue;
-          const forms = node.matches(".wire-contact-form, .hp-cl-form")
+          const forms = node.matches(".wire-contact-form, .hp-cl-form, .hp-gate-form")
             ? [node as HTMLFormElement]
-            : Array.from(node.querySelectorAll<HTMLFormElement>(".wire-contact-form, .hp-cl-form"));
+            : Array.from(
+                node.querySelectorAll<HTMLFormElement>(
+                  ".wire-contact-form, .hp-cl-form, .hp-gate-form",
+                ),
+              );
           for (const form of forms) {
             const cleanup = boundForms.get(form);
             if (!cleanup) continue;
@@ -690,8 +800,8 @@ export function mountForms(): Cleanup {
         for (const node of Array.from(record.addedNodes)) {
           if (!(node instanceof Element)) continue;
           if (
-            !node.matches(".wire-contact-form, .hp-cl-form, dialog.wire-drawer") &&
-            !node.querySelector(".wire-contact-form, .hp-cl-form")
+            !node.matches(".wire-contact-form, .hp-cl-form, .hp-gate-form, dialog.wire-drawer") &&
+            !node.querySelector(".wire-contact-form, .hp-cl-form, .hp-gate-form")
           ) {
             continue;
           }
@@ -700,7 +810,11 @@ export function mountForms(): Cleanup {
       } else if (record.type === "attributes") {
         const target = record.target;
         if (!(target instanceof Element)) continue;
-        if (target.matches("dialog.wire-drawer, .wire-contact-form, .hp-cl-form, [data-drawer]")) {
+        if (
+          target.matches(
+            "dialog.wire-drawer, .wire-contact-form, .hp-cl-form, .hp-gate-form, [data-drawer]",
+          )
+        ) {
           scanForms(target, (cleanup) => enhanced.add(cleanup));
         }
       }

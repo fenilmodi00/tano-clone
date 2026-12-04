@@ -3531,7 +3531,7 @@ export function CapturedBody() {
               Work with brands that actually fit you. Clear terms, real products, paid on time,
               every time.
             </p>
-            <form className="hp-creator-form" noValidate>
+            <form className="hp-creator-form hp-cl-form" method="post" noValidate>
               <div className="hp-creator-signup">
                 <div className="hp-creator-field">
                   <label className="wire-visually-hidden" htmlFor="_R_bhbpcnjb_">

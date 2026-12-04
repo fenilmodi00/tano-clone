@@ -1,6 +1,6 @@
 # Kaplun — production rebuild
 
-A Next.js 16 rebuild of the Kaplun marketing site: 50 routes, local media, source-faithful layout, motion and interactions. This is a **reference build**, not a deployment of Kaplun and not affiliated with Kaplun Limited. All brand assets and copy belong to their owners; do not publish the clone as Kaplun or use it for impersonation.
+A Next.js 16 production build of the Kaplun marketing site for Kaplun Pvt Limited: 50 routes, local media, source-faithful layout, motion and interactions. All brand assets and copy belong to Kaplun Pvt Limited.
 
 ## Run
 

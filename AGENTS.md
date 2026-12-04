@@ -8,12 +8,12 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-# Kaplun clone — production rebuild
+# Kaplun — production rebuild
 
 ## What this is
 
-A 50-route Next.js 16 rebuild of the Kaplun marketing site: captured copy/assets, source-faithful
-layout, motion and interactions. It is a reference build, not a deployment of Kaplun.
+A 50-route Next.js 16 production build of the Kaplun marketing site for Kaplun Pvt Limited:
+captured copy/assets, source-faithful layout, motion and interactions.
 
 Read `docs/ARCHITECTURE.md` before changing route structure, styling, metadata or motion, and
 `docs/EVIDENCE.md` before touching captures or assets.

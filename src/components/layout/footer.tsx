@@ -153,10 +153,21 @@ export function Footer({ glyphSvg }: { glyphSvg: string }) {
           ))}
         </div>
         <div className="wire-footer-legal">
-          <p className="wire-footer-copyright body-sm">© 2026 Kaplun Limited</p>
+          <p className="wire-footer-copyright body-sm">© 2026 Kaplun Pvt Limited</p>
           <Link className="wire-footer-link body-md" href="/privacy-policy">
             Privacy Policy
           </Link>
+          <Link className="wire-footer-link body-md" href="/terms">
+            Terms
+          </Link>
+          <a
+            className="wire-footer-link body-md"
+            href="https://partners.kaplun.tech/data-deletion"
+            rel="noreferrer noopener"
+            target="_blank"
+          >
+            Data deletion
+          </a>
           <button className="wire-footer-link wire-footer-button" data-consent-open type="button">
             Cookie settings
           </button>

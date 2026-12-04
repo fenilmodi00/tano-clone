@@ -1,0 +1,230 @@
+{
+  "route": "/terms",
+  "family": "legal",
+  "meta": {
+    "title": "Terms of Service | Kaplun",
+    "description": "The terms that apply when you use Kaplun, including account rules, acceptable use, content ownership, the Instagram connection and liability."
+  },
+  "hero": {
+    "title": "Terms of Service",
+    "paragraphs": ["The terms that apply when you use Kaplun.", "Last updated · December 4, 2026"],
+    "actions": []
+  },
+  "sections": [
+    {
+      "variant": "legal",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "These Terms of Service govern your use of Kaplun, a creator marketing platform operated by Kaplun Pvt Limited, 74 Margravine Gardens, London, England, W6 8RJ. By creating an account or using the Service, you agree to these terms."
+        },
+        {
+          "type": "prose",
+          "html": "If you use the Service for a business, you confirm that you have authority to bind that business to these terms."
+        }
+      ]
+    },
+    {
+      "heading": "Who may use the Service",
+      "eyebrow": "Using the service",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "You may use the Service only if you are at least 18 years old and can enter into a binding contract. You must own or operate the Instagram professional account you connect, or have been invited to a workspace by someone who does."
+        }
+      ]
+    },
+    {
+      "heading": "Account and workspace",
+      "eyebrow": "Using the service",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "You must provide accurate account information, keep your sign-in credentials secure and are responsible for activity under your account. A workspace owner controls the workspace, its members and the accounts connected to it. Tell us promptly if you believe your account or workspace has been used without your permission."
+        }
+      ]
+    },
+    {
+      "heading": "Acceptable use",
+      "eyebrow": "Acceptable use & Instagram",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "You must not:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Scrape, crawl or bulk-extract data from the Service or from Meta products, except through features we provide.",
+            "Attempt to access the Service, another workspace or another person's account without authorization, or bypass rate limits or security controls.",
+            "Sell, resell or redistribute Meta data obtained through the Service, except as Meta's terms allow.",
+            "Use the Service to send spam, infringe anyone's rights or publish unlawful or harmful content."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "You must comply with the Meta Platform Terms, the Meta Developer Policies, the Instagram terms and all applicable laws."
+        }
+      ]
+    },
+    {
+      "heading": "Instagram connection and permissions",
+      "eyebrow": "Acceptable use & Instagram",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "When you connect an Instagram professional account, you authorize us through Meta's OAuth flow to access the account information, media, comments, messages and insights covered by the permissions you approve. We use that access only to provide the Service."
+        },
+        {
+          "type": "prose",
+          "html": "You can revoke access in your Instagram or Meta settings, or disconnect the account from the workspace. Revoking access stops new data collection and may disable features that depend on it."
+        },
+        {
+          "type": "prose",
+          "html": "Your relationship with Meta is governed by Meta's terms. We do not control Meta, its products or its APIs, and Meta may change or withdraw access at any time."
+        }
+      ]
+    },
+    {
+      "heading": "Content ownership",
+      "eyebrow": "Content & AI",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "You keep ownership of the content you upload or connect."
+        },
+        {
+          "type": "prose",
+          "html": "You grant us a non-exclusive, worldwide licence to host, store, process, transmit and display that content as needed to provide and improve the Service, and as described in our Privacy Policy. You confirm that you have the rights needed to grant this licence."
+        },
+        {
+          "type": "prose",
+          "html": "We keep all rights in the Service, including its software, design and branding. We may use aggregated or de-identified data to operate and improve the Service, subject to Meta's terms and our Privacy Policy."
+        }
+      ]
+    },
+    {
+      "heading": "AI drafting is a suggestion only",
+      "eyebrow": "Content & AI",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "The Service uses AI to draft captions, replies and other suggestions. Suggestions can be inaccurate, incomplete or unsuitable, and they are not legal, financial or other professional advice."
+        },
+        {
+          "type": "prose",
+          "html": "You are responsible for reviewing and approving anything you publish, and for making sure it meets Meta's rules and the law."
+        }
+      ]
+    },
+    {
+      "heading": "Fees",
+      "eyebrow": "Fees & termination",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "The Service is currently provided without charge. We may introduce or change fees in the future. If we do, we will give reasonable notice before they apply, and you can stop using the Service if you do not accept them."
+        }
+      ]
+    },
+    {
+      "heading": "Suspension and termination",
+      "eyebrow": "Fees & termination",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "We may suspend or end your access if you breach these terms, if your use creates a security or legal risk, or if we are required to by law or by Meta. Where practical, we will explain why."
+        },
+        {
+          "type": "prose",
+          "html": "You may stop using the Service at any time and disconnect your Instagram account."
+        },
+        {
+          "type": "prose",
+          "html": "When these terms end, your right to use the Service ends. Provisions that by their nature should survive — including content ownership, disclaimers, limitation of liability and governing law — continue to apply. We handle data as described in our Privacy Policy."
+        }
+      ]
+    },
+    {
+      "heading": "Disclaimers",
+      "eyebrow": "Legal",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "The Service is provided “as is” and “as available”. To the extent permitted by law, we do not warrant that it will be uninterrupted, error-free or secure, or that it will produce a particular result."
+        },
+        {
+          "type": "prose",
+          "html": "We do not control Instagram, Meta or other third-party services, and we are not responsible for their availability, content or actions."
+        },
+        {
+          "type": "prose",
+          "html": "Nothing in these terms excludes or limits liability that cannot lawfully be excluded or limited."
+        }
+      ]
+    },
+    {
+      "heading": "Limitation of liability",
+      "eyebrow": "Legal",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "To the maximum extent permitted by law, we are not liable for indirect, incidental, special or consequential losses, or for lost profits, revenue, data or goodwill, arising from your use of the Service."
+        },
+        {
+          "type": "prose",
+          "html": "Our total liability for all claims relating to the Service is limited to the amount you paid us for the Service in the twelve months before the claim. Where you have not paid us for the Service, this limitation applies to the fullest extent permitted by law."
+        },
+        {
+          "type": "prose",
+          "html": "If you are a consumer, you keep any mandatory rights you have under the law of your country of residence."
+        }
+      ]
+    },
+    {
+      "heading": "Governing law",
+      "eyebrow": "Legal",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "These terms are governed by the laws of England and Wales. The courts of England and Wales have jurisdiction over disputes relating to these terms or the Service, subject to any mandatory rights you have as a consumer in your country of residence."
+        }
+      ]
+    },
+    {
+      "id": "contact-us",
+      "heading": "Contact us",
+      "eyebrow": "Contact & changes",
+      "variant": "legal",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "Questions about these terms: <a href=\"mailto:hello@kaplun.tech\">hello@kaplun.tech</a>. Questions about privacy or your data: <a href=\"mailto:privacy@kaplun.tech\">privacy@kaplun.tech</a>. You can also write to Kaplun Pvt Limited, 74 Margravine Gardens, London, England, W6 8RJ."
+        }
+      ]
+    },
+    {
+      "heading": "Changes to these terms",
+      "eyebrow": "Contact & changes",
+      "variant": "subsection",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "We may update these terms from time to time. We will publish the new version on this page with a new “Last updated” date and will give reasonable notice of material changes. Continuing to use the Service after the changes take effect means you accept the updated terms."
+        }
+      ]
+    }
+  ]
+}

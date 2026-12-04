@@ -70,7 +70,7 @@ export function PlaybookTemplate({ page }: { page: PlaybookContent }) {
                   </ul>
                 ) : null}
               </div>
-              <form action={page.route} className="wire-contact-form" method="post" noValidate>
+              <form className="wire-contact-form hp-gate-form" method="post" noValidate>
                 <div className="wire-contact-fields">
                   <div className="wire-contact-field" data-span="wide">
                     <label htmlFor={emailId}>Work email address</label>
@@ -79,6 +79,7 @@ export function PlaybookTemplate({ page }: { page: PlaybookContent }) {
                 </div>
                 <Button type="submit">Get free access</Button>
                 <p className="body-sm wire-ink-soft">No spam. Unsubscribe any time.</p>
+                <p className="body-sm wire-ink-soft" role="status" />
               </form>
             </div>
           </div>

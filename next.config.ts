@@ -204,6 +204,9 @@ const nextConfig: NextConfig = {
         destination: "/partners",
         permanent: false,
       },
+      // Meta's app settings still store the older Terms URL; keep it working
+      // until the Dashboard is corrected to /terms.
+      { source: "/terms-of-service", destination: "/terms", permanent: true },
       ...PARTNER_MARKETING_REDIRECTS,
     ];
   },
