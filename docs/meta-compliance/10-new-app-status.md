@@ -4,31 +4,34 @@
 
 ## 1. What MCP already configured
 
-| Item              | State                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| App name          | `Kaplun`                                                                                        |
-| Business owner    | `779235185895147` — linked, `CONFIRMED`                                                         |
-| Use case          | `INSTAGRAM_BUSINESS` only — **no WhatsApp use case**                                            |
-| Instagram webhook | `comments`, `messages`, `messaging_postbacks`, `messaging_seen`                                 |
-| Webhook callback  | `https://partners.kaplun.tech/api/webhooks/instagram`                                           |
-| App Review        | `NO_SUBMISSION`                                                                                 |
-| Worker secrets    | `META_APP_ID`, `META_APP_SECRET`, `INSTAGRAM_APP_ID`, `INSTAGRAM_APP_SECRET` set to the new app |
-| Local env         | `.env.local` / `.dev.vars` updated                                                              |
+| Item              | State                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------- |
+| App name          | `Kaplun`                                                                                                |
+| Business owner    | `779235185895147` — linked, `CONFIRMED`                                                                 |
+| Use case          | `INSTAGRAM_BUSINESS` only — **no WhatsApp use case**                                                    |
+| Instagram webhook | `comments`, `messages`, `messaging_postbacks`, `messaging_seen`                                         |
+| Webhook callback  | `https://partners.kaplun.tech/api/webhooks/instagram`                                                   |
+| App Review        | `NO_SUBMISSION`                                                                                         |
+| Configuration ID  | `1026967059810916` — created in the Dashboard                                                           |
+| Standard Access   | enabled (`tier: BASIC`) for the requested permissions                                                   |
+| Advanced Access   | **Dashboard only** — MCP returns `business_use_model` until the app is set up as a Tech Provider        |
+| Worker secrets    | `META_APP_ID`, `META_APP_SECRET`, `INSTAGRAM_APP_ID`, `INSTAGRAM_APP_SECRET`, `INSTAGRAM_CONFIG_ID` set |
+| Local env         | `.env.local` / `.dev.vars` updated                                                                      |
 
 ## 2. Dashboard-only fields (MCP cannot write)
 
-| Field                          | Value                                                                           |
-| ------------------------------ | ------------------------------------------------------------------------------- |
-| Privacy Policy URL             | `https://kaplun.tech/privacy-policy`                                            |
-| Terms of Service URL           | `https://kaplun.tech/terms`                                                     |
-| Data deletion instructions URL | `https://kaplun.tech/privacy-policy#delete-your-data`                           |
-| App domains                    | `kaplun.tech`, `partners.kaplun.tech`                                           |
-| Category                       | `Business`                                                                      |
-| App icon                       | `/home/boxd/tano-clone/public/icon-1024.png` (1024×1024)                        |
-| Contact email                  | `hello@kaplun.tech` — verify the link Meta sends                                |
-| Authorization callback URL     | `https://partners.kaplun.tech/auth/instagram/callback`                          |
-| Deauthorize callback URL       | `https://partners.kaplun.tech/api/meta/deauthorize`                             |
-| Valid OAuth redirect URI       | `https://partners.kaplun.tech/auth/instagram/callback` (remove every other URI) |
+| Field                          | Value                                                                             |
+| ------------------------------ | --------------------------------------------------------------------------------- |
+| Privacy Policy URL             | `https://kaplun.tech/privacy-policy`                                              |
+| Terms of Service URL           | `https://kaplun.tech/terms`                                                       |
+| Data deletion instructions URL | `https://kaplun.tech/privacy-policy#delete-your-data`                             |
+| App domains                    | `kaplun.tech`, `partners.kaplun.tech`                                             |
+| Category                       | `Business`                                                                        |
+| App icon                       | `/home/boxd/tano-clone/public/icon-1024.png` (1024×1024) — **still null in Meta** |
+| Contact email                  | `hello@kaplun.tech` — **not verified**; click the link Meta sends                 |
+| Authorization callback URL     | `https://partners.kaplun.tech/auth/instagram/callback`                            |
+| Deauthorize callback URL       | `https://partners.kaplun.tech/api/meta/deauthorize`                               |
+| Valid OAuth redirect URI       | `https://partners.kaplun.tech/auth/instagram/callback` (remove every other URI)   |
 
 ## 3. Create the Facebook Login for Business configuration (Dashboard)
 
@@ -59,11 +62,17 @@ The configuration is what turns on Standard Access. After saving it:
 2. Confirm the permissions on the use-case page no longer show “Standard access is not set up”.
 3. Make one successful Graph call per permission with a real Instagram professional test account
    (`api_testing` is currently 0 for every permission).
-4. Use the Meta MCP to add the review permissions (below).
+4. Request Advanced Access in the App Dashboard (MCP cannot; see §4).
 
-## 4. After Standard Access
+## 4. Advanced Access — Dashboard only
 
-Use the Meta MCP to add these to App Review, one at a time:
+Standard Access is on, but the MCP refuses Advanced Access with:
+
+> This app uses this use case only for its own business. Requesting Advanced Access for it can change
+> how the app is set up, which these tools do not do, so request the permission in App Review in the
+> App Dashboard.
+
+So add these in **App Dashboard → App Review → Requests → Edit**:
 
 `instagram_basic`, `instagram_manage_comments`, `instagram_manage_messages`,
 `instagram_manage_insights`, `business_management`, `pages_show_list`,
