@@ -32,6 +32,24 @@ export const metadata: Metadata = {
   publisher: site.name,
   category: "technology",
   alternates: { canonical: "/" },
+  // Stable, unhashed icon URLs. Google caches a site's favicon and re-fetches it
+  // from the URL it already knows, so the files live in `public/` and are named
+  // here: the `app/` file conventions emit `/favicon.ico?favicon.<build-salted
+  // hash>.ico`, which changes on every deploy and leaves the search result on an
+  // older icon.
+  icons: {
+    icon: [
+      {
+        url: "/favicon.ico",
+        sizes: "16x16 32x32 48x48 96x96 144x144 256x256",
+        type: "image/x-icon",
+      },
+      { url: "/icon.svg", sizes: "any", type: "image/svg+xml" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-icon-180.png", sizes: "180x180", type: "image/png" }],
+  },
   other: {
     "geo.region": site.market,
     "geo.placename": site.areaServed,

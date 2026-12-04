@@ -139,7 +139,13 @@ await check("GET /robots.txt", "/robots.txt", [
   { header: "cache-control", includes: ["stale-while-revalidate=86400"] },
 ]);
 
-for (const path of ["/favicon.ico", "/icon.svg"]) {
+for (const path of [
+  "/favicon.ico",
+  "/icon.svg",
+  "/icon-192.png",
+  "/icon-512.png",
+  "/apple-icon-180.png",
+]) {
   await check(`GET ${path}`, path, both(["max-age=604800", "stale-while-revalidate=604800"]));
 }
 

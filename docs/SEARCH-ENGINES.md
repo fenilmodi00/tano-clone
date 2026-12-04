@@ -50,6 +50,42 @@ one token is present, so local and preview builds stay unchanged.
 Indexing requests are hints with a daily quota, not a publishing action. Crawling, indexing and
 ranking are Google's decisions; nothing here guarantees a listing.
 
+### Domain property covers every subdomain
+
+A **Domain** property (`kaplun.tech`, no scheme) includes `www`, `dev` and `partners`, so their
+crawl errors land in the marketing site's Page indexing report. The `dev.kaplun.tech` preview
+tunnel is the one host that can generate them: when the tunnel is offline Cloudflare answers `502`
+on every path and Google files each known URL as "Server error (5xx)".
+
+1. Confirm the host is no longer crawlable: `cloudflare/dev-host-guard/` answers `/robots.txt`
+   with `Disallow: /` and every crawler with `410 Gone`, while the tunnel keeps serving the
+   developer. `partners.kaplun.tech/robots.txt` serves the same policy.
+2. If a preview URL still appears in results after the next crawl, use **Removals** → **New
+   request** → **Temporarily remove URL** → prefix `https://dev.kaplun.tech/`. Removing a URL
+   that already answers `410` or is robots-blocked is normally rejected, so only do this for a
+   result that is still live.
+3. Re-run `npm run verify:indexing`. `dev.kaplun.tech` must not answer `5xx`, and `partners` must
+   answer `noindex` or redirect to the apex.
+4. Page indexing → after the next crawl, **Validate fix**. The 5xx bucket is the only thing
+   blocking that report; the apex has no crawl defect (50/50 sitemap URLs return a direct `200`).
+
+### Favicon in search results
+
+Google caches a site's favicon and re-fetches it from the URL it already knows, on its own
+schedule (days to months). Two things decide which icon it shows:
+
+- **The URL must not change between deploys.** The icons are files in `public/`
+  (`/favicon.ico`, `/icon.svg`, `/icon-192.png`, `/icon-512.png`, `/apple-icon-180.png`) declared by
+  `icons` in `src/app/layout.tsx`. Do not move them back into `src/app/` as `favicon.ico`/`icon.svg`:
+  that convention emits `/favicon.ico?favicon.<build-hash>.ico`, a new URL on every deploy, and
+  Google keeps resolving the previous icon.
+- **The file must be square and large enough.** `/favicon.ico` carries 16, 32, 48, 96, 144 and
+  256 px entries; Google wants at least a multiple of 48 px.
+
+`robots.txt` allows the icons (the preview/partner host rules do not apply to the apex). After a
+deploy, request indexing for `https://kaplun.tech/` in Search Console; the icon itself refreshes on
+Google's timetable, and there is no API to force it.
+
 ## 3. Bing Webmaster Tools and IndexNow
 
 Bing's index feeds Bing search and Copilot, and ChatGPT search has leaned on it, so it is the
@@ -137,6 +173,15 @@ the Cloudflare dashboard; do not edit `robots.ts` to compensate.
 
 ```bash
 BASE=https://kaplun.tech
+
+# Hosts under the domain property (sitemap, robots, preview/partner hosts, canonical origin)
+npm run verify:indexing
+
+# Favicon: stable URLs (no build hash) and Googlebot-Image can fetch them
+curl -sS "$BASE/" | grep -Eo '<link rel="(icon|apple-touch-icon)"[^>]*>'
+for p in /favicon.ico /icon.svg /icon-192.png; do
+  printf '%-16s %s\n' "$p" "$(curl -sS -o /dev/null -w '%{http_code} %{content_type}' -A 'Googlebot-Image/1.0' "$BASE$p")"
+done
 
 # Indexable, self-canonical, verification tags present
 curl -sS "$BASE/" | grep -Eo '<meta name="(robots|google-site-verification)"[^>]*>'

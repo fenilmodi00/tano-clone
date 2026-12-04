@@ -124,5 +124,8 @@ jobs:
       - name: Route smoke
         run: npm run verify:smoke
 
+      - name: Host indexing guard
+        run: npm run verify:indexing -- --origin http://127.0.0.1:3000
+
       - name: Client navigation
         run: npm run verify:client-nav

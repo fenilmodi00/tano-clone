@@ -28,6 +28,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Favicons are served from stable `public/` URLs (`/favicon.ico`, `/icon.svg`, `/icon-192.png`,
+  `/icon-512.png`, `/apple-icon-180.png`) and declared in the root metadata. The
+  `app/favicon.ico`/`app/icon.svg` file conventions emitted `/favicon.ico?favicon.<build-hash>.ico`,
+  a different favicon URL on every deploy, so Google kept resolving an older icon in search
+  results. The ICO now carries 16/32/48/96/144/256 px entries and the web manifest declares real
+  PNG sizes.
 - All internal links use `next/link`; the custom client-navigation interceptor was removed.
 - The content extractor now preserves consecutive `wire-article-quote` blockquotes as typed `quotes` blocks.
 - Captured route bodies are formatted, linted, and hand-maintainable instead of one-line generated files.
@@ -47,6 +53,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Non-canonical hosts under the `kaplun.tech` domain property are permanently noindex: the local
+  preview tunnel `dev.kaplun.tech` now carries the same `X-Robots-Tag: noindex, nofollow` as the
+  partner host. While the tunnel was offline it answered `502` on every path and Google recorded
+  18 "Server error (5xx)" pages for it in the marketing property's Page indexing report.
+- `cloudflare/dev-host-guard` answers `/robots.txt` with `Disallow: /` and crawlers with `410` at
+  the edge for the tunnel hosts, so a stopped local service no longer records `5xx`; the partner
+  host now serves its own `robots.txt` disallow instead of redirecting to the apex allow list.
+- `npm run verify:indexing` gates the host surface: every sitemap URL must be a direct `200`,
+  robots.txt must not disallow the site, and no host under the domain may serve an indexable copy
+  or answer `5xx`. CI runs the local `Host`-header form against `next start`.
 - Client navigation commits every route at the top (`useRouteScrollReset`) instead of inheriting Next's visible-page offset, which could drop a deep-scrolled visitor into the shared footer. The re-introduced document click interceptor and its `data-navigating` footer timers were removed again.
 - The root loading fallback covers the viewport, so the footer can no longer flash into view mid-transition and animate the fixed nav away.
 - Header dropdowns close on item click and on every committed pathname change; they previously survived navigation because the shell persists.

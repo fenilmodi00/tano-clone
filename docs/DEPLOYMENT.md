@@ -1,9 +1,10 @@
 # Deployment
 
-| Surface           | Host                 | Platform               |
-| ----------------- | -------------------- | ---------------------- |
-| Marketing site    | kaplun.tech          | Vercel (GitHub `main`) |
-| Creator dashboard | partners.kaplun.tech | Cloudflare Worker      |
+| Surface           | Host                 | Platform                  |
+| ----------------- | -------------------- | ------------------------- |
+| Marketing site    | kaplun.tech          | Vercel (GitHub `main`)    |
+| Creator dashboard | partners.kaplun.tech | Cloudflare Worker         |
+| Preview tunnel    | dev.kaplun.tech      | Cloudflare Tunnel (local) |
 
 ## Marketing site (Vercel)
 
@@ -74,6 +75,44 @@ add quota traffic.
 Vercel Functions, ISR, Cron, Middleware, Edge Config, KV and Blob are intentionally unused: the
 marketing site has no server-side data, so they would only add cold starts, quotas or another
 store to operate.
+
+## Preview tunnel (dev.kaplun.tech)
+
+`dev.kaplun.tech` is a Cloudflare Tunnel to the developer machine, used for live checks against a
+local build (`npm run verify:remote`). It is **never indexable**, and it must never be left in a
+state where Google crawls it.
+
+`kaplun.tech` is verified in Search Console as a **Domain** property, so every subdomain shares one
+coverage report. A tunnel that is down answers `502` on every path, and each URL Google knows on
+that host becomes a "Server error (5xx)" page under the marketing property. That is exactly what
+the 2026-11-30 crawl recorded: 18 pages of 5xx, all on this host, while all 50 apex URLs returned 200.
+
+Two guards apply:
+
+- `cloudflare/dev-host-guard/` runs on `dev.kaplun.tech/*` and every `p<port>` tunnel hostname.
+  It answers `/robots.txt` with `Disallow: /` and every crawler user agent with `410 Gone`, so a
+  stopped local service can no longer surface as `5xx`; all other requests are proxied to the
+  tunnel. Deploy it after adding or removing a tunnel hostname:
+
+  ```bash
+  npx wrangler@4 deploy --config cloudflare/dev-host-guard/wrangler.jsonc
+  ```
+
+- `next.config.ts` sends `X-Robots-Tag: noindex, nofollow` for the host, alongside the partner
+  host. A tunnel session runs without `VERCEL_ENV=production`, so `site.allowIndexing` is false:
+  every route renders `noindex` metadata and the origin `robots.txt` is `Disallow: /`. Do not set
+  `NEXT_PUBLIC_ALLOW_INDEXING=true` in a tunnel session.
+
+`partners.kaplun.tech/robots.txt` is served by `partner-host-redirects` with `Disallow: /`; the
+marketing paths keep their `308` to the apex, and the dashboard is not a crawl target.
+
+```bash
+npm run verify:indexing                                   # live kaplun.tech and its subdomains
+npm run verify:indexing -- --origin http://127.0.0.1:3000 # Host-header guard on a local server
+```
+
+Both forms exit non-zero if a host under the domain serves an indexable copy of the site, answers
+`5xx`, or if the sitemap lists a URL that is not a direct `200`.
 
 ## Creator dashboard (Cloudflare)
 

@@ -1,0 +1,20 @@
+{
+  "name": "dev-host-guard",
+  "main": "index.js",
+  "compatibility_date": "2026-12-04",
+  // Every hostname in the `omp-dev` tunnel (see ~/.cloudflared/config.yml).
+  // The guard answers crawlers at the edge, so a stopped local service no
+  // longer turns these hosts into 5xx pages in the domain property.
+  "routes": [
+    { "pattern": "dev.kaplun.tech/*", "zone_name": "kaplun.tech" },
+    { "pattern": "p3001.kaplun.tech/*", "zone_name": "kaplun.tech" },
+    { "pattern": "p18789.kaplun.tech/*", "zone_name": "kaplun.tech" },
+    { "pattern": "p4000.kaplun.tech/*", "zone_name": "kaplun.tech" },
+    { "pattern": "p5000.kaplun.tech/*", "zone_name": "kaplun.tech" },
+    { "pattern": "p5173.kaplun.tech/*", "zone_name": "kaplun.tech" },
+    { "pattern": "p5174.kaplun.tech/*", "zone_name": "kaplun.tech" },
+    { "pattern": "p8080.kaplun.tech/*", "zone_name": "kaplun.tech" },
+    { "pattern": "p8085.kaplun.tech/*", "zone_name": "kaplun.tech" },
+    { "pattern": "p5433.kaplun.tech/*", "zone_name": "kaplun.tech" },
+  ],
+}

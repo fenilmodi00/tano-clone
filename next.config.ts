@@ -122,6 +122,14 @@ const edgeAndBrowserCache = (value: string) => [
 const PARTNER_HOST = "partners.kaplun.tech";
 const MARKETING_ORIGIN = "https://kaplun.tech";
 
+/**
+ * The local preview tunnel. It is a public hostname inside the `kaplun.tech`
+ * domain property, so Search Console reports it with the marketing site: when
+ * the tunnel is offline Cloudflare answers 502 on every path and Google records
+ * each known URL as "Server error (5xx)". It must never be indexable.
+ */
+const DEV_HOST = "dev.kaplun.tech";
+
 type PartnerRedirect = {
   source: string;
   destination: string;
@@ -130,6 +138,9 @@ type PartnerRedirect = {
 };
 
 const PARTNER_HOST_MATCH = [{ type: "host" as const, value: PARTNER_HOST }];
+
+/** Hosts that serve this app without being the marketing canonical. */
+const NON_CANONICAL_HOSTS = [PARTNER_HOST, DEV_HOST];
 
 /**
  * The partner subdomain is the login/dashboard surface, never a second copy of
@@ -198,11 +209,15 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
-      {
+      // Every non-canonical host under the domain property is permanently
+      // noindex: the partner app is not a marketing surface, and a preview
+      // tunnel must never enter the index (a dead one shows up as site-wide
+      // 5xx crawl errors).
+      ...NON_CANONICAL_HOSTS.map((host) => ({
         source: "/:path*",
-        has: PARTNER_HOST_MATCH,
+        has: [{ type: "host" as const, value: host }],
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
-      },
+      })),
       {
         source: "/:path*",
         headers: [
@@ -295,10 +310,12 @@ const nextConfig: NextConfig = {
         source,
         headers: edgeAndBrowserCache(METADATA_CACHE),
       })),
-      ...["/favicon.ico", "/icon.svg"].map((source) => ({
-        source,
-        headers: edgeAndBrowserCache(ICON_CACHE),
-      })),
+      ...["/favicon.ico", "/icon.svg", "/icon-192.png", "/icon-512.png", "/apple-icon-180.png"].map(
+        (source) => ({
+          source,
+          headers: edgeAndBrowserCache(ICON_CACHE),
+        }),
+      ),
     ];
   },
 };

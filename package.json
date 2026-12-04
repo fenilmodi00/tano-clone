@@ -42,6 +42,7 @@
     "verify:reload": "node scripts/check-reload-scroll.mjs",
     "verify:nav-tone": "node scripts/check-nav-tone.mjs",
     "verify:cache": "node scripts/check-cache-headers.mjs",
+    "verify:indexing": "node scripts/check-host-indexing.mjs",
     "verify:consent": "node scripts/check-consent.mjs"
   },
   "dependencies": {
