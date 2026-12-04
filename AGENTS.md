@@ -12,8 +12,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## What this is
 
-A 50-route Next.js 16 production build of the Kaplun marketing site for Kaplun Pvt Limited:
-captured copy/assets, source-faithful layout, motion and interactions.
+A 50-route Next.js 16 production build of the Kaplun marketing site for Kaplun, a proprietorship
+of Fenil Kapilbhai Nasariwala (Udyam UDYAM-GJ-04-0097987), registered at 36, N.R. Park, Deesa,
+Banas Kantha, Gujarat 385535, India: captured copy/assets, source-faithful layout, motion and
+interactions.
 
 Read `docs/ARCHITECTURE.md` before changing route structure, styling, metadata or motion, and
 `docs/EVIDENCE.md` before touching captures or assets.

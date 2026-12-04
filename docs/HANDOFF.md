@@ -60,5 +60,7 @@ not mounted, for-creators closing phase).
 
 ## Attribution
 
-Copy, logos, fonts, photography and video remain Kaplun Limited's property. This project is a local
-reverse-engineering reference; do not deploy it as Kaplun or use it for impersonation.
+Copy, logos, fonts, photography and video belong to Kaplun, the business this site represents:
+Kaplun, a proprietorship of Fenil Kapilbhai Nasariwala, Udyam UDYAM-GJ-04-0097987, 36, N.R. Park,
+Deesa, Banas Kantha, Gujarat 385535, India. The captured source in `docs/research/source/` is
+reference evidence for the rebuild.

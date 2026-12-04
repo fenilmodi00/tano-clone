@@ -7,7 +7,7 @@ export function CapturedBody() {
       <RoleHero
         title="Senior Account Manager, Creator Growth"
         department="Client"
-        location="London · In person"
+        location="Deesa, Gujarat · In person"
         employmentType="Full-time"
         openingsLabel="3 openings"
       />
@@ -505,7 +505,7 @@ export function CapturedBody() {
                     Location
                   </dt>
                   <dd className="body-para-md">
-                    Full-time, in person, London, 5 days per week
+                    Full-time, in person, Deesa, Gujarat, 5 days per week
                   </dd>
                 </div>
               </dl>

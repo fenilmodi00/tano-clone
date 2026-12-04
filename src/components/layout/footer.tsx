@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useId, useRef } from "react";
+import { Fragment, useEffect, useId, useRef } from "react";
 import { scrollPageToTop } from "@/hooks/use-route-scroll";
 import { HeroGlow } from "@/components/sections/hero-glow";
+import { company, companyAddressLines } from "@/lib/company";
 
 const COLUMNS = [
   {
@@ -152,8 +153,27 @@ export function Footer({ glyphSvg }: { glyphSvg: string }) {
             </div>
           ))}
         </div>
+        <div className="wire-footer-identity">
+          <p className="wire-footer-identity-line body-sm">
+            {company.legalName} — {company.entityType} of {company.proprietor}
+          </p>
+          <address className="wire-footer-identity-line body-sm">
+            {companyAddressLines.map((line, index) => (
+              <Fragment key={line}>
+                {index > 0 ? <br /> : null}
+                {line}
+              </Fragment>
+            ))}
+          </address>
+          <p className="wire-footer-identity-line body-sm">
+            <a href={`mailto:${company.email}`}>{company.email}</a>
+            <span aria-hidden="true"> · </span>
+            <a href={`tel:${company.phoneE164}`}>{company.phone}</a>
+            <span aria-hidden="true"> · </span>Udyam: {company.udyam}
+          </p>
+        </div>
         <div className="wire-footer-legal">
-          <p className="wire-footer-copyright body-sm">© 2026 Kaplun Pvt Limited</p>
+          <p className="wire-footer-copyright body-sm">© 2026 {company.legalName}</p>
           <Link className="wire-footer-link body-md" href="/privacy-policy">
             Privacy Policy
           </Link>

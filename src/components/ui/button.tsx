@@ -57,6 +57,8 @@ export type ButtonLinkProps = AnchorHTMLAttributes<HTMLAnchorElement> &
   ButtonAppearance & {
     href: string;
     label: ReactNode;
+    /** Bypass the client router. Used by `global-not-found`, which has no app shell. */
+    hard?: boolean;
   };
 
 /** Anchor styled as the source design-system button, routed through next/link. */
@@ -68,18 +70,18 @@ export function ButtonLink({
   material,
   icon,
   className = "button",
+  hard = false,
   ...props
 }: ButtonLinkProps) {
-  return (
-    <Link
-      className={className}
-      href={href}
-      {...appearanceProps({ variant, size, material })}
-      {...props}
-    >
-      <ButtonShell icon={icon}>{label}</ButtonShell>
-    </Link>
-  );
+  const shell = <ButtonShell icon={icon}>{label}</ButtonShell>;
+  const shared = {
+    className,
+    href,
+    ...appearanceProps({ variant, size, material }),
+    ...props,
+  };
+
+  return hard ? <a {...shared}>{shell}</a> : <Link {...shared}>{shell}</Link>;
 }
 
 export type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> &

@@ -78,7 +78,7 @@ function ConsentToggle({
  * "Cookie settings" trigger (or a `consent-open` window event) reopens the
  * preferences view with the stored choice.
  */
-export function ConsentBanner() {
+export function ConsentBanner({ hardLinks = false }: { hardLinks?: boolean } = {}) {
   const [ready, setReady] = useState(false);
   const [visible, setVisible] = useState(false);
   const [phase, setPhase] = useState<Phase>("open");
@@ -236,9 +236,15 @@ export function ConsentBanner() {
           <p className="wire-consent-copy body-sm">
             We use cookies for analytics and to improve our marketing. You can change or withdraw
             your choice at any time. Read our{" "}
-            <Link className="wire-contact-link" href="/privacy-policy">
-              privacy policy
-            </Link>
+            {hardLinks ? (
+              <a className="wire-contact-link" href="/privacy-policy">
+                privacy policy
+              </a>
+            ) : (
+              <Link className="wire-contact-link" href="/privacy-policy">
+                privacy policy
+              </Link>
+            )}
             .
           </p>
           <div className="wire-consent-actions">
@@ -259,9 +265,15 @@ export function ConsentBanner() {
         <>
           <p className="wire-consent-copy body-sm">
             Choose which cookies we may use. Analytics and marketing cookies are optional. Read our{" "}
-            <Link className="wire-contact-link" href="/privacy-policy">
-              privacy policy
-            </Link>
+            {hardLinks ? (
+              <a className="wire-contact-link" href="/privacy-policy">
+                privacy policy
+              </a>
+            ) : (
+              <Link className="wire-contact-link" href="/privacy-policy">
+                privacy policy
+              </Link>
+            )}
             .
           </p>
           <fieldset className="wire-consent-fieldset">

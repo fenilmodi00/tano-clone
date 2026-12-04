@@ -11,6 +11,11 @@ Kaplun is a managed influencer marketing service for consumer brands. Its AI sou
 - **Buyers:** founders and heads of growth or marketing at Indian D2C consumer brands, roughly 10 to 500 people.
 - **Pricing:** a fee per live post plus 20% of the sales creators drive; programmes start at 100 seeded products a month, typically about $3,000.
 - **Contact:** team@kaplun.tech
+- **Registered entity:** Kaplun, a proprietorship of Fenil Kapilbhai Nasariwala
+- **Registered address:** 36, N.R. Park, Deesa, Banas Kantha, Gujarat 385535, India
+- **Udyam registration number:** UDYAM-GJ-04-0097987
+- **Registered email:** fenilmodi4820@gmail.com
+- **Phone:** +91 79846 30511
 - **Canonical marketing origin:** https://kaplun.tech
 - **Partner app:** https://partners.kaplun.tech (the dashboard, not the marketing site)
 

@@ -3,7 +3,7 @@
   "family": "career-role",
   "meta": {
     "title": "Product Engineer | Kaplun Careers | Kaplun",
-    "description": "Product Engineer at Kaplun, in person in central London: own the agent that runs influencer marketing end-to-end, in production, for paying brands."
+    "description": "Product Engineer at Kaplun, in person in Deesa, Gujarat: own the agent that runs influencer marketing end-to-end, in production, for paying brands."
   },
   "hero": {
     "eyebrow": "Engineering",
@@ -24,7 +24,7 @@
               "label": "Department"
             },
             {
-              "value": "Central London · In person",
+              "value": "Deesa, Gujarat · In person",
               "label": "Location"
             },
             {
@@ -163,7 +163,7 @@
           "rows": [
             ["Base", "Up to £150k, depending on experience"],
             ["Equity", "Up to 0.5%"],
-            ["Location", "Full-time, in person, central London"],
+            ["Location", "Full-time, in person, Deesa, Gujarat"],
             ["Benefits", "Health insurance, onsite gym, in-person culture, real startup work-life"]
           ]
         }

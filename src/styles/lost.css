@@ -1,0 +1,89 @@
+/*
+ * 404 sheet, ported from the source `.wire-lost` rules (source stylesheet
+ * `10w_51b_dq6c4.css`). The screen is a standalone full-viewport state: the
+ * source renders no header, footer or spectrum rule on it.
+ */
+
+.wire-lost {
+  isolation: isolate;
+  justify-content: center;
+  align-items: center;
+  gap: var(--unit-12-00);
+  min-height: 100svh;
+  padding: var(--unit-12-00) var(--page-margin);
+  background-color: var(--page-primary);
+  color: var(--text-primary);
+  text-align: center;
+  flex-direction: column;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+/* The clone's mobile announcement offset targets `#main`; the source 404 is
+   outside that layout and keeps its own 48px sheet padding. */
+#main.wire-lost {
+  padding-top: var(--unit-12-00);
+}
+
+.wire-lost-mark {
+  z-index: 1;
+  width: min(26vh, 40vw, 220px);
+  height: auto;
+  margin-block: var(--unit-4-00) 0;
+  cursor: grab;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  display: block;
+  position: relative;
+  overflow: visible;
+}
+
+.wire-lost-mark[data-holding] {
+  cursor: grabbing;
+}
+
+.wire-lost-copy,
+.wire-lost-ways {
+  z-index: 1;
+  position: relative;
+}
+
+.wire-lost-copy {
+  align-items: center;
+  gap: var(--unit-3-00);
+  flex-direction: column;
+  display: flex;
+}
+
+.wire-lost-copy h1 {
+  margin: 0;
+}
+
+.wire-lost-ways {
+  justify-content: center;
+  gap: var(--unit-2-00);
+  flex-wrap: wrap;
+  max-width: 960px;
+  display: flex;
+}
+
+/* The source 404 is outside the chrome: no top rule, nav or footer. The
+   `data-lost` flag is set before the body parses, so the first paint is
+   already light and chrome-free; the `:has` selectors keep client-side
+   navigation into the 404 consistent. */
+html[data-lost] {
+  background-color: #fbf9f5;
+  color-scheme: light;
+}
+
+html[data-lost] .wire-boot-mask,
+html[data-lost] .wire-chrome,
+html[data-lost] .wire-footer,
+html[data-lost] .wire-spectrum-rule,
+.wire:has(.wire-lost) .wire-spectrum-rule:has(+ .wire-chrome),
+body:has(.wire-lost) .wire-chrome,
+body:has(.wire-lost) .wire-footer {
+  display: none;
+}

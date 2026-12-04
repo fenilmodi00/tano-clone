@@ -2,7 +2,7 @@
 
 Status: executing. Source evidence: `docs/research/source/` (44 captured routes, page HTML/JSON, full-page screenshots, section maps, motion/state inventories, asset map). Local app: this repository (Next.js 16 / React 19 / TypeScript strict, ported design-system CSS; no Tailwind or GSAP).
 
-Non-goal: deploy, publish, or represent the clone as Kaplun. Brand assets and copy remain Kaplun Limited's property; this is a local reference rebuild.
+Purpose: the production marketing site for Kaplun, the business it describes — Kaplun, a proprietorship of Fenil Kapilbhai Nasariwala (Udyam UDYAM-GJ-04-0097987). Brand assets and copy belong to Kaplun; `docs/research/source/` is reference evidence for the rebuild, not a third-party claim.
 
 ## 1. Definition of done
 

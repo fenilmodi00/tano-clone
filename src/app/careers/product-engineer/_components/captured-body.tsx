@@ -7,7 +7,7 @@ export function CapturedBody() {
       <RoleHero
         title="Product Engineer"
         department="Engineering"
-        location="Central London · In person"
+        location="Deesa, Gujarat · In person"
         employmentType="Full-time"
         openingsLabel="3 openings"
       />
@@ -323,7 +323,7 @@ export function CapturedBody() {
                     </span>
                     Location
                   </dt>
-                  <dd className="body-para-md">Full-time, in person, central London</dd>
+                  <dd className="body-para-md">Full-time, in person, Deesa, Gujarat</dd>
                 </div>
                 <div className="hp-rp-row">
                   <dt className="body-mono-sm">

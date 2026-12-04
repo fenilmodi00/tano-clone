@@ -7,6 +7,13 @@
 (Unified Login, Instagram Login, Facebook Login for Business), permissions, webhooks, data deletion,
 and the product's current implementation.
 
+> **Update 2026-12-04 (business identity):** the entity is **Kaplun**, a proprietorship of
+> **Fenil Kapilbhai Nasariwala**, Udyam **UDYAM-GJ-04-0097987**, 36, N.R. Park, Deesa, Banas Kantha,
+> Gujarat 385535, India. The repository no longer describes itself as a reference build, and the
+> legal pages, footer, Organization JSON-LD, contact page and `llms` files publish this identity.
+> Findings below that assume "Kaplun Limited", the London address or a provenance mismatch are
+> superseded by `11-business-identity.md`.
+
 ---
 
 ## 0. How to read this document

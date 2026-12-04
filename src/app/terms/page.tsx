@@ -2,6 +2,7 @@ import pageData from "@/content/pages/terms.json";
 import { PageShell } from "@/components/page-shell";
 import { LegalHero, LegalLayout, LegalRail } from "@/components/sections/legal-shell";
 import { buildPageMetadata } from "@/lib/metadata";
+import { company, companyAddress, companyLegalDescription } from "@/lib/company";
 
 export const metadata = buildPageMetadata(pageData);
 
@@ -33,8 +34,8 @@ export default function Page() {
           <div className="wire-legal-intro">
             <p className="body-para-lg wire-ink-soft">
               These Terms of Service govern your use of Kaplun, a creator marketing platform
-              operated by Kaplun Pvt Limited, 74 Margravine Gardens, London, England, W6 8RJ. By
-              creating an account or using the Service, you agree to these terms.
+              operated by {companyLegalDescription}. By creating an account or using the Service,
+              you agree to these terms.
             </p>
             <p className="body-para-lg wire-ink-soft">
               If you use the Service for a business, you confirm that you have authority to bind
@@ -223,10 +224,9 @@ export default function Page() {
               <div className="wire-legal-clause">
                 <h3 className="heading-sm">Governing law</h3>
                 <p className="body-para-md wire-ink-soft">
-                  These terms are governed by the laws of England and Wales. The courts of England
-                  and Wales have jurisdiction over disputes relating to these terms or the Service,
-                  subject to any mandatory rights you have as a consumer in your country of
-                  residence.
+                  These terms are governed by the laws of India. The courts of Gujarat, India have
+                  jurisdiction over disputes relating to these terms or the Service, subject to any
+                  mandatory rights you have as a consumer in your country of residence.
                 </p>
               </div>
             </div>
@@ -252,8 +252,15 @@ export default function Page() {
                   .
                 </p>
                 <p className="body-para-md wire-ink-soft">
-                  You can also write to Kaplun Pvt Limited, 74 Margravine Gardens, London, England,
-                  W6 8RJ.
+                  You can also write to {company.legalName}, {companyAddress}, email{" "}
+                  <a className="wire-contact-link" href={`mailto:${company.email}`}>
+                    {company.email}
+                  </a>{" "}
+                  or call{" "}
+                  <a className="wire-contact-link" href={`tel:${company.phoneE164}`}>
+                    {company.phone}
+                  </a>
+                  . Our Udyam registration number is {company.udyam}.
                 </p>
               </div>
               <div className="wire-legal-clause">

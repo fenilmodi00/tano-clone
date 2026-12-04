@@ -56,3 +56,34 @@ html.lenis body {
   display: block;
   overflow: visible;
 }
+
+/* Registered business identity block in the footer. Static markup, but the
+ * class is not in the purged vendor sheet, so it lives here. */
+.wire-footer-identity {
+  display: flex;
+  flex-direction: column;
+  gap: var(--unit-1-00);
+  width: 100%;
+  padding-top: var(--unit-4-00);
+  color: var(--text-secondary);
+  font-family: var(--typeface-mono);
+  font-weight: var(--weight-mono);
+  font-size: 11px;
+  line-height: var(--leading-mono);
+  letter-spacing: var(--tracking-mono);
+}
+.wire-footer-identity-line {
+  margin: 0;
+}
+.wire-footer-identity address {
+  font-style: normal;
+}
+.wire-footer-identity a {
+  color: inherit;
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .wire-footer-identity a:hover {
+    color: var(--text-primary);
+  }
+}

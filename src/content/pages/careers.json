@@ -3,13 +3,13 @@
   "family": "careers-index",
   "meta": {
     "title": "Careers at Kaplun: engineering and creator growth roles | Kaplun",
-    "description": "Join Kaplun. We build AI agents that run influencer marketing end-to-end for global consumer brands. See open engineering and creator roles in London."
+    "description": "Join Kaplun. We build AI agents that run influencer marketing end-to-end for global consumer brands. See open engineering and creator roles in Deesa, Gujarat."
   },
   "hero": {
     "eyebrow": "Join the team",
     "title": "Careers at Kaplun",
     "paragraphs": [
-      "Kaplun is an AI-native influencer marketing company. We pair human experts with AI agents to run influencer and affiliate campaigns for consumer brands end-to-end. We're a small, fast-growing team in London, working with brands like Hello Fresh, Bloom & Wild and Unilever. We're hiring across engineering and client growth."
+      "Kaplun is an AI-native influencer marketing company. We pair human experts with AI agents to run influencer and affiliate campaigns for consumer brands end-to-end. We're a small, fast-growing team in Deesa, Gujarat, working with brands like Hello Fresh, Bloom & Wild and Unilever. We're hiring across engineering and client growth."
     ],
     "actions": [
       {
@@ -32,19 +32,19 @@
               "title": "Product Engineer",
               "body": "Own the agent that runs influencer marketing end-to-end, in production, for paying brands.",
               "href": "/careers/product-engineer",
-              "meta": "3 openings · Engineering · Central London · In person · Full-time"
+              "meta": "3 openings · Engineering · Deesa, Gujarat · In person · Full-time"
             },
             {
               "title": "Product Security Engineer",
               "body": "Our agents talk to tens of thousands of people and spend live brand budgets, with no person in the loop. Own the security of all of it.",
               "href": "/careers/product-security-engineer",
-              "meta": "Engineering · Central London · In person · Full-time"
+              "meta": "Engineering · Deesa, Gujarat · In person · Full-time"
             },
             {
               "title": "Senior Account Manager, Creator Growth",
               "body": "Own a portfolio of creator programmes as growth channels in their own right: part strategist, part operator, part account manager, with agentic AI doing the work that used to need a team.",
               "href": "/careers/senior-account-manager",
-              "meta": "3 openings · Client · London · In person · Full-time"
+              "meta": "3 openings · Client · Deesa, Gujarat · In person · Full-time"
             }
           ]
         }
@@ -57,7 +57,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "A small team in London that ships fast and gets out of the building now and then. Here we are on our last company offsite in Italy."
+          "html": "A small team in Deesa, Gujarat that ships fast and gets out of the building now and then. Here we are on our last company offsite in Italy."
         },
         {
           "type": "media",

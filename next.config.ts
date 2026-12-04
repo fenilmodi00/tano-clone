@@ -184,6 +184,9 @@ const PARTNER_MARKETING_REDIRECTS: PartnerRedirect[] = [
 ];
 
 const nextConfig: NextConfig = {
+  experimental: {
+    globalNotFound: true,
+  },
   // Docker self-hosting opts into standalone output; Vercel keeps the normal
   // Next.js build output.
   output: process.env.NEXT_OUTPUT === "standalone" ? "standalone" : undefined,

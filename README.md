@@ -1,6 +1,6 @@
 # Kaplun — production rebuild
 
-A Next.js 16 production build of the Kaplun marketing site for Kaplun Pvt Limited: 50 routes, local media, source-faithful layout, motion and interactions. All brand assets and copy belong to Kaplun Pvt Limited.
+A Next.js 16 production build of the Kaplun marketing site for Kaplun, a proprietorship of Fenil Kapilbhai Nasariwala (Udyam UDYAM-GJ-04-0097987), registered at 36, N.R. Park, Deesa, Banas Kantha, Gujarat 385535, India: 50 routes, local media, source-faithful layout, motion and interactions. All brand assets and copy belong to Kaplun.
 
 ## Run
 

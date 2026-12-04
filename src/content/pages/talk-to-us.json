@@ -7,7 +7,9 @@
   },
   "hero": {
     "title": "Tell us about your brand, and we’ll tell you how we can help.",
-    "paragraphs": ["Want to reach out by email? Find us at team@kaplun.tech"],
+    "paragraphs": [
+      "Want to reach out by email? Find us at team@kaplun.tech or call +91 79846 30511."
+    ],
     "actions": [],
     "media": "/sites/kaplun/images/talk-to-us-glass.jpg"
   },
@@ -18,7 +20,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Want to reach out by email? Find us at <a href=\"mailto:team@kaplun.tech\">team@kaplun.tech</a>"
+          "html": "Want to reach out by email? Find us at <a href=\"mailto:team@kaplun.tech\">team@kaplun.tech</a> or call <a href=\"tel:+917984630511\">+91 79846 30511</a>. Kaplun is a proprietorship of Fenil Kapilbhai Nasariwala, 36, N.R. Park, Deesa, Banas Kantha, Gujarat 385535, India. Udyam registration number: UDYAM-GJ-04-0097987."
         }
       ]
     }

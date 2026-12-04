@@ -54,9 +54,9 @@
             "Account — A unique account created for You to access our Service or parts of our Service.",
             "Affiliate — An entity that controls, is controlled by or is under common control with a party, where \"control\" means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.",
             "Application — Refers to Kaplun, the software program provided by the Company.",
-            "Company — Kaplun Pvt Limited, 74 Margravine Gardens, London, England, W6 8RJ.",
+            "Company — Kaplun, a proprietorship of Fenil Kapilbhai Nasariwala, 36, N.R. Park, Deesa, Banas Kantha, Gujarat 385535, India (Udyam Registration No. UDYAM-GJ-04-0097987).",
             "Cookies — Small files placed on Your computer, mobile device or any other device by a website, containing details of Your browsing history on that website among its many uses.",
-            "Country — United Kingdom.",
+            "Country — India.",
             "Device — Any device that can access the Service such as a computer, a cellphone or a digital tablet.",
             "Instagram Connection — The workspace-scoped authorisation that lets the Service read and act on one Instagram professional account through Meta's Instagram API.",
             "Personal Data — Any information that relates to an identified or identifiable individual.",
@@ -374,7 +374,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "If You are in the United Kingdom or the European Economic Area, we rely on:"
+          "html": "If You are in India, we process Personal Data on the basis of Your consent and the legitimate uses permitted by the Digital Personal Data Protection Act, 2023. If You are in the United Kingdom or the European Economic Area, we rely on:"
         },
         {
           "type": "list",
@@ -461,7 +461,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "Your information may be transferred to and processed in computers located outside your jurisdiction. Where we transfer Personal Data outside the United Kingdom or European Economic Area, including to Our hosting and infrastructure providers and to Meta, we rely on appropriate safeguards such as the UK International Data Transfer Addendum or the EU Standard Contractual Clauses."
+          "html": "Your information may be transferred to and processed in computers located outside your jurisdiction. We are established in India, and Our hosting and infrastructure providers, Meta and Our other service providers process data in other countries. Where we transfer Personal Data from the United Kingdom or the European Economic Area, including to India, we rely on appropriate safeguards such as the UK International Data Transfer Addendum or the EU Standard Contractual Clauses. Transfers of Personal Data out of India are handled as the Digital Personal Data Protection Act, 2023 and its rules require."
         }
       ]
     },
@@ -516,7 +516,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "If You have any questions about this Privacy Policy or wish to exercise Your rights, email <a href=\"mailto:privacy@kaplun.tech\">privacy@kaplun.tech</a> or write to Kaplun Pvt Limited, 74 Margravine Gardens, London, England, W6 8RJ."
+          "html": "If You have any questions about this Privacy Policy or wish to exercise Your rights, email <a href=\"mailto:privacy@kaplun.tech\">privacy@kaplun.tech</a> or write to Kaplun, 36, N.R. Park, Deesa, Banas Kantha, Gujarat 385535, India. You can also reach Us at <a href=\"mailto:fenilmodi4820@gmail.com\">fenilmodi4820@gmail.com</a> or <a href=\"tel:+917984630511\">+91 79846 30511</a>. Our Udyam registration number is UDYAM-GJ-04-0097987."
         }
       ]
     }

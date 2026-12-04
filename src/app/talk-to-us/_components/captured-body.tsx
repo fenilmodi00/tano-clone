@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link";
+import { company, companyAddress } from "@/lib/company";
 
 /* Generated from the captured Kaplun SSR markup. Edit with care: styles live in src/styles/design-system.css. */
 export function CapturedBody() {
@@ -42,6 +43,18 @@ export function CapturedBody() {
                 <a className="wire-contact-link" href="mailto:team@kaplun.tech">
                   team@kaplun.tech
                 </a>
+                . Or call{" "}
+                <a className="wire-contact-link" href={`tel:${company.phoneE164}`}>
+                  {company.phone}
+                </a>
+                .
+              </p>
+              <p className="body-md wire-ink-soft">
+                {company.legalName} — {company.entityType} of {company.proprietor}
+                <br />
+                {companyAddress}
+                <br />
+                Udyam {company.udyam}
               </p>
             </div>
             <form className="wire-contact-form" id="_R_2klubpcnjb_-form" noValidate>

@@ -1,5 +1,6 @@
 
 import { LegalHero, LegalLayout, LegalRail } from "@/components/sections/legal-shell";
+import { company, companyAddress, companyLegalDescription } from "@/lib/company";
 
 const COOKIE_ROWS = [
   {
@@ -297,13 +298,13 @@ export function CapturedBody() {
                 <li>
                   Application — Refers to Kaplun, the software program provided by the Company.
                 </li>
-                <li>Company — Kaplun Pvt Limited, 74 Margravine Gardens, London, England, W6 8RJ.</li>
+                <li>Company — {companyLegalDescription}.</li>
                 <li>
                   Cookies — Small files placed on Your computer, mobile device or any other device
                   by a website, containing details of Your browsing history on that website among
                   its many uses.
                 </li>
-                <li>Country — United Kingdom.</li>
+                <li>Country — India.</li>
                 <li>
                   Device — Any device that can access the Service such as a computer, a cellphone or
                   a digital tablet.
@@ -709,6 +710,10 @@ export function CapturedBody() {
           <div className="wire-legal-clauses">
             <div className="wire-legal-clause">
               <p className="body-para-md wire-ink-soft">
+                If You are in India, we process Personal Data on the basis of Your consent and the
+                legitimate uses permitted by the Digital Personal Data Protection Act, 2023.
+              </p>
+              <p className="body-para-md wire-ink-soft">
                 If You are in the United Kingdom or the European Economic Area, we rely on:
               </p>
               <ul className="wire-legal-list body-para-md wire-ink-soft">
@@ -839,10 +844,13 @@ export function CapturedBody() {
               <h3 className="heading-sm">Transfer of your personal data</h3>
               <p className="body-para-md wire-ink-soft">
                 Your information may be transferred to and processed in computers located outside
-                your jurisdiction. Where we transfer Personal Data outside the United Kingdom or
-                European Economic Area, including to Our hosting and infrastructure providers and to
-                Meta, we rely on appropriate safeguards such as the UK International Data Transfer
-                Addendum or the EU Standard Contractual Clauses.
+                your jurisdiction. We are established in India, and Our hosting and infrastructure
+                providers, Meta and Our other service providers process data in other countries.
+                Where we transfer Personal Data from the United Kingdom or the European Economic
+                Area, including to India, we rely on appropriate safeguards such as the UK
+                International Data Transfer Addendum or the EU Standard Contractual Clauses.
+                Transfers of Personal Data out of India are handled as the Digital Personal Data
+                Protection Act, 2023 and its rules require.
               </p>
             </div>
             <div className="wire-legal-clause">
@@ -887,7 +895,15 @@ export function CapturedBody() {
                 <a className="wire-contact-link" href="mailto:privacy@kaplun.tech">
                   privacy@kaplun.tech
                 </a>{" "}
-                or write to Kaplun Pvt Limited, 74 Margravine Gardens, London, England, W6 8RJ.
+                or write to {company.legalName}, {companyAddress}. You can also reach Us at{" "}
+                <a className="wire-contact-link" href={`mailto:${company.email}`}>
+                  {company.email}
+                </a>{" "}
+                or{" "}
+                <a className="wire-contact-link" href={`tel:${company.phoneE164}`}>
+                  {company.phone}
+                </a>
+                . Our Udyam registration number is {company.udyam}.
               </p>
             </div>
           </div>

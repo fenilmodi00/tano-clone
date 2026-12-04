@@ -1,3 +1,4 @@
+import { company } from "./company";
 import { absoluteUrl, site } from "./site";
 
 /** Schema.org FAQ entry as stored in the page JSON. */
@@ -16,17 +17,43 @@ const organization: JsonLdObject = {
   "@type": "Organization",
   "@id": organizationId,
   name: site.name,
+  legalName: company.legalName,
   url: site.url,
   description: site.description,
   areaServed: site.areaServed,
   logo: `${site.url}/icon.svg`,
   image: `${site.url}/opengraph-image`,
-  contactPoint: {
-    "@type": "ContactPoint",
-    contactType: "sales",
-    email: "team@kaplun.tech",
-    areaServed: site.areaServed,
+  email: company.email,
+  telephone: company.phoneE164,
+  foundingDate: company.incorporatedOn,
+  founder: { "@type": "Person", name: company.proprietor },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: company.address.street,
+    addressLocality: company.address.locality,
+    addressRegion: company.address.region,
+    postalCode: company.address.postalCode,
+    addressCountry: company.address.countryCode,
   },
+  identifier: {
+    "@type": "PropertyValue",
+    propertyID: "Udyam Registration Number",
+    value: company.udyam,
+  },
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: company.supportEmail,
+      areaServed: site.areaServed,
+    },
+    {
+      "@type": "ContactPoint",
+      contactType: "privacy",
+      email: company.privacyEmail,
+      areaServed: site.areaServed,
+    },
+  ],
 };
 
 const website: JsonLdObject = {

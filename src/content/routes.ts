@@ -44,7 +44,7 @@ export const ROUTES = [
     family: "careers-index",
     title: "Careers at Kaplun: engineering and creator growth roles | Kaplun",
     description:
-      "Join Kaplun. We build AI agents that run influencer marketing end-to-end for global consumer brands. See open engineering and creator roles in London.",
+      "Join Kaplun. We build AI agents that run influencer marketing end-to-end for global consumer brands. See open engineering and creator roles in Deesa, Gujarat.",
   },
   {
     path: "/careers/product-engineer",
@@ -52,7 +52,7 @@ export const ROUTES = [
     family: "career-role",
     title: "Product Engineer | Kaplun Careers | Kaplun",
     description:
-      "Product Engineer at Kaplun, in person in central London: own the agent that runs influencer marketing end-to-end, in production, for paying brands.",
+      "Product Engineer at Kaplun, in person in Deesa, Gujarat: own the agent that runs influencer marketing end-to-end, in production, for paying brands.",
   },
   {
     path: "/careers/product-security-engineer",
@@ -60,7 +60,7 @@ export const ROUTES = [
     family: "career-role",
     title: "Product Security Engineer | Kaplun Careers | Kaplun",
     description:
-      "Product Security Engineer at Kaplun, in person in central London: own security for agents that talk to tens of thousands of people and spend live brand budgets.",
+      "Product Security Engineer at Kaplun, in person in Deesa, Gujarat: own security for agents that talk to tens of thousands of people and spend live brand budgets.",
   },
   {
     path: "/careers/senior-account-manager",

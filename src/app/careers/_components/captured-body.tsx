@@ -24,7 +24,7 @@ export function CapturedBody() {
             <p className="hp-uc-hero-sub body-para-md">
               Kaplun is an AI-native influencer marketing company. We pair human experts with AI
               agents to run influencer and affiliate campaigns for consumer brands end-to-end. We're
-              a small, fast-growing team in London, working with brands like Hello Fresh, Bloom
+              a small, fast-growing team in Deesa, Gujarat, working with brands like Hello Fresh, Bloom
               &amp; Wild and Unilever. We're hiring across engineering and client growth.
             </p>
             <div className="hp-uc-hero-actions">
@@ -91,7 +91,7 @@ export function CapturedBody() {
               summary="Own the agent that runs influencer marketing end-to-end, in production, for paying brands."
               openingsLabel="3 openings"
               department="Engineering"
-              location="Central London · In person"
+              location="Deesa, Gujarat · In person"
               employmentType="Full-time"
               delayMs={0}
             />
@@ -100,7 +100,7 @@ export function CapturedBody() {
               title="Product Security Engineer"
               summary="Our agents talk to tens of thousands of people and spend live brand budgets, with no person in the loop. Own the security of all of it."
               department="Engineering"
-              location="Central London · In person"
+              location="Deesa, Gujarat · In person"
               employmentType="Full-time"
               delayMs={80}
             />
@@ -110,7 +110,7 @@ export function CapturedBody() {
               summary="Own a portfolio of creator programmes as growth channels in their own right: part strategist, part operator, part account manager, with agentic AI doing the work that used to need a team."
               openingsLabel="3 openings"
               department="Client"
-              location="London · In person"
+              location="Deesa, Gujarat · In person"
               employmentType="Full-time"
               delayMs={160}
             />
@@ -130,7 +130,7 @@ export function CapturedBody() {
             <BandHeading
               align="centre"
               titleId="team-photos-title"
-              subtitle="A small team in London that ships fast and gets out of the building now and then. Here we are on our last company offsite in Italy."
+              subtitle="A small team in Deesa, Gujarat that ships fast and gets out of the building now and then. Here we are on our last company offsite in Italy."
             >
               <span className="hp-title-words">We work hard, together.</span>
             </BandHeading>

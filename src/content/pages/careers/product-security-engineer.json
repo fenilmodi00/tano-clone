@@ -3,7 +3,7 @@
   "family": "career-role",
   "meta": {
     "title": "Product Security Engineer | Kaplun Careers | Kaplun",
-    "description": "Product Security Engineer at Kaplun, in person in central London: own security for agents that talk to tens of thousands of people and spend live brand budgets."
+    "description": "Product Security Engineer at Kaplun, in person in Deesa, Gujarat: own security for agents that talk to tens of thousands of people and spend live brand budgets."
   },
   "hero": {
     "eyebrow": "Engineering",
@@ -24,7 +24,7 @@
               "label": "Department"
             },
             {
-              "value": "Central London · In person",
+              "value": "Deesa, Gujarat · In person",
               "label": "Location"
             },
             {
@@ -220,7 +220,7 @@
           "rows": [
             ["Base", "Up to £150k, depending on experience"],
             ["Equity", "Share options"],
-            ["Location", "Full-time, in person, central London"],
+            ["Location", "Full-time, in person, Deesa, Gujarat"],
             ["Benefits", "Health insurance, onsite gym, in-person culture, real startup work-life"]
           ]
         }
