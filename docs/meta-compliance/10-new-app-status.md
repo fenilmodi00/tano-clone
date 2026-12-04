@@ -117,3 +117,36 @@ Then:
 `09-app-review-cleanup.md` still contains the paste-ready use-case text, reviewer steps, permission
 justifications and screencast shot list. The new app starts clean, so the removal lists in §2 of that
 file apply to the old app only; do not add those permissions to the new one.
+
+## 6. Live integration test — 2026-12-04
+
+| Check                                      | Result                                                                                                               |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| OAuth dialog                               | `302` to `business.facebook.com/dialog/oauth`; final page is the business login, no `URL Blocked` / `App Not Active` |
+| Webhook GET challenge                      | `200` with the exact challenge                                                                                       |
+| Webhook wrong verify token                 | `403`                                                                                                                |
+| Webhook invalid signature                  | `401`                                                                                                                |
+| Webhook valid signature, unknown account   | `200` (accepted so Meta stops retrying)                                                                              |
+| Webhook valid signature, malformed JSON    | `400`                                                                                                                |
+| Worker `/health`                           | `200`, database up, queue empty                                                                                      |
+| Deauthorize without `signed_request`       | `400`                                                                                                                |
+| Deletion status unknown id                 | `404`                                                                                                                |
+| `POST /api/instagram/connect` without CSRF | `403`                                                                                                                |
+| Worker tests                               | 831 passed                                                                                                           |
+| SPA tests                                  | 130 passed                                                                                                           |
+| Playwright E2E                             | 15 passed                                                                                                            |
+| Typecheck / build / lint / format          | pass; lint 0 errors, 5 pre-existing warnings                                                                         |
+
+### Remaining Meta-side blockers
+
+1. `instagram_manage_insights` is **not** in the Login configuration (`standard_access:false`,
+   `tier:NONE`). Add it to the configuration and save.
+2. App-level **Valid OAuth Redirect URIs** is still `null`. Set
+   `https://partners.kaplun.tech/auth/instagram/callback`; the configuration redirect alone may fail
+   at the final redirect.
+3. App Review `requested_privileges` is `null`. Add the seven permissions in
+   **App Review → Requests → Edit** (MCP refuses with `business_use_model`).
+4. **Business verification** is false for `779235185895147`.
+5. API testing is `0` calls for every permission; connect a real Instagram professional account.
+6. Contact email `fenilmodi4820@gmail.com` is still `verified:false`; there is no Verify button in
+   the current Basic Settings UI, so leave it unless App Review asks.
