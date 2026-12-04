@@ -1,7 +1,7 @@
 # 09 — Meta App Review cleanup and submission sheet
 
 **Date:** 2026-12-04. **Source:** live Meta DevTools MCP (`devtools_app`, `devtools_app_review`,
-`devtools_app_use_cases`, `devtools_webhook_list`), app `1416265590556319`. Not legal advice.
+`devtools_app_use_cases`, `devtools_webhook_list`), app `1003932205644285`. The removal lists in §2 document the old app `1416265590556319`; the new app is already clean. Not legal advice.
 
 ## 1. What MCP confirms today
 
