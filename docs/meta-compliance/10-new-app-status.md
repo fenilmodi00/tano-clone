@@ -150,3 +150,35 @@ file apply to the old app only; do not add those permissions to the new one.
 5. API testing is `0` calls for every permission; connect a real Instagram professional account.
 6. Contact email `fenilmodi4820@gmail.com` is still `verified:false`; there is no Verify button in
    the current Basic Settings UI, so leave it unless App Review asks.
+
+## 7. Console audit — 2026-12-04
+
+### Present and correct
+
+- App name `Kaplun`, category `Business`, base domains `kaplun.tech` + `partners.kaplun.tech`
+- Privacy, Terms, data-deletion URLs, icon, DPO record (`privacy@kaplun.tech`)
+- Business owner `779235185895147` linked; use case `INSTAGRAM_BUSINESS` only
+- Webhook: four fields, enabled, `include_values:true`
+- Advanced: deauthorize callback and OAuth redirect URI set
+- Compliance: `compliant`, no open violations
+
+### Still missing / blocking
+
+| Item                                 | State                                                                                        | Action                                                                           |
+| ------------------------------------ | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| App Review request                   | 8 privileges in the current request; `can_submit:false`; history empty; status `UNSUBMITTED` | Open App Review, resolve the draft/previous-submission state, complete all steps |
+| Review steps                         | `use_case`, `screencast`, `api_precheck`, `data_use_checkup` all incomplete                  | Complete each in App Review                                                      |
+| `instagram_manage_insights`          | `standard_access:false`, `tier:NONE`                                                         | Add it to the Login configuration                                                |
+| Business verification                | `business_verification_passes:false`                                                         | Verify portfolio as Kaplun Pvt Limited                                           |
+| API precheck                         | 0 calls                                                                                      | Connect a real Instagram professional account and call each permission           |
+| Auth callback URL                    | `auth_callback_url:null`                                                                     | Set `https://partners.kaplun.tech/auth/instagram/callback`                       |
+| Contact email                        | `verified:false`, no Verify button                                                           | Leave unless App Review asks                                                     |
+| Namespace, support URL, sub-category | null                                                                                         | Optional; not review gates                                                       |
+| 2FA / API settings access            | off                                                                                          | Security recommendation, not a review gate                                       |
+
+The review request currently includes: `public_profile`, `instagram_basic`,
+`instagram_manage_comments`, `instagram_manage_messages`, `instagram_manage_insights`,
+`business_management`, `pages_show_list`, `pages_read_engagement`.
+
+Unrequested rejected permissions (`email`, ads, events, content publishing, gaming) are not part of
+this submission and should stay out.
