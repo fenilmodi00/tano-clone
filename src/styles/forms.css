@@ -49,6 +49,36 @@
   outline-offset: 2px;
 }
 
+/* Fixed +91 prelude: the enquiries form only takes Indian numbers, so there is no dial picker. */
+.wire-contact-dial {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 48px;
+  border: 1px solid var(--border-primary);
+  border-radius: var(--wire-radius-lg);
+  background-color: var(--wire-fill);
+  color: var(--text-primary);
+  font-family: var(--typeface-body);
+  font-weight: var(--weight-body);
+  font-size: var(--size-body-md);
+  line-height: var(--leading-plain);
+  letter-spacing: var(--tracking-body);
+  font-variant-numeric: tabular-nums;
+}
+
+/* design-system stacks the phone row on mobile for the old dial select; keep the prefix inline. */
+@media (max-width: 767px) {
+  .wire-contact-phone:has(.wire-contact-dial) {
+    flex-direction: row;
+  }
+  .wire-contact-phone:has(.wire-contact-dial) input {
+    flex: 1 0 0;
+  }
+}
+
 .wire-contact-form .button:disabled,
 .hp-cl-form .button:disabled {
   cursor: not-allowed;

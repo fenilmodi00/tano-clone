@@ -2,12 +2,14 @@ import { describe, expect, it } from "vitest";
 import {
   EMPTY_TALK_VALUES,
   TALK_CONSENT_ERROR,
+  TALK_PHONE_ERROR,
   TALK_WEBSITE_ERROR,
   TALK_WORK_EMAIL_ERROR,
   errorsForStep,
   firstErrorField,
   isEmail,
   isWorkEmail,
+  normaliseIndianMobile,
   normaliseWebsite,
   validateTalk,
   type TalkErrors,
@@ -102,10 +104,33 @@ describe("normaliseWebsite", () => {
   });
 });
 
+describe("normaliseIndianMobile", () => {
+  const cases: Array<{ label: string; value: string; expected: string | null }> = [
+    { label: "accepts a plain 10-digit number", value: "9876543210", expected: "9876543210" },
+    { label: "accepts a spaced number", value: "98765 43210", expected: "9876543210" },
+    { label: "strips a +91 prefix", value: "+91 98765 43210", expected: "9876543210" },
+    { label: "strips a 91 prefix", value: "919876543210", expected: "9876543210" },
+    { label: "strips a leading trunk 0", value: "09876543210", expected: "9876543210" },
+    { label: "accepts every allowed first digit", value: "6000000000", expected: "6000000000" },
+    { label: "accepts a 7 start", value: "7123456789", expected: "7123456789" },
+    { label: "accepts an 8 start", value: "8123456789", expected: "8123456789" },
+    { label: "rejects a first digit below 6", value: "5876543210", expected: null },
+    { label: "rejects a 5 followed by +91", value: "+91 58765 43210", expected: null },
+    { label: "rejects nine digits", value: "987654321", expected: null },
+    { label: "rejects eleven national digits", value: "98765432100", expected: null },
+    { label: "rejects letters", value: "call me", expected: null },
+    { label: "rejects an empty string", value: "", expected: null },
+  ];
+
+  it.each(cases)("$label", ({ value, expected }) => {
+    expect(normaliseIndianMobile(value)).toBe(expected);
+  });
+});
+
 const validTalkValues: TalkValues = {
   name: "Ada Lovelace",
   email: "ada@analytical.co",
-  phoneNumber: "+44 7700 900123",
+  phoneNumber: "+91 98765 43210",
   brandWebsite: "analytical.co",
   companyType: "Agency",
   monthlyAdSpendBand: "$35k to $75k",
@@ -118,9 +143,11 @@ const validTalkValues: TalkValues = {
 };
 
 describe("validateTalk", () => {
-  it("accepts a complete form and ignores unvalidated free-text fields", () => {
+  it("accepts a complete form; phone and message stay optional", () => {
     expect(validateTalk(validTalkValues)).toEqual({});
     expect(validateTalk({ ...validTalkValues, phoneNumber: "", message: "" })).toEqual({});
+    expect(validateTalk({ ...validTalkValues, phoneNumber: "9876543210" })).toEqual({});
+    expect(validateTalk({ ...validTalkValues, phoneNumber: "098765 43210" })).toEqual({});
   });
 
   it("accepts values with surrounding whitespace", () => {
@@ -181,6 +208,24 @@ describe("validateTalk", () => {
       patch: { email: "ada@outlook.com" },
       field: "email",
       message: TALK_WORK_EMAIL_ERROR,
+    },
+    {
+      label: "rejects a non-Indian mobile prefix",
+      patch: { phoneNumber: "+1 415 555 0100" },
+      field: "phoneNumber",
+      message: TALK_PHONE_ERROR,
+    },
+    {
+      label: "rejects a mobile shorter than ten national digits",
+      patch: { phoneNumber: "98765 4321" },
+      field: "phoneNumber",
+      message: TALK_PHONE_ERROR,
+    },
+    {
+      label: "rejects a mobile starting below six",
+      patch: { phoneNumber: "+91 58765 43210" },
+      field: "phoneNumber",
+      message: TALK_PHONE_ERROR,
     },
     {
       label: "rejects a missing website",
@@ -336,8 +381,13 @@ describe("firstErrorField", () => {
       expected: "brandWebsite",
     },
     {
+      label: "keeps the phone error directly after email",
+      errors: { brandWebsite: "x", phoneNumber: "y" },
+      expected: "phoneNumber",
+    },
+    {
       label: "ignores fields absent from the error order",
-      errors: { phoneNumber: "x", message: "y" },
+      errors: { message: "y" },
       expected: null,
     },
     {

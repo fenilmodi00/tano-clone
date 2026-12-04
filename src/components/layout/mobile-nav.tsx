@@ -64,17 +64,6 @@ const HEAR_ABOUT_US_OPTIONS = [
   "Other",
 ] as const;
 
-const COUNTRY_OPTIONS = [
-  { label: "🇬🇧 +44", value: "GB" },
-  { label: "🇺🇸 +1", value: "US" },
-  { label: "🇨🇦 +1", value: "CA" },
-  { label: "🇦🇺 +61", value: "AU" },
-  { label: "🇩🇪 +49", value: "DE" },
-  { label: "🇫🇷 +33", value: "FR" },
-  { label: "🇳🇱 +31", value: "NL" },
-  { label: "🇮🇪 +353", value: "IE" },
-] as const;
-
 type Phase = "closed" | "opening" | "open" | "closing";
 
 function SourceChevron() {
@@ -112,28 +101,6 @@ function SourceSelect({
         {options.map((option) => (
           <option key={option} value={option}>
             {option}
-          </option>
-        ))}
-      </select>
-      <span className="wire-nav-icon" data-direction="down">
-        <SourceChevron />
-      </span>
-    </span>
-  );
-}
-
-function CountrySelect() {
-  return (
-    <span className="wire-contact-select" data-size="dial">
-      <select
-        aria-describedby="drawer-country-name"
-        aria-label="Country code"
-        defaultValue="GB"
-        name="countryCode"
-      >
-        {COUNTRY_OPTIONS.map((option) => (
-          <option key={option.value} value={option.value}>
-            {option.label}
           </option>
         ))}
       </select>
@@ -286,19 +253,16 @@ function DrawerForm() {
             <label htmlFor="drawer-phoneNumber">Phone number (optional)</label>
             <div className="wire-contact-control">
               <div className="wire-contact-phone">
-                <CountrySelect />
+                <span className="wire-contact-dial">+91</span>
                 <input
                   autoComplete="tel"
                   id="drawer-phoneNumber"
                   inputMode="tel"
                   name="phoneNumber"
-                  placeholder="+44 7700 900123"
+                  placeholder="98765 43210"
                   type="tel"
                 />
               </div>
-              <p className="wire-visually-hidden" id="drawer-country-name">
-                United Kingdom
-              </p>
             </div>
           </div>
 

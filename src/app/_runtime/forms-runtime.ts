@@ -92,7 +92,7 @@ function setTalkFieldError(form: HTMLFormElement, field: string, message: string
 }
 
 function clearAllTalkErrors(form: HTMLFormElement) {
-  for (const field of [...TALK_ERROR_ORDER, "phoneNumber", "message"]) clearFieldError(form, field);
+  for (const field of [...TALK_ERROR_ORDER, "message"]) clearFieldError(form, field);
 }
 
 function makeBackButton(onBack: () => void): HTMLButtonElement {
@@ -271,7 +271,7 @@ function enhanceTalkForm(form: HTMLFormElement): Cleanup {
       return;
     if (sent) return;
     const name = target.name;
-    if (!name || name === "countryCode") return;
+    if (!name) return;
     if (target instanceof HTMLSelectElement) {
       const wrapper = target.closest<HTMLElement>(".wire-contact-select");
       if (wrapper) {

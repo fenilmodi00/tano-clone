@@ -313,48 +313,16 @@ export function CapturedBody() {
                   <label htmlFor="_R_2klubpcnjb_-phoneNumber">Phone number (optional)</label>
                   <div className="wire-contact-control">
                     <div className="wire-contact-phone">
-                      <span className="wire-contact-select" data-size="dial">
-                        <select
-                          aria-label="Country code"
-                          aria-describedby="_R_2klubpcnjb_-country-name"
-                          name="countryCode"
-                        >
-                          <option value="GB">🇬🇧 +44</option>
-                          <option value="US">🇺🇸 +1</option>
-                          <option value="CA">🇨🇦 +1</option>
-                          <option value="AU">🇦🇺 +61</option>
-                          <option value="DE">🇩🇪 +49</option>
-                          <option value="FR">🇫🇷 +33</option>
-                          <option value="NL">🇳🇱 +31</option>
-                          <option value="IE">🇮🇪 +353</option>
-                        </select>
-                        <span className="wire-nav-icon" data-direction="down">
-                          <svg
-                            aria-hidden="true"
-                            fill="none"
-                            stroke="currentColor"
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth="2.1"
-                            viewBox="0 0 8 12"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path d="M1.6 1.4 6.2 6l-4.6 4.6" />
-                          </svg>
-                        </span>
-                      </span>
+                      <span className="wire-contact-dial">+91</span>
                       <input
                         id="_R_2klubpcnjb_-phoneNumber"
                         type="tel"
                         autoComplete="tel"
                         inputMode="tel"
-                        placeholder="+44 7700 900123"
+                        placeholder="98765 43210"
                         name="phoneNumber"
                       />
                     </div>
-                    <p className="wire-visually-hidden" id="_R_2klubpcnjb_-country-name">
-                      United Kingdom
-                    </p>
                   </div>
                 </div>
                 <div

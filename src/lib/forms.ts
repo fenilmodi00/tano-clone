@@ -13,6 +13,7 @@ export const MOBILE_MENU_ID = "mobile-menu";
 export const TALK_CONSENT_ERROR = "Agree to the privacy policy to send this";
 export const TALK_WORK_EMAIL_ERROR = "Please use a work email.";
 export const TALK_WEBSITE_ERROR = "Enter a website address, like yourbrand.com";
+export const TALK_PHONE_ERROR = "Enter a 10-digit Indian mobile number starting with 6, 7, 8 or 9";
 export const TALK_SENT_HEADING = "Thanks — your details look good.";
 export const TALK_SENT_BODY =
   "This is a local demo, so nothing was sent and no booking was created.";
@@ -53,10 +54,11 @@ const TALK_FIELD_STEP: Record<TalkFieldName | "consent", 1 | 2> = {
   consent: 2,
 };
 
-/** Focus/error order copied from the source form's validation order. */
+/** Focus/error order from the source form; phoneNumber is ours, validated right after email. */
 export const TALK_ERROR_ORDER: Array<TalkFieldName | "consent"> = [
   "name",
   "email",
+  "phoneNumber",
   "brandWebsite",
   "companyType",
   "monthlyAdSpendBand",
@@ -185,6 +187,18 @@ export function normaliseWebsite(value: string): string | null {
   }
 }
 
+/** Enquiries take Indian mobiles only: 10 digits starting 6–9, tolerating +91, 0 and separators. */
+export function normaliseIndianMobile(value: string): string | null {
+  const digits = value.replace(/\D/g, "");
+  const national =
+    digits.length === 12 && digits.startsWith("91")
+      ? digits.slice(2)
+      : digits.length === 11 && digits.startsWith("0")
+        ? digits.slice(1)
+        : digits;
+  return /^[6-9]\d{9}$/.test(national) ? national : null;
+}
+
 export function validateTalk(values: TalkValues): TalkErrors {
   const errors: TalkErrors = {};
   const name = values.name.trim().slice(0, 200);
@@ -194,6 +208,9 @@ export function validateTalk(values: TalkValues): TalkErrors {
   if (!email) errors.email = "Enter your work email";
   else if (!isEmail(email)) errors.email = "Enter a valid email address";
   else if (!isWorkEmail(email)) errors.email = TALK_WORK_EMAIL_ERROR;
+
+  const phone = values.phoneNumber.trim();
+  if (phone && normaliseIndianMobile(phone) === null) errors.phoneNumber = TALK_PHONE_ERROR;
 
   const website = values.brandWebsite.trim();
   if (!website) errors.brandWebsite = "Enter your brand website";
