@@ -139,8 +139,8 @@ file apply to the old app only; do not add those permissions to the new one.
 
 ### Remaining Meta-side blockers
 
-1. `instagram_manage_insights` is **not** in the Login configuration (`standard_access:false`,
-   `tier:NONE`). Add it to the configuration and save.
+1. `instagram_manage_insights` is now in the Login configuration and reports `standard_access:true`,
+   `tier:BASIC`. **Resolved.**
 2. App-level **Valid OAuth Redirect URIs** is still `null`. Set
    `https://partners.kaplun.tech/auth/instagram/callback`; the configuration redirect alone may fail
    at the final redirect.
@@ -164,17 +164,17 @@ file apply to the old app only; do not add those permissions to the new one.
 
 ### Still missing / blocking
 
-| Item                                 | State                                                                                        | Action                                                                           |
-| ------------------------------------ | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| App Review request                   | 8 privileges in the current request; `can_submit:false`; history empty; status `UNSUBMITTED` | Open App Review, resolve the draft/previous-submission state, complete all steps |
-| Review steps                         | `use_case`, `screencast`, `api_precheck`, `data_use_checkup` all incomplete                  | Complete each in App Review                                                      |
-| `instagram_manage_insights`          | `standard_access:false`, `tier:NONE`                                                         | Add it to the Login configuration                                                |
-| Business verification                | `business_verification_passes:false`                                                         | Verify portfolio as Kaplun Pvt Limited                                           |
-| API precheck                         | 0 calls                                                                                      | Connect a real Instagram professional account and call each permission           |
-| Auth callback URL                    | `auth_callback_url:null`                                                                     | Set `https://partners.kaplun.tech/auth/instagram/callback`                       |
-| Contact email                        | `verified:false`, no Verify button                                                           | Leave unless App Review asks                                                     |
-| Namespace, support URL, sub-category | null                                                                                         | Optional; not review gates                                                       |
-| 2FA / API settings access            | off                                                                                          | Security recommendation, not a review gate                                       |
+| Item                                 | State                                                                                             | Action                                                                                  |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| App Review request                   | 8 privileges in the current request; `can_submit:false`; history empty; status `UNSUBMITTED`      | Open App Review, resolve the draft/previous-submission state, complete all steps        |
+| Review steps                         | `use_case`, `screencast`, `api_precheck`, `data_use_checkup` all incomplete                       | Complete each in App Review                                                             |
+| `instagram_manage_insights`          | `standard_access:true`, `tier:BASIC`, in current request; **resolved**                            | None                                                                                    |
+| Business verification                | MCP still reports `business_verification_passes:false` for owner `779235185895147` (`fenil modi`) | Verify that owning portfolio, or transfer/move the app to the verified Kaplun portfolio |
+| API precheck                         | 0 calls                                                                                           | Connect a real Instagram professional account and call each permission                  |
+| Auth callback URL                    | `auth_callback_url:null`                                                                          | Set `https://partners.kaplun.tech/auth/instagram/callback`                              |
+| Contact email                        | `verified:false`, no Verify button                                                                | Leave unless App Review asks                                                            |
+| Namespace, support URL, sub-category | null                                                                                              | Optional; not review gates                                                              |
+| 2FA / API settings access            | off                                                                                               | Security recommendation, not a review gate                                              |
 
 The review request currently includes: `public_profile`, `instagram_basic`,
 `instagram_manage_comments`, `instagram_manage_messages`, `instagram_manage_insights`,
