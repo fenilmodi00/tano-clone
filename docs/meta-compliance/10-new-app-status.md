@@ -214,3 +214,25 @@ After the transfer, MCP should report `owning_business_id:24525521173758680` and
 Only if transfer is unavailable, create a new app and link it to `24525521173758680` after the
 Manage apps role is granted. That requires a new app ID, new Login configuration ID, new webhook
 subscription, new review request, new secrets, and redoing every Dashboard field.
+
+## 9. New-app attempt — 2026-12-05
+
+Created `2903897919995090` (`Kaplun Creator`) and linked it to `1875932950068650` (`Kaplun`).
+Result: **not usable for review**.
+
+- `1875932950068650` has `can_add_assets:true`, but Meta reports
+  `business_verification_passes:false` for the app.
+- The verified portfolio `24525521173758680` still rejects app linking with
+  `BUSINESS_ASSET_PERMISSION_REQUIRED` — the signed-in user's role lacks **Manage apps**.
+- `24525521173758680` is not in the MCP business list; only `779…`, `113…` and `187…` are visible.
+
+**Do not point Worker secrets or the Login configuration at `2903897919995090` yet.** It cannot pass
+App Review under an unverified owner.
+
+### Fix
+
+1. Grant the signed-in user **Manage apps** on `24525521173758680`:
+   Business Settings → Users → your user → Apps → Manage apps / Full control.
+2. Transfer `2903897919995090` to `24525521173758680` (it has no configuration yet, so this is
+   low-risk), or delete it and create a fresh app after the role is granted.
+3. Confirm `business_verification_passes:true` on the app before configuring the Login flow.
