@@ -59,6 +59,16 @@ if (locCount !== expectedSitemapCount) {
   process.exit(1);
 }
 
+const robots = fs.readFileSync(".next/server/app/robots.txt.body", "utf8");
+const contentSignal = /^Content-Signal: (.+)$/m.exec(robots)?.[1] ?? "";
+const signals = Object.fromEntries(contentSignal.split(",").map((pair) => pair.trim().split("=")));
+for (const category of ["ai-train", "search", "ai-input"]) {
+  if (signals[category] !== "yes" && signals[category] !== "no") {
+    console.error(`robots.txt does not declare Content-Signal ${category}=yes|no.`);
+    process.exit(1);
+  }
+}
+
 const homeHtml = fs.readFileSync(path.join(".next/server/app/index.html"), "utf8");
 const homeIcon = "/brand/kaplun-icon-v2.ico";
 if (!homeHtml.includes(`href="${homeIcon}"`)) {

@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - AEO surface: two India routes (`/influencer-marketing-india`, `/guides/influencer-marketing-india`), three India alternatives guides (`/guides/klugklug-alternatives`, `/guides/influencer-in-alternatives`, `/guides/chtrbox-alternatives`), site-wide Organization/WebSite/Service JSON-LD plus FAQ, WebPage, BreadcrumbList, NewsArticle and Article graphs, `llms.txt`/`llms-full.txt`, AI crawler rules, and a sitemap that excludes the partner chooser. Existing marketing copy is unchanged.
 
+- `robots.txt` declares [Content Signals](https://contentsignals.org) on every user-agent group: `ai-train=yes, search=yes, ai-input=yes` in production, and `no` for all three in the preview/noindex build. `assert:static` fails if the generated file drops a category.
+
+- Markdown for Agents: any page URL answers `Accept: text/markdown` with a Markdown conversion of its `<main>` content, `text/markdown; charset=utf-8`, `Vary: Accept` and `x-markdown-tokens`; browsers and requests without an explicit opt-in keep receiving HTML. `src/proxy.ts` negotiates and rewrites to `src/app/api/markdown/[[...path]]/route.ts`, which caches one converted copy per page per server process.
+
 - Production shell: per-route canonical/OG/Twitter metadata, generated Open Graph image, sitemap, robots, web manifest, branded 404/error/global-error/loading, security headers, font preloads and a no-JS reveal fallback.
 - `src/content/routes.ts` generated manifest; `sitemap.ts` is derived from it.
 - Shared `Button`/`ButtonLink`, `FaqRow` and `ReelCard` components, plus data-driven `PlaybookTemplate` (five routes) and `CompareTemplate` (four routes) templates.

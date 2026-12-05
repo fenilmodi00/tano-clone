@@ -73,6 +73,10 @@ removed or restructured, and the remaining route-migration path.
   600 ms hydration gate is gone. Videos default to `preload="none"` until activation.
 - Production CSP, `content:validate`/`npm test` CI gates, Next/Playwright caches and the current
   Node/Action baselines.
+- Markdown for Agents (2026-12-05): `src/proxy.ts` negotiates `Accept: text/markdown` and rewrites
+  known page paths to `src/app/api/markdown/[[...path]]/route.ts`, which converts the rendered
+  `<main>` to Markdown with YAML frontmatter; HTML remains the default. Tests:
+  `src/lib/__tests__/accept.test.ts`, `src/lib/__tests__/markdown.test.ts`.
 - Removed probe/one-off scripts, unused content type exports and dead `.hp-notify*` CSS.
 
 ### Deliberately not done
