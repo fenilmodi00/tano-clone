@@ -289,6 +289,12 @@ const nextConfig: NextConfig = {
         source: "/brand-mark/:path*",
         headers: edgeAndBrowserCache(IMMUTABLE_CACHE),
       },
+      // Versioned favicons never change under their URL; bump the filename
+      // instead of overwriting one, so caches cannot serve the old mark.
+      {
+        source: "/brand/:path*",
+        headers: edgeAndBrowserCache(IMMUTABLE_CACHE),
+      },
       // Unhashed media gets the shorter media lifetime on both browser and edge.
       {
         source: "/sites/kaplun/images/:path*",

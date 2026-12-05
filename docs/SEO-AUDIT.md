@@ -215,6 +215,21 @@ things to watch in field data.
 The 18 live audit warnings are 16 frozen-title lengths and 2 description lengths. They are
 recorded with per-route detail in `docs/seo-audit.json`.
 
+## Brand presentation follow-up (2026-12-05)
+
+A live audit of 52 routes found **0 critical, 18 warnings, 51 sitemap URLs**. The two reported SERP
+defects were not missing metadata; they were Google cache and confidence issues:
+
+| Reported                          | Evidence                                                                                                                                                      | Root cause                                                                                                                                                                       | Fix in this tree                                                                                                                                                                          |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Old logo in the result            | Google's favicon service returned a pink/teal mark with `Last-Modified: 2026-10-18`; the served icon is the cyan/purple/orange mark, last modified 2026-12-04 | Google cached the pre-rebuild favicon against `/favicon.ico`. Replacing the file in place does not invalidate Google's cache.                                                    | Versioned `/brand/kaplun-icon-v2.*` URLs in the head and manifest, immutable `/brand/` cache, and a build assertion that the homepage declares them and never a build-salted favicon URL. |
+| `kaplun.tech` instead of `Kaplun` | The live head already had `WebSite.name = "Kaplun"`, `og:site_name = "Kaplun"` and a title starting with "Kaplun", yet Google printed the domain              | Site names are automated and can lag the home page recrawl. The homepage H1 is the tagline, not the brand, and Google had not yet processed the rebuilt site's identity signals. | `WebSite.alternateName`, the canonical `https://kaplun.tech/` URL, a homepage `WebPage` tied to the Organization, and a 512 px raster Organization logo.                                  |
+
+The remaining owner-only step is Search Console → URL Inspection → request indexing for
+`https://kaplun.tech/` and `https://kaplun.tech/influencer-marketing-india`, then allow days to
+weeks. Do not add the domain as a site name: Google treats it as an approved label and would keep
+printing it. The full runbook is in `docs/SEARCH-ENGINES.md`.
+
 ## Limitations
 
 - No Search Console, GA4, backlink or keyword-volume access. Rankings, impressions, field CWV and

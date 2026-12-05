@@ -2,7 +2,7 @@ import pageData from "@/content/pages/home.json";
 import { preload } from "react-dom";
 import { HERO_CAMPAIGNS } from "./_home/data/hero-campaigns";
 import { buildPageMetadata } from "@/lib/metadata";
-import { faqPage } from "@/lib/structured-data";
+import { faqPage, homePageGraph } from "@/lib/structured-data";
 import { JsonLd } from "@/components/seo/json-ld";
 import { PageEffects } from "@/app/_runtime/page-effects";
 import { HomeEffects } from "./_home/effects";
@@ -20,6 +20,7 @@ export default function Page() {
 
   return (
     <>
+      <JsonLd data={homePageGraph} />
       {faqJsonLd ? <JsonLd data={faqJsonLd} /> : null}
       <CapturedBody />
       <PageEffects />

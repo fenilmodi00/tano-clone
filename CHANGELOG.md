@@ -28,12 +28,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Favicons are served from stable `public/` URLs (`/favicon.ico`, `/icon.svg`, `/icon-192.png`,
-  `/icon-512.png`, `/apple-icon-180.png`) and declared in the root metadata. The
-  `app/favicon.ico`/`app/icon.svg` file conventions emitted `/favicon.ico?favicon.<build-hash>.ico`,
-  a different favicon URL on every deploy, so Google kept resolving an older icon in search
-  results. The ICO now carries 16/32/48/96/144/256 px entries and the web manifest declares real
-  PNG sizes.
+- Favicons use versioned `/brand/kaplun-icon-v2.*` URLs declared in the root metadata and web
+  manifest. The `v2` filename busts Google's cache of the pre-rebuild icon while staying stable
+  across deploys; `/favicon.ico` remains a copy for old HTML. The ICO carries 16/32/48/96/144/256 px
+  entries. The `app/favicon.ico`/`app/icon.svg` file conventions emitted
+  `/favicon.ico?favicon.<build-hash>.ico`, a different favicon URL on every deploy, so Google kept
+  resolving an older icon in search results.
+- Site name structured data now declares `WebSite.name` "Kaplun" with `alternateName`
+  "Kaplun Tech", the canonical trailing-slash home URL and a 512 px raster `Organization` logo; the
+  homepage also emits a `WebPage` tied to the brand. This addresses Google printing the domain
+  instead of the brand in search results.
 - All internal links use `next/link`; the custom client-navigation interceptor was removed.
 - The content extractor now preserves consecutive `wire-article-quote` blockquotes as typed `quotes` blocks.
 - Captured route bodies are formatted, linted, and hand-maintainable instead of one-line generated files.

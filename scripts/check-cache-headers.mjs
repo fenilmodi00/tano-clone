@@ -149,6 +149,17 @@ for (const path of [
   await check(`GET ${path}`, path, both(["max-age=604800", "stale-while-revalidate=604800"]));
 }
 
+// Versioned brand icons are immutable for a year; the filename carries the
+// cache bust, so overwriting one of these files would be a bug.
+for (const path of [
+  "/brand/kaplun-icon-v2.ico",
+  "/brand/kaplun-icon-v2-192.png",
+  "/brand/kaplun-icon-v2-512.png",
+  "/brand/kaplun-apple-icon-v2-180.png",
+]) {
+  await check(`GET ${path}`, path, both(["max-age=31536000", "immutable"]));
+}
+
 if (failures.length > 0) {
   console.error(
     `\n${failures.length} cache check${failures.length === 1 ? "" : "s"} failed against ${base}`,

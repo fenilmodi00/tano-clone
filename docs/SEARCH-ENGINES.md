@@ -71,20 +71,55 @@ on every path and Google files each known URL as "Server error (5xx)".
 
 ### Favicon in search results
 
-Google caches a site's favicon and re-fetches it from the URL it already knows, on its own
-schedule (days to months). Two things decide which icon it shows:
+Observed 2026-12-05: Google's favicon service still served the pre-rebuild pink/teal mark
+(`Last-Modified: 2026-10-18`) although `/favicon.ico` had already been replaced on 2026-12-04.
+That is Google's cache, not the site: the live head declared the new icon and Googlebot-Image
+could fetch it.
 
-- **The URL must not change between deploys.** The icons are files in `public/`
-  (`/favicon.ico`, `/icon.svg`, `/icon-192.png`, `/icon-512.png`, `/apple-icon-180.png`) declared by
-  `icons` in `src/app/layout.tsx`. Do not move them back into `src/app/` as `favicon.ico`/`icon.svg`:
-  that convention emits `/favicon.ico?favicon.<build-hash>.ico`, a new URL on every deploy, and
-  Google keeps resolving the previous icon.
-- **The file must be square and large enough.** `/favicon.ico` carries 16, 32, 48, 96, 144 and
-  256 px entries; Google wants at least a multiple of 48 px.
+Google caches a site's favicon and re-fetches it on its own schedule (days to months). Two rules:
 
-`robots.txt` allows the icons (the preview/partner host rules do not apply to the apex). After a
-deploy, request indexing for `https://kaplun.tech/` in Search Console; the icon itself refreshes on
-Google's timetable, and there is no API to force it.
+- **Use a versioned, unhashed filename, then freeze it.** The declared icons are
+  `/brand/kaplun-icon-v2.ico`, `/brand/kaplun-icon-v2-192.png`,
+  `/brand/kaplun-icon-v2-512.png` and `/brand/kaplun-apple-icon-v2-180.png`, set by `icons` in
+  `src/app/layout.tsx` and `src/app/manifest.ts`. The `v2` name exists because Google had cached
+  the old logo against `/favicon.ico`; re-fetching a stable URL does not invalidate that cache. On
+  a logo change, copy the files to a `v3` name and update every reference; never overwrite a
+  version that has already been published. Do not move icons back into `src/app/`: that
+  convention emits `/favicon.ico?favicon.<build-hash>.ico`, a new URL on every deploy.
+- **The file must be square and large enough.** The ICO carries 16, 32, 48, 96, 144 and 256 px
+  entries. Google supports ICO, PNG, JPEG, BMP, GIF and TIFF favicons, not SVG; the SVG stays
+  last for browsers only.
+
+`/favicon.ico` remains a copy of the same mark for crawlers and older HTML that still requests it.
+`next.config.ts` caches `/brand/:path*` immutably; the version in the filename, not the header, is
+what makes a rebrand reach Google.
+
+`robots.txt` allows the icons. After a deploy, request indexing for `https://kaplun.tech/`; the
+icon itself refreshes on Google's timetable and there is no API to force it.
+
+### Site name in search results
+
+Observed 2026-12-05: the India page ranked, but Google printed the domain `kaplun.tech` above the
+title instead of the brand. The live page already carried the required signals
+(`WebSite.name = "Kaplun"`, `og:site_name = "Kaplun"`, title starting with "Kaplun"), so this is
+Google's confidence/cache lag, not a missing tag.
+
+The homepage now carries:
+
+- `WebSite` with `name: "Kaplun"`, `alternateName: ["Kaplun Tech"]`, and the canonical
+  `https://kaplun.tech/` URL.
+- A `WebPage` node whose `about` and `publisher` point at the `Organization`, so the brand is
+  named in the page entity as well as the site entity.
+- An `Organization` with a 512×512 PNG logo (Google's logo guidance does not accept SVG) and the
+  same alternate name.
+
+Do not add `kaplun.tech` to `alternateName` or use it as `name`: Google treats either as an
+approved site name and will keep printing the domain. If Google still shows the domain after a
+recrawl, the branded fallback is `"Kaplun Tech"` (already supplied), never the domain.
+
+Only the site owner can move this along: Search Console → URL Inspection → `https://kaplun.tech/`
+→ Request indexing, then repeat for the India page. Site names are automated and can take days to
+weeks after the home page is recrawled.
 
 ## 3. Bing Webmaster Tools and IndexNow
 
@@ -177,10 +212,11 @@ BASE=https://kaplun.tech
 # Hosts under the domain property (sitemap, robots, preview/partner hosts, canonical origin)
 npm run verify:indexing
 
-# Favicon: stable URLs (no build hash) and Googlebot-Image can fetch them
+# Favicon: versioned URLs (no build hash) and Googlebot-Image can fetch them
 curl -sS "$BASE/" | grep -Eo '<link rel="(icon|apple-touch-icon)"[^>]*>'
-for p in /favicon.ico /icon.svg /icon-192.png; do
-  printf '%-16s %s\n' "$p" "$(curl -sS -o /dev/null -w '%{http_code} %{content_type}' -A 'Googlebot-Image/1.0' "$BASE$p")"
+for p in /brand/kaplun-icon-v2.ico /brand/kaplun-icon-v2-192.png \
+  /brand/kaplun-icon-v2-512.png /brand/kaplun-apple-icon-v2-180.png; do
+  printf '%-42s %s\n' "$p" "$(curl -sS -o /dev/null -w '%{http_code} %{content_type}' -A 'Googlebot-Image/1.0' "$BASE$p")"
 done
 
 # Indexable, self-canonical, verification tags present

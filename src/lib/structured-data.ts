@@ -21,8 +21,22 @@ const organization: JsonLdObject = {
   url: site.url,
   description: site.description,
   areaServed: site.areaServed,
-  logo: `${site.url}/icon.svg`,
-  image: `${site.url}/opengraph-image`,
+  alternateName: site.alternateName,
+  slogan: site.tagline,
+  // Google's logo guidelines want a raster image with explicit dimensions;
+  // SVG is not a supported Organization logo format.
+  logo: {
+    "@type": "ImageObject",
+    url: absoluteUrl("/brand/kaplun-icon-v2-512.png"),
+    width: 512,
+    height: 512,
+  },
+  image: {
+    "@type": "ImageObject",
+    url: absoluteUrl("/opengraph-image"),
+    width: 1200,
+    height: 630,
+  },
   email: company.email,
   telephone: company.phoneE164,
   foundingDate: company.incorporatedOn,
@@ -60,7 +74,11 @@ const website: JsonLdObject = {
   "@type": "WebSite",
   "@id": websiteId,
   name: site.name,
-  url: site.url,
+  alternateName: [site.alternateName],
+  // Google's site-name guidelines require the canonical home page, with the
+  // trailing slash that the canonical link uses.
+  url: absoluteUrl("/"),
+  description: site.description,
   inLanguage: site.locale.replace("_", "-"),
   publisher: { "@id": organizationId },
 };
@@ -83,6 +101,36 @@ const service: JsonLdObject = {
 export const siteGraph: JsonLdObject = {
   "@context": "https://schema.org",
   "@graph": [organization, website, service],
+};
+
+const homePageId = `${site.url}/#webpage`;
+
+/**
+ * Homepage entity. Google's site-name system reads the home page's content and
+ * its structured data; naming the page and tying it to the brand entity keeps
+ * the brand signal in one node instead of only in the title.
+ */
+export const homePageGraph: JsonLdObject = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": homePageId,
+      url: absoluteUrl("/"),
+      name: `${site.name} — ${site.tagline}`,
+      description: site.description,
+      isPartOf: { "@id": websiteId },
+      about: { "@id": organizationId },
+      publisher: { "@id": organizationId },
+      inLanguage: site.locale.replace("_", "-"),
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: absoluteUrl("/opengraph-image"),
+        width: 1200,
+        height: 630,
+      },
+    },
+  ],
 };
 
 type PageGraphInput = {

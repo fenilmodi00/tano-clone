@@ -59,6 +59,63 @@ if (locCount !== expectedSitemapCount) {
   process.exit(1);
 }
 
+const homeHtml = fs.readFileSync(path.join(".next/server/app/index.html"), "utf8");
+const homeIcon = "/brand/kaplun-icon-v2.ico";
+if (!homeHtml.includes(`href="${homeIcon}"`)) {
+  console.error(`Homepage does not declare the versioned favicon ${homeIcon}.`);
+  process.exit(1);
+}
+if (/href="\/favicon\.ico\?favicon\./.test(homeHtml)) {
+  console.error("Homepage still declares a build-salted favicon URL.");
+  process.exit(1);
+}
+
+const jsonLdNodes = [
+  ...homeHtml.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g),
+]
+  .map((match) => JSON.parse(match[1]))
+  .flatMap((block) => {
+    const graph = block["@graph"];
+    return Array.isArray(graph) ? graph : [block];
+  });
+
+const website = jsonLdNodes.find((node) => node && node["@type"] === "WebSite");
+if (!website || website.name !== "Kaplun") {
+  console.error(`Homepage WebSite node is missing or misnamed: ${JSON.stringify(website)}`);
+  process.exit(1);
+}
+if (!Array.isArray(website.alternateName) || !website.alternateName.includes("Kaplun Tech")) {
+  console.error("Homepage WebSite node has no branded alternateName.");
+  process.exit(1);
+}
+if (typeof website.url !== "string" || !website.url.endsWith("/")) {
+  console.error(
+    `WebSite.url must be the canonical home page with a trailing slash: ${website.url}`,
+  );
+  process.exit(1);
+}
+
+const organization = jsonLdNodes.find((node) => node && node["@type"] === "Organization");
+const logo = organization?.logo;
+if (
+  !logo ||
+  typeof logo !== "object" ||
+  logo["@type"] !== "ImageObject" ||
+  typeof logo.url !== "string" ||
+  !logo.url.endsWith(".png")
+) {
+  console.error("Organization.logo must be a raster ImageObject.");
+  process.exit(1);
+}
+
+const homePage = jsonLdNodes.find(
+  (node) => node && node["@type"] === "WebPage" && String(node["@id"]).endsWith("#webpage"),
+);
+if (!homePage) {
+  console.error("Homepage WebPage entity is missing.");
+  process.exit(1);
+}
+
 console.log(
   `Static output OK: ${routes.length} routes, 0 dynamic, sitemap/robots/manifest/OG present.`,
 );

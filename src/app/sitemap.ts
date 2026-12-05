@@ -6,9 +6,13 @@ import { absoluteUrl, site } from "@/lib/site";
 const SITEMAP_EXCLUDED: Record<string, true> = { "/partners": true };
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date(site.contentUpdatedAt);
-
   return ROUTES.filter((route) => !SITEMAP_EXCLUDED[route.path]).map((route) => {
+    // The homepage's head, icons and structured data changed on 2026-12-05;
+    // a fresh lastmod is the only recrawl nudge available without Search
+    // Console. Body-copy pages keep the content date.
+    const lastModified = new Date(
+      route.path === "/" ? site.markupUpdatedAt : site.contentUpdatedAt,
+    );
     const isHome = route.path === "/";
     const isHub = !isHome && route.path.split("/").filter(Boolean).length === 1;
     const isAlternatives = route.path.endsWith("-alternatives");

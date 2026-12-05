@@ -32,23 +32,25 @@ export const metadata: Metadata = {
   publisher: site.name,
   category: "technology",
   alternates: { canonical: "/" },
-  // Stable, unhashed icon URLs. Google caches a site's favicon and re-fetches it
-  // from the URL it already knows, so the files live in `public/` and are named
-  // here: the `app/` file conventions emit `/favicon.ico?favicon.<build-salted
-  // hash>.ico`, which changes on every deploy and leaves the search result on an
-  // older icon.
+  // Versioned, unhashed icon URLs. Google cached the pre-rebuild icon against
+  // `/favicon.ico`; re-fetching a stable URL keeps that cached image until
+  // Google's own schedule. The v2 filename gives the favicon fetcher a new
+  // asset while staying unhashed across deploys. Freeze v2; bump to v3 only on
+  // a logo change, and keep the old files for HTML already in caches.
   icons: {
     icon: [
       {
-        url: "/favicon.ico",
+        url: "/brand/kaplun-icon-v2.ico",
         sizes: "16x16 32x32 48x48 96x96 144x144 256x256",
         type: "image/x-icon",
       },
+      { url: "/brand/kaplun-icon-v2-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/brand/kaplun-icon-v2-512.png", sizes: "512x512", type: "image/png" },
+      // Browsers use the vector mark; Google Search does not support SVG
+      // favicons, so it stays after the raster entries.
       { url: "/icon.svg", sizes: "any", type: "image/svg+xml" },
-      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
-      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
     ],
-    apple: [{ url: "/apple-icon-180.png", sizes: "180x180", type: "image/png" }],
+    apple: [{ url: "/brand/kaplun-apple-icon-v2-180.png", sizes: "180x180", type: "image/png" }],
   },
   other: {
     "geo.region": site.market,

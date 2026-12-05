@@ -21,6 +21,12 @@ const fallbackUrl = isProduction
 export const site = {
   name: "Kaplun",
   shortName: "Kaplun",
+  /**
+   * Branded fallback Google may consider when it is not confident enough to
+   * use the preferred site name. Never add the domain here: Google treats an
+   * alternate as an approved name and would keep showing "kaplun.tech".
+   */
+  alternateName: "Kaplun Tech",
   tagline: "The Creator Advertising Platform",
   positioning: "Managed, AI-led influencer marketing for Indian D2C brands",
   description:
@@ -36,6 +42,8 @@ export const site = {
   allowIndexing,
   /** Fixed so sitemap builds are reproducible. */
   contentUpdatedAt: "2026-12-02",
+  /** Date the homepage head/structured data last changed (not body copy). */
+  markupUpdatedAt: "2026-12-05",
 } as const;
 
 export function absoluteUrl(path: string): string {
