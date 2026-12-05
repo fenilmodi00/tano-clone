@@ -182,3 +182,35 @@ The review request currently includes: `public_profile`, `instagram_basic`,
 
 Unrequested rejected permissions (`email`, ads, events, content publishing, gaming) are not part of
 this submission and should stay out.
+
+## 8. Move the app to the verified business
+
+Verified portfolio: `24525521173758680`. Current app owner: `779235185895147` (`fenil modi`).
+
+MCP cannot fix the ownership:
+
+- `devtools_app_business_manage` to `24525521173758680` fails with
+  `BUSINESS_ASSET_PERMISSION_REQUIRED`: “your role in it does not include managing apps.”
+- The link action also cannot move an app already owned by another business.
+
+### Recommended: transfer the existing app
+
+Do **not** create a new app. A transfer preserves app ID `1003932205644285`, Login configuration
+`1026967059810916`, webhook, permissions and the current review request. Meta documents the Use Case
+app path:
+
+1. Give your user **Manage apps** in portfolio `24525521173758680`:
+   Business Settings → Users → your user → Apps → enable Manage / Full control.
+2. App Dashboard → **Review → Verification** → **Remove**.
+3. Business Settings → **Apps** → select the app → **Remove**.
+4. App Dashboard → **Review → Verification** → **Start Verification**.
+5. Select portfolio `24525521173758680`.
+
+After the transfer, MCP should report `owning_business_id:24525521173758680` and
+`business_verification_passes:true`. Then re-run the audit and finish the review steps.
+
+### Fallback: new app under the verified portfolio
+
+Only if transfer is unavailable, create a new app and link it to `24525521173758680` after the
+Manage apps role is granted. That requires a new app ID, new Login configuration ID, new webhook
+subscription, new review request, new secrets, and redoing every Dashboard field.
