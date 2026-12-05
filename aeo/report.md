@@ -1,5 +1,9 @@
 # OpenAEO report — Kaplun, India
 
+> **Newer run (2026-12-05):** Google AI Mode was collected; see
+> [`report-2026-12-05.md`](./report-2026-12-05.md) and [`listing-plan.md`](./listing-plan.md).
+> This 2026-12-03 report is kept as the baseline.
+
 **Run date:** 2026-12-03. **Market:** India. **Canonical marketing origin:** https://kaplun.tech. **Partner app:** partners.kaplun.tech (not the marketing site). **AI-engine answers collected:** 0. **Web-search backtest:** 10 prompts.
 
 ## 1. Verdict

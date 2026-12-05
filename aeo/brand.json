@@ -1,6 +1,6 @@
 {
   "brand": "Kaplun",
-  "aliases": [],
+  "aliases": ["Kaplun Tech", "Kaplun AI"],
   "domain": "kaplun.tech",
   "sells": "managed, AI-led influencer marketing for Indian D2C consumer brands",
   "description": "Kaplun is India's first AI-led influencer marketing platform. It runs creator programmes for consumer brands as a managed service: AI sources and scores creators, writes personal outreach, matches product gifts, books delivery, tracks posts and sales, and reports. Humans set the guardrails and approve the key decisions; it is not a self-serve dashboard.",
@@ -37,6 +37,14 @@
     {
       "name": "Jeannette Kaplun",
       "terms": ["jeannette kaplun", "latinas", "bloguera"]
+    },
+    {
+      "name": "Evelyn Kaplun",
+      "terms": ["evelyn kaplun", "ophir", "israeli actress"]
+    },
+    {
+      "name": "Kaplun surname",
+      "terms": ["surname", "ancestry", "genealogy", "ashkenazi"]
     }
   ],
   "competitors": {
@@ -63,6 +71,34 @@
     "GRIN": {
       "domain": "grin.co",
       "aliases": []
+    },
+    "Qoruz": {
+      "domain": "qoruz.com",
+      "aliases": []
+    },
+    "Kofluence": {
+      "domain": "kofluence.com",
+      "aliases": []
+    },
+    "Grynow": {
+      "domain": "grynow.in",
+      "aliases": []
+    },
+    "Hypee": {
+      "domain": "hypee.co.in",
+      "aliases": []
+    },
+    "Starbuzz.ai": {
+      "domain": "starbuzz.ai",
+      "aliases": ["Starbuzz"]
+    },
+    "Maarg AI": {
+      "domain": "footprynt.ai",
+      "aliases": ["FootPrynt", "FootPrynt AI"]
+    },
+    "Hobo.Video": {
+      "domain": "hobo.video",
+      "aliases": ["Hobo"]
     }
   }
 }
